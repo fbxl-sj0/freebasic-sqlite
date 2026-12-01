@@ -921,7 +921,7 @@ Private Dim Shared c2fb_aAsciiTokenChar(0 To 127) As UByte = {0, 0, 0, 0, 0, 0, 
 ' c2fb static-object: sqlite3Utf8Trans1=c2fb_sqlite3Utf8Trans1
 Private Dim Shared c2fb_sqlite3Utf8Trans1(0 To 63) As Const UByte = {&H00, &H01, &H02, &H03, &H04, &H05, &H06, &H07, &H08, &H09, &H0a, &H0b, &H0c, &H0d, &H0e, &H0f, &H10, &H11, &H12, &H13, &H14, &H15, &H16, &H17, &H18, &H19, &H1a, &H1b, &H1c, &H1d, &H1e, &H1f, &H00, &H01, &H02, &H03, &H04, &H05, &H06, &H07, &H08, &H09, &H0a, &H0b, &H0c, &H0d, &H0e, &H0f, &H00, &H01, &H02, &H03, &H04, &H05, &H06, &H07, &H00, &H01, &H02, &H03, &H00, &H01, &H00, &H00}
 ' c2fb source patterns:
-' c2fb emit source matched: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb emit source matched: ext/fts5/fts5_tokenize.c
 ' c2fb emit source matched: *
 ' c2fb forward declaration requests:
 ' c2fb add-forward-decl matched: *

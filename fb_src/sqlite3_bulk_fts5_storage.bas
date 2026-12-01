@@ -190,7 +190,7 @@ Private Sub fts5StorageAssert(ByVal bCondition As c2fb_c_int, ByVal zExpression 
 End Sub
 #endif
 Private Function fts5StorageGetStmt CDecl Alias "fts5StorageGetStmt" (ByVal arg0 As c2fb_Fts5Storage Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_stmt Ptr Ptr, ByVal arg3 As ZString Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 82
     Dim local0 As c2fb_c_int
     Dim local1(0 To 11) As Const ZString Ptr
@@ -350,7 +350,7 @@ Private Function fts5StorageGetStmt CDecl Alias "fts5StorageGetStmt" (ByVal arg0
     Return local0
 End Function
 Private Function fts5ExecPrintf CDecl Alias "fts5ExecPrintf" (ByVal arg0 As c2fb_sqlite3 Ptr, ByVal arg1 As ZString Ptr Ptr, ByVal arg2 As Const ZString Ptr, ...) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 222
     Dim local0 As c2fb_c_int
     Dim local1 As Cva_List
@@ -377,7 +377,7 @@ Private Function fts5ExecPrintf CDecl Alias "fts5ExecPrintf" (ByVal arg0 As c2fb
     Return local0
 End Function
 Function sqlite3Fts5DropAll CDecl Alias "sqlite3Fts5DropAll" (ByVal arg0 As c2fb_Fts5Config Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 250
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -395,7 +395,7 @@ Function sqlite3Fts5DropAll CDecl Alias "sqlite3Fts5DropAll" (ByVal arg0 As c2fb
     Return local0
 End Function
 Private Sub fts5StorageRenameOne CDecl Alias "fts5StorageRenameOne" (ByVal arg0 As c2fb_Fts5Config Ptr, ByVal arg1 As c2fb_c_int Ptr, ByVal arg2 As Const ZString Ptr, ByVal arg3 As Const ZString Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 274
     Dim c2fb_temp_0 As c2fb_c_int Ptr
     Dim c2fb_temp_1 As c2fb_c_int
@@ -407,7 +407,7 @@ Private Sub fts5StorageRenameOne CDecl Alias "fts5StorageRenameOne" (ByVal arg0 
     End If
 End Sub
 Function sqlite3Fts5StorageRename CDecl Alias "sqlite3Fts5StorageRename" (ByVal arg0 As c2fb_Fts5Storage Ptr, ByVal arg1 As Const ZString Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 288
     Dim local0 As c2fb_Fts5Config Ptr
     Dim local1 As c2fb_c_int
@@ -426,7 +426,7 @@ Function sqlite3Fts5StorageRename CDecl Alias "sqlite3Fts5StorageRename" (ByVal 
     Return local1
 End Function
 Function sqlite3Fts5CreateTable CDecl Alias "sqlite3Fts5CreateTable" (ByVal arg0 As c2fb_Fts5Config Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As Const ZString Ptr, ByVal arg3 As c2fb_c_int, ByVal arg4 As ZString Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 308
     Dim local0 As c2fb_c_int
     Dim local1 As ZString Ptr
@@ -447,7 +447,7 @@ Function sqlite3Fts5CreateTable CDecl Alias "sqlite3Fts5CreateTable" (ByVal arg0
     Return local0
 End Function
 Function sqlite3Fts5StorageOpen CDecl Alias "sqlite3Fts5StorageOpen" (ByVal arg0 As c2fb_Fts5Config Ptr, ByVal arg1 As c2fb_Fts5Index Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_Fts5Storage Ptr Ptr, ByVal arg4 As ZString Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 343
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_Fts5Storage Ptr
@@ -575,7 +575,7 @@ Function sqlite3Fts5StorageOpen CDecl Alias "sqlite3Fts5StorageOpen" (ByVal arg0
     Return local0
 End Function
 Function sqlite3Fts5StorageClose CDecl Alias "sqlite3Fts5StorageClose" (ByVal arg0 As c2fb_Fts5Storage Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 422
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -599,7 +599,7 @@ Function sqlite3Fts5StorageClose CDecl Alias "sqlite3Fts5StorageClose" (ByVal ar
     Return local0
 End Function
 Private Function fts5StorageInsertCallback CDecl Alias "fts5StorageInsertCallback" (ByVal arg0 As Any Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As Const ZString Ptr, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_c_int, ByVal arg5 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 447
     Dim local0 As c2fb_Fts5InsertCtx Ptr
     Dim local1 As c2fb_Fts5Index Ptr
@@ -622,7 +622,7 @@ Private Function fts5StorageInsertCallback CDecl Alias "fts5StorageInsertCallbac
     Return c2fb_external_sqlite3Fts5IndexWrite(local1, local0->iCol, Cast(c2fb_c_int, (local0->szCol - Cast(c2fb_c_int, 1ULL))), arg2, arg3)
 End Function
 Function sqlite3Fts5StorageFindDeleteRow CDecl Alias "sqlite3Fts5StorageFindDeleteRow" (ByVal arg0 As c2fb_Fts5Storage Ptr, ByVal arg1 As c2fb_int64) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 475
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_sqlite3_stmt Ptr
@@ -654,7 +654,7 @@ Function sqlite3Fts5StorageFindDeleteRow CDecl Alias "sqlite3Fts5StorageFindDele
     Return local0
 End Function
 Private Function fts5StorageDeleteFromIndex CDecl Alias "fts5StorageDeleteFromIndex" (ByVal arg0 As c2fb_Fts5Storage Ptr, ByVal arg1 As c2fb_int64, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr, ByVal arg3 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 503
     Dim local0 As c2fb_Fts5Config Ptr
     Dim local1 As c2fb_sqlite3_stmt Ptr
@@ -852,7 +852,7 @@ Private Function fts5StorageDeleteFromIndex CDecl Alias "fts5StorageDeleteFromIn
     Return local2
 End Function
 Sub sqlite3Fts5StorageReleaseDeleteRow CDecl Alias "sqlite3Fts5StorageReleaseDeleteRow" (ByVal arg0 As c2fb_Fts5Storage Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 611
     Dim c2fb_temp_0 As c2fb_sqlite3_stmt_ Ptr Ptr
     Dim c2fb_temp_1 As c2fb_sqlite3_stmt Ptr
@@ -870,7 +870,7 @@ Sub sqlite3Fts5StorageReleaseDeleteRow CDecl Alias "sqlite3Fts5StorageReleaseDel
     c2fb_temp_1 = CPtr(c2fb_sqlite3_stmt Ptr, (*c2fb_temp_0))
 End Sub
 Private Function fts5StorageLoadTotals CDecl Alias "fts5StorageLoadTotals" (ByVal arg0 As c2fb_Fts5Storage Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 629
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -889,7 +889,7 @@ Private Function fts5StorageLoadTotals CDecl Alias "fts5StorageLoadTotals" (ByVa
     Return local0
 End Function
 Private Function fts5StorageSaveTotals CDecl Alias "fts5StorageSaveTotals" (ByVal arg0 As c2fb_Fts5Storage Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 645
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -923,7 +923,7 @@ Private Function fts5StorageSaveTotals CDecl Alias "fts5StorageSaveTotals" (ByVa
     Return local3
 End Function
 Private Function fts5StorageDecodeSizeArray CDecl Alias "fts5StorageDecodeSizeArray" (ByVal arg0 As c2fb_c_int Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As Const UByte Ptr, ByVal arg3 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 664
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -949,7 +949,7 @@ Private Function fts5StorageDecodeSizeArray CDecl Alias "fts5StorageDecodeSizeAr
     Return ((-Cast(c2fb_c_int, ((local1 <> arg3)))))
 End Function
 Private Function fts5StorageContentlessDelete CDecl Alias "fts5StorageContentlessDelete" (ByVal arg0 As c2fb_Fts5Storage Ptr, ByVal arg1 As c2fb_int64) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 683
     Dim local0 As c2fb_int64
     Dim local1 As c2fb_sqlite3_stmt Ptr
@@ -1044,7 +1044,7 @@ Private Function fts5StorageContentlessDelete CDecl Alias "fts5StorageContentles
     Return local2
 End Function
 Private Function fts5StorageInsertDocsize CDecl Alias "fts5StorageInsertDocsize" (ByVal arg0 As c2fb_Fts5Storage Ptr, ByVal arg1 As c2fb_int64, ByVal arg2 As c2fb_Fts5Buffer Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 741
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_sqlite3_stmt Ptr
@@ -1078,7 +1078,7 @@ Private Function fts5StorageInsertDocsize CDecl Alias "fts5StorageInsertDocsize"
     Return local0
 End Function
 Function sqlite3Fts5StorageDelete CDecl Alias "sqlite3Fts5StorageDelete" (ByVal arg0 As c2fb_Fts5Storage Ptr, ByVal arg1 As c2fb_int64, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr, ByVal arg3 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 771
     Dim local0 As c2fb_Fts5Config Ptr
     Dim local1 As c2fb_c_int
@@ -1145,7 +1145,7 @@ Function sqlite3Fts5StorageDelete CDecl Alias "sqlite3Fts5StorageDelete" (ByVal 
     Return local1
 End Function
 Function sqlite3Fts5StorageDeleteAll CDecl Alias "sqlite3Fts5StorageDeleteAll" (ByVal arg0 As c2fb_Fts5Storage Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 833
     Dim local0 As c2fb_Fts5Config Ptr
     Dim local1 As c2fb_c_int
@@ -1184,7 +1184,7 @@ Function sqlite3Fts5StorageDeleteAll CDecl Alias "sqlite3Fts5StorageDeleteAll" (
     Return local1
 End Function
 Function sqlite3Fts5StorageRebuild CDecl Alias "sqlite3Fts5StorageRebuild" (ByVal arg0 As c2fb_Fts5Storage Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 869
     Dim local0 As c2fb_Fts5Buffer
     Dim local1 As c2fb_Fts5Config Ptr
@@ -1326,22 +1326,22 @@ Function sqlite3Fts5StorageRebuild CDecl Alias "sqlite3Fts5StorageRebuild" (ByVa
     Return local4
 End Function
 Function sqlite3Fts5StorageOptimize CDecl Alias "sqlite3Fts5StorageOptimize" (ByVal arg0 As c2fb_Fts5Storage Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 946
     Return c2fb_external_sqlite3Fts5IndexOptimize(CPtr(c2fb_Fts5Index Ptr, arg0->pIndex))
 End Function
 Function sqlite3Fts5StorageMerge CDecl Alias "sqlite3Fts5StorageMerge" (ByVal arg0 As c2fb_Fts5Storage Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 950
     Return c2fb_external_sqlite3Fts5IndexMerge(CPtr(c2fb_Fts5Index Ptr, arg0->pIndex), arg1)
 End Function
 Function sqlite3Fts5StorageReset CDecl Alias "sqlite3Fts5StorageReset" (ByVal arg0 As c2fb_Fts5Storage Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 954
     Return c2fb_external_sqlite3Fts5IndexReset(CPtr(c2fb_Fts5Index Ptr, arg0->pIndex))
 End Function
 Private Function fts5StorageNewRowid CDecl Alias "fts5StorageNewRowid" (ByVal arg0 As c2fb_Fts5Storage Ptr, ByVal arg1 As c2fb_int64 Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 967
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_sqlite3_stmt Ptr
@@ -1371,7 +1371,7 @@ Private Function fts5StorageNewRowid CDecl Alias "fts5StorageNewRowid" (ByVal ar
     Return local0
 End Function
 Function sqlite3Fts5StorageContentInsert CDecl Alias "sqlite3Fts5StorageContentInsert" (ByVal arg0 As c2fb_Fts5Storage Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr, ByVal arg3 As c2fb_int64 Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 988
     Dim local0 As c2fb_Fts5Config Ptr
     Dim local1 As c2fb_c_int
@@ -1480,7 +1480,7 @@ Function sqlite3Fts5StorageContentInsert CDecl Alias "sqlite3Fts5StorageContentI
     Return local1
 End Function
 Function sqlite3Fts5StorageIndexInsert CDecl Alias "sqlite3Fts5StorageIndexInsert" (ByVal arg0 As c2fb_Fts5Storage Ptr, ByVal arg1 As c2fb_sqlite3_value Ptr Ptr, ByVal arg2 As c2fb_int64) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 1069
     Dim local0 As c2fb_Fts5Config Ptr
     Dim local1 As c2fb_c_int
@@ -1599,7 +1599,7 @@ Function sqlite3Fts5StorageIndexInsert CDecl Alias "sqlite3Fts5StorageIndexInser
     Return local1
 End Function
 Private Function fts5StorageCount CDecl Alias "fts5StorageCount" (ByVal arg0 As c2fb_Fts5Storage Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As c2fb_int64 Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 1136
     Dim local0 As c2fb_Fts5Config Ptr
     Dim local1 As ZString Ptr
@@ -1638,7 +1638,7 @@ Private Function fts5StorageCount CDecl Alias "fts5StorageCount" (ByVal arg0 As 
     Return local2
 End Function
 Private Function fts5StorageIntegrityCallback CDecl Alias "fts5StorageIntegrityCallback" (ByVal arg0 As Any Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As Const ZString Ptr, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_c_int, ByVal arg5 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 1178
     Dim local0 As c2fb_Fts5IntegrityCtx Ptr
     Dim local1 As c2fb_Fts5Termset Ptr
@@ -1738,7 +1738,7 @@ Private Function fts5StorageIntegrityCallback CDecl Alias "fts5StorageIntegrityC
     Return local4
 End Function
 Function sqlite3Fts5StorageIntegrity CDecl Alias "sqlite3Fts5StorageIntegrity" (ByVal arg0 As c2fb_Fts5Storage Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 1248
     Dim local0 As c2fb_Fts5Config Ptr
     Dim local1 As c2fb_c_int
@@ -1974,7 +1974,7 @@ Function sqlite3Fts5StorageIntegrity CDecl Alias "sqlite3Fts5StorageIntegrity" (
     Return local1
 End Function
 Function sqlite3Fts5StorageStmt CDecl Alias "sqlite3Fts5StorageStmt" (ByVal arg0 As c2fb_Fts5Storage Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_stmt Ptr Ptr, ByVal arg3 As ZString Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 1388
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -2003,7 +2003,7 @@ Function sqlite3Fts5StorageStmt CDecl Alias "sqlite3Fts5StorageStmt" (ByVal arg0
     Return local0
 End Function
 Sub sqlite3Fts5StorageStmtRelease CDecl Alias "sqlite3Fts5StorageStmtRelease" (ByVal arg0 As c2fb_Fts5Storage Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_stmt Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 1412
     Dim c2fb_temp_0 As Any Ptr Ptr
     Dim c2fb_temp_1 As c2fb_sqlite3_stmt Ptr
@@ -2024,7 +2024,7 @@ Sub sqlite3Fts5StorageStmtRelease CDecl Alias "sqlite3Fts5StorageStmtRelease" (B
     End If
 End Sub
 Function sqlite3Fts5StorageDocsize CDecl Alias "sqlite3Fts5StorageDocsize" (ByVal arg0 As c2fb_Fts5Storage Ptr, ByVal arg1 As c2fb_int64, ByVal arg2 As c2fb_c_int Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 1437
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_sqlite3_stmt Ptr
@@ -2076,7 +2076,7 @@ Function sqlite3Fts5StorageDocsize CDecl Alias "sqlite3Fts5StorageDocsize" (ByVa
     Return local2
 End Function
 Function sqlite3Fts5StorageSize CDecl Alias "sqlite3Fts5StorageSize" (ByVal arg0 As c2fb_Fts5Storage Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_int64 Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 1466
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_int64 Ptr
@@ -2122,7 +2122,7 @@ Function sqlite3Fts5StorageSize CDecl Alias "sqlite3Fts5StorageSize" (ByVal arg0
     Return local0
 End Function
 Function sqlite3Fts5StorageRowCount CDecl Alias "sqlite3Fts5StorageRowCount" (ByVal arg0 As c2fb_Fts5Storage Ptr, ByVal arg1 As c2fb_int64 Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 1484
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_int64 Ptr
@@ -2142,7 +2142,7 @@ Function sqlite3Fts5StorageRowCount CDecl Alias "sqlite3Fts5StorageRowCount" (By
     Return local0
 End Function
 Function sqlite3Fts5StorageSync CDecl Alias "sqlite3Fts5StorageSync" (ByVal arg0 As c2fb_Fts5Storage Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 1501
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_int64
@@ -2171,7 +2171,7 @@ Function sqlite3Fts5StorageSync CDecl Alias "sqlite3Fts5StorageSync" (ByVal arg0
     Return local0
 End Function
 Function sqlite3Fts5StorageRollback CDecl Alias "sqlite3Fts5StorageRollback" (ByVal arg0 As c2fb_Fts5Storage Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 1517
     Dim c2fb_temp_0 As Long Ptr
     Dim c2fb_temp_1 As c2fb_c_int
@@ -2183,7 +2183,7 @@ Function sqlite3Fts5StorageRollback CDecl Alias "sqlite3Fts5StorageRollback" (By
     Return c2fb_external_sqlite3Fts5IndexRollback(CPtr(c2fb_Fts5Index Ptr, arg0->pIndex))
 End Function
 Function sqlite3Fts5StorageConfigValue CDecl Alias "sqlite3Fts5StorageConfigValue" (ByVal arg0 As c2fb_Fts5Storage Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As c2fb_sqlite3_value Ptr, ByVal arg3 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb source-path: ext/fts5/fts5_storage.c
 ' c2fb source-line: 1522
     Dim local0 As c2fb_sqlite3_stmt Ptr
     Dim local1 As c2fb_c_int

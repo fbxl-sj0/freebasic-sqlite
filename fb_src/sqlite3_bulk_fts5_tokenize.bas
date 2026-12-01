@@ -139,7 +139,7 @@ Private Sub fts5TokenizeAssert(ByVal bCondition As c2fb_c_int, ByVal zExpression
 End Sub
 #endif
 Private Sub fts5AsciiAddExceptions CDecl Alias "fts5AsciiAddExceptions" (ByVal arg0 As c2fb_AsciiTokenizer Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 41
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -163,12 +163,12 @@ Private Sub fts5AsciiAddExceptions CDecl Alias "fts5AsciiAddExceptions" (ByVal a
     c2fb_flow_0:
 End Sub
 Private Sub fts5AsciiDelete CDecl Alias "fts5AsciiDelete" (ByVal arg0 As c2fb_Fts5Tokenizer Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 57
     sqlite3_free(CPtr(Any Ptr, arg0))
 End Sub
 Private Function fts5AsciiCreate CDecl Alias "fts5AsciiCreate" (ByVal arg0 As Any Ptr, ByVal arg1 As Const ZString Ptr Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_Fts5Tokenizer Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 64
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_AsciiTokenizer Ptr
@@ -234,7 +234,7 @@ Private Function fts5AsciiCreate CDecl Alias "fts5AsciiCreate" (ByVal arg0 As An
     Return local0
 End Function
 Private Sub asciiFold CDecl Alias "asciiFold" (ByVal arg0 As ZString Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 105
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -263,7 +263,7 @@ Private Sub asciiFold CDecl Alias "asciiFold" (ByVal arg0 As ZString Ptr, ByVal 
     c2fb_flow_0:
 End Sub
 Private Function fts5AsciiTokenize CDecl Alias "fts5AsciiTokenize" (ByVal arg0 As c2fb_Fts5Tokenizer Ptr, ByVal arg1 As Any Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As Const ZString Ptr, ByVal arg4 As c2fb_c_int, ByVal arg5 As c2fb_callback_136) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 117
     Dim local0 As c2fb_AsciiTokenizer Ptr
     Dim local1 As c2fb_c_int
@@ -347,7 +347,7 @@ Private Function fts5AsciiTokenize CDecl Alias "fts5AsciiTokenize" (ByVal arg0 A
     Return local1
 End Function
 Private Function fts5UnicodeAddExceptions CDecl Alias "fts5UnicodeAddExceptions" (ByVal arg0 As c2fb_Unicode61Tokenizer Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 255
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -473,7 +473,7 @@ Private Function fts5UnicodeAddExceptions CDecl Alias "fts5UnicodeAddExceptions"
     Return local0
 End Function
 Private Function fts5UnicodeIsException CDecl Alias "fts5UnicodeIsException" (ByVal arg0 As c2fb_Unicode61Tokenizer Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 305
     Dim local0 As c2fb_c_int Ptr
     Dim local1 As c2fb_c_int
@@ -506,7 +506,7 @@ Private Function fts5UnicodeIsException CDecl Alias "fts5UnicodeIsException" (By
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Sub fts5UnicodeDelete CDecl Alias "fts5UnicodeDelete" (ByVal arg0 As c2fb_Fts5Tokenizer Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 329
     Dim local0 As c2fb_Unicode61Tokenizer Ptr
 
@@ -519,7 +519,7 @@ Private Sub fts5UnicodeDelete CDecl Alias "fts5UnicodeDelete" (ByVal arg0 As c2f
     Return
 End Sub
 Private Function unicodeSetCategories CDecl Alias "unicodeSetCategories" (ByVal arg0 As c2fb_Unicode61Tokenizer Ptr, ByVal arg1 As Const ZString Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 339
     Dim local0 As Const ZString Ptr
     Dim c2fb_temp_0 As Const ZString Ptr
@@ -549,7 +549,7 @@ Private Function unicodeSetCategories CDecl Alias "unicodeSetCategories" (ByVal 
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Function fts5UnicodeCreate CDecl Alias "fts5UnicodeCreate" (ByVal arg0 As Any Ptr, ByVal arg1 As Const ZString Ptr Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_Fts5Tokenizer Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 357
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_Unicode61Tokenizer Ptr
@@ -687,12 +687,12 @@ Private Function fts5UnicodeCreate CDecl Alias "fts5UnicodeCreate" (ByVal arg0 A
     Return local0
 End Function
 Private Function fts5UnicodeIsAlnum CDecl Alias "fts5UnicodeIsAlnum" (ByVal arg0 As c2fb_Unicode61Tokenizer Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 435
     Return (Cast(c2fb_c_int, (Cast(c2fb_c_int, arg0->aCategory(c2fb_external_sqlite3Fts5UnicodeCategory(Cast(c2fb_c_uint, arg1)))) Xor fts5UnicodeIsException(arg0, arg1))))
 End Function
 Private Function fts5UnicodeTokenize CDecl Alias "fts5UnicodeTokenize" (ByVal arg0 As c2fb_Fts5Tokenizer Ptr, ByVal arg1 As Any Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As Const ZString Ptr, ByVal arg4 As c2fb_c_int, ByVal arg5 As c2fb_callback_136) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 442
     Dim local0 As c2fb_Unicode61Tokenizer Ptr
     Dim local1 As c2fb_c_int
@@ -994,7 +994,7 @@ Private Function fts5UnicodeTokenize CDecl Alias "fts5UnicodeTokenize" (ByVal ar
     Return local1
 End Function
 Private Sub fts5PorterDelete CDecl Alias "fts5PorterDelete" (ByVal arg0 As c2fb_Fts5Tokenizer Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 564
     Dim local0 As c2fb_PorterTokenizer Ptr
 
@@ -1007,7 +1007,7 @@ Private Sub fts5PorterDelete CDecl Alias "fts5PorterDelete" (ByVal arg0 As c2fb_
     End If
 End Sub
 Private Function fts5PorterCreate CDecl Alias "fts5PorterCreate" (ByVal arg0 As Any Ptr, ByVal arg1 As Const ZString Ptr Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_Fts5Tokenizer Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 577
     Dim local0 As c2fb_fts5_api Ptr
     Dim local1 As c2fb_c_int
@@ -1078,12 +1078,12 @@ Private Function fts5PorterCreate CDecl Alias "fts5PorterCreate" (ByVal arg0 As 
     Return local1
 End Function
 Private Function fts5PorterIsVowel CDecl Alias "fts5PorterIsVowel" (ByVal arg0 As Byte, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 663
     Return ((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, arg0) = Cast(c2fb_c_int, 97))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, arg0) = Cast(c2fb_c_int, 101))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, arg0) = Cast(c2fb_c_int, 105))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, arg0) = Cast(c2fb_c_int, 111))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, arg0) = Cast(c2fb_c_int, 117))))) <> 0) OrElse (((-Cast(c2fb_c_int, (((arg1 <> 0) AndAlso ((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, arg0) = Cast(c2fb_c_int, 121))))) <> 0)))))) <> 0))))))
 End Function
 Private Function fts5PorterGobbleVC CDecl Alias "fts5PorterGobbleVC" (ByVal arg0 As ZString Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 669
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -1127,12 +1127,12 @@ Private Function fts5PorterGobbleVC CDecl Alias "fts5PorterGobbleVC" (ByVal arg0
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Function fts5Porter_MGt0 CDecl Alias "fts5Porter_MGt0" (ByVal arg0 As ZString Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 686
     Return (-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (fts5PorterGobbleVC(arg0, arg1, Cast(c2fb_c_int, &O0ULL)) = 0))) = 0)))
 End Function
 Private Function fts5Porter_MGt1 CDecl Alias "fts5Porter_MGt1" (ByVal arg0 As ZString Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 691
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -1146,7 +1146,7 @@ Private Function fts5Porter_MGt1 CDecl Alias "fts5Porter_MGt1" (ByVal arg0 As ZS
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Function fts5Porter_MEq1 CDecl Alias "fts5Porter_MEq1" (ByVal arg0 As ZString Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 701
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -1160,7 +1160,7 @@ Private Function fts5Porter_MEq1 CDecl Alias "fts5Porter_MEq1" (ByVal arg0 As ZS
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Function fts5Porter_Ostar CDecl Alias "fts5Porter_Ostar" (ByVal arg0 As ZString Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 711
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -1197,7 +1197,7 @@ Private Function fts5Porter_Ostar CDecl Alias "fts5Porter_Ostar" (ByVal arg0 As 
     End If
 End Function
 Private Function fts5Porter_MGt1_and_S_or_T CDecl Alias "fts5Porter_MGt1_and_S_or_T" (ByVal arg0 As ZString Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 728
 #ifdef SQLITE_DEBUG
     fts5TokenizeAssert(arg1 > 0, StrPtr(!"nStem>0"))
@@ -1206,7 +1206,7 @@ Private Function fts5Porter_MGt1_and_S_or_T CDecl Alias "fts5Porter_MGt1_and_S_o
     Return (-Cast(c2fb_c_int, (((((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, CPtr(Byte Ptr, arg0)[Cast(c2fb_c_int, (arg1 - Cast(c2fb_c_int, 1ULL)))]) = Cast(c2fb_c_int, 115))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, CPtr(Byte Ptr, arg0)[Cast(c2fb_c_int, (arg1 - Cast(c2fb_c_int, 1ULL)))]) = Cast(c2fb_c_int, 116))))) <> 0)))))) <> 0) AndAlso (fts5Porter_MGt1(arg0, arg1) <> 0)))))
 End Function
 Private Function fts5Porter_Vowel CDecl Alias "fts5Porter_Vowel" (ByVal arg0 As ZString Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 735
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -1227,7 +1227,7 @@ Private Function fts5Porter_Vowel CDecl Alias "fts5Porter_Vowel" (ByVal arg0 As 
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Function fts5PorterStep4 CDecl Alias "fts5PorterStep4" (ByVal arg0 As ZString Ptr, ByVal arg1 As c2fb_c_int Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 751
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -1430,7 +1430,7 @@ Private Function fts5PorterStep4 CDecl Alias "fts5PorterStep4" (ByVal arg0 As ZS
     Return local0
 End Function
 Private Function fts5PorterStep1B2 CDecl Alias "fts5PorterStep1B2" (ByVal arg0 As ZString Ptr, ByVal arg1 As c2fb_c_int Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 885
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -1482,7 +1482,7 @@ Private Function fts5PorterStep1B2 CDecl Alias "fts5PorterStep1B2" (ByVal arg0 A
     Return local0
 End Function
 Private Function fts5PorterStep2 CDecl Alias "fts5PorterStep2" (ByVal arg0 As ZString Ptr, ByVal arg1 As c2fb_c_int Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 919
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -1747,7 +1747,7 @@ Private Function fts5PorterStep2 CDecl Alias "fts5PorterStep2" (ByVal arg0 As ZS
     Return local0
 End Function
 Private Function fts5PorterStep3 CDecl Alias "fts5PorterStep3" (ByVal arg0 As ZString Ptr, ByVal arg1 As c2fb_c_int Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 1066
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -1838,7 +1838,7 @@ Private Function fts5PorterStep3 CDecl Alias "fts5PorterStep3" (ByVal arg0 As ZS
     Return local0
 End Function
 Private Function fts5PorterStep1B CDecl Alias "fts5PorterStep1B" (ByVal arg0 As ZString Ptr, ByVal arg1 As c2fb_c_int Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 1132
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -1889,7 +1889,7 @@ Private Function fts5PorterStep1B CDecl Alias "fts5PorterStep1B" (ByVal arg0 As 
     Return local0
 End Function
 Private Sub fts5PorterStep1A CDecl Alias "fts5PorterStep1A" (ByVal arg0 As ZString Ptr, ByVal arg1 As c2fb_c_int Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 1169
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int Ptr
@@ -1921,7 +1921,7 @@ Private Sub fts5PorterStep1A CDecl Alias "fts5PorterStep1A" (ByVal arg0 As ZStri
     End If
 End Sub
 Private Function fts5PorterCb CDecl Alias "fts5PorterCb" (ByVal arg0 As Any Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As Const ZString Ptr, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_c_int, ByVal arg5 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 1187
     Dim local0 As c2fb_PorterContext Ptr
     Dim local1 As ZString Ptr
@@ -1995,7 +1995,7 @@ Private Function fts5PorterCb CDecl Alias "fts5PorterCb" (ByVal arg0 As Any Ptr,
     Return CPtr(c2fb_callback_136, local0->xToken)(local0->pCtx, arg1, arg2, arg3, arg4, arg5)
 End Function
 Private Function fts5PorterTokenize CDecl Alias "fts5PorterTokenize" (ByVal arg0 As c2fb_Fts5Tokenizer Ptr, ByVal arg1 As Any Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As Const ZString Ptr, ByVal arg4 As c2fb_c_int, ByVal arg5 As Const ZString Ptr, ByVal arg6 As c2fb_c_int, ByVal arg7 As c2fb_callback_136) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 1256
     Dim local0 As c2fb_PorterTokenizer Ptr
     Dim local1 As c2fb_PorterContext
@@ -2022,12 +2022,12 @@ Private Function fts5PorterTokenize CDecl Alias "fts5PorterTokenize" (ByVal arg0
     Return CPtr(c2fb_callback_156, local0->tokenizer_v2.xTokenize)(CPtr(c2fb_Fts5Tokenizer Ptr, local0->pTokenizer), CPtr(Any Ptr, CPtr(c2fb_PorterContext Ptr, @(local1))), arg2, arg3, arg4, arg5, arg6, ProcPtr(fts5PorterCb))
 End Function
 Private Sub fts5TriDelete CDecl Alias "fts5TriDelete" (ByVal arg0 As c2fb_Fts5Tokenizer Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 1286
     sqlite3_free(CPtr(Any Ptr, arg0))
 End Sub
 Private Function fts5TriCreate CDecl Alias "fts5TriCreate" (ByVal arg0 As Any Ptr, ByVal arg1 As Const ZString Ptr Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_Fts5Tokenizer Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 1293
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_TrigramTokenizer Ptr
@@ -2128,7 +2128,7 @@ Private Function fts5TriCreate CDecl Alias "fts5TriCreate" (ByVal arg0 As Any Pt
     Return local0
 End Function
 Private Function fts5TriTokenize CDecl Alias "fts5TriTokenize" (ByVal arg0 As c2fb_Fts5Tokenizer Ptr, ByVal arg1 As Any Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As Const ZString Ptr, ByVal arg4 As c2fb_c_int, ByVal arg5 As c2fb_callback_136) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 1349
     Dim local0 As c2fb_TrigramTokenizer Ptr
     Dim local1 As c2fb_c_int
@@ -2494,7 +2494,7 @@ Private Function fts5TriTokenize CDecl Alias "fts5TriTokenize" (ByVal arg0 As c2
     Return local1
 End Function
 Function sqlite3Fts5TokenizerPattern CDecl Alias "sqlite3Fts5TokenizerPattern" (ByVal arg0 As c2fb_callback_154, ByVal arg1 As c2fb_Fts5Tokenizer Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 1434
     Dim local0 As c2fb_TrigramTokenizer Ptr
 
@@ -2507,7 +2507,7 @@ Function sqlite3Fts5TokenizerPattern CDecl Alias "sqlite3Fts5TokenizerPattern" (
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Function sqlite3Fts5TokenizerPreload CDecl Alias "sqlite3Fts5TokenizerPreload" (ByVal arg0 As c2fb_Fts5TokenizerConfig Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_tokenize.c
+' c2fb source-path: ext/fts5/fts5_tokenize.c
 ' c2fb source-line: 1452
     Return ((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((arg0->nArg >= Cast(c2fb_c_int, 1ULL))))) <> 0) AndAlso ((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, &O0ULL) = sqlite3_stricmp(arg0->azArg[Cast(c2fb_c_int, &O0ULL)], StrPtr(!"trigram")))))) <> 0))))))
 End Function

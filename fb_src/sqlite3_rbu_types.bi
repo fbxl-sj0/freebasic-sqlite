@@ -580,7 +580,7 @@ Type _c2fb_record_c2fb_rbu_file
 End Type
 
 ' c2fb source patterns:
-' c2fb emit source matched: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb emit source matched: ext/rbu/sqlite3rbu.c
 ' c2fb emit source matched: *
 ' c2fb forward declaration requests:
 ' c2fb add-forward-decl matched: *

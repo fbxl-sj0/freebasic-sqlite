@@ -412,7 +412,7 @@ Declare Function sqlite3Fts5IndexInit CDecl Alias "sqlite3Fts5IndexInit" (ByVal 
 #endif
 
 Private Function fts5IndexCorruptRowid CDecl Alias "fts5IndexCorruptRowid" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_int64) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 562
     Dim c2fb_temp_0 As Long Ptr
     Dim c2fb_temp_1 As c2fb_c_int
@@ -425,7 +425,7 @@ Private Function fts5IndexCorruptRowid CDecl Alias "fts5IndexCorruptRowid" (ByVa
     Return (Cast(c2fb_c_int, (Cast(c2fb_c_int, 11ULL) Or (Cast(c2fb_c_int, (Cast(c2fb_c_int, 1ULL) Shl Cast(c2fb_c_int, 8ULL)))))))
 End Function
 Private Function fts5IndexCorruptIter CDecl Alias "fts5IndexCorruptIter" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 572
     Dim c2fb_temp_0 As Long Ptr
     Dim c2fb_temp_1 As c2fb_c_int
@@ -438,7 +438,7 @@ Private Function fts5IndexCorruptIter CDecl Alias "fts5IndexCorruptIter" (ByVal 
     Return (Cast(c2fb_c_int, (Cast(c2fb_c_int, 11ULL) Or (Cast(c2fb_c_int, (Cast(c2fb_c_int, 1ULL) Shl Cast(c2fb_c_int, 8ULL)))))))
 End Function
 Private Function fts5IndexCorruptIdx CDecl Alias "fts5IndexCorruptIdx" (ByVal arg0 As c2fb_Fts5Index Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 582
     Dim c2fb_temp_0 As Long Ptr
     Dim c2fb_temp_1 As c2fb_c_int
@@ -451,7 +451,7 @@ Private Function fts5IndexCorruptIdx CDecl Alias "fts5IndexCorruptIdx" (ByVal ar
     Return (Cast(c2fb_c_int, (Cast(c2fb_c_int, 11ULL) Or (Cast(c2fb_c_int, (Cast(c2fb_c_int, 1ULL) Shl Cast(c2fb_c_int, 8ULL)))))))
 End Function
 Private Sub fts5PutU16 CDecl Alias "fts5PutU16" (ByVal arg0 As UByte Ptr, ByVal arg1 As UShort)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 712
     Dim c2fb_temp_0 As UByte Ptr
     Dim c2fb_temp_1 As UByte
@@ -466,22 +466,22 @@ Private Sub fts5PutU16 CDecl Alias "fts5PutU16" (ByVal arg0 As UByte Ptr, ByVal 
     (*c2fb_temp_2) = c2fb_temp_3
 End Sub
 Private Function fts5GetU16 CDecl Alias "fts5GetU16" (ByVal arg0 As Const UByte Ptr) As UShort
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 717
     Return Cast(c2fb_c_int, ((Cast(c2fb_c_int, (Cast(c2fb_c_int, Cast(UShort, arg0[Cast(c2fb_c_int, &O0ULL)])) Shl Cast(c2fb_c_int, 8ULL)))) + Cast(c2fb_c_int, arg0[Cast(c2fb_c_int, 1ULL)])))
 End Function
 Private Function fts5GetU64 CDecl Alias "fts5GetU64" (ByVal arg0 As UByte Ptr) As c2fb_uint64
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 726
     Return Cast(c2fb_uint64, (Cast(c2fb_uint64, (Cast(c2fb_uint64, (Cast(c2fb_uint64, (Cast(c2fb_uint64, (Cast(c2fb_uint64, (Cast(c2fb_uint64, ((Cast(c2fb_uint64, (Cast(c2fb_uint64, arg0[Cast(c2fb_c_int, &O0ULL)]) Shl Cast(c2fb_c_int, 56ULL)))) + (Cast(c2fb_uint64, (Cast(c2fb_uint64, arg0[Cast(c2fb_c_int, 1ULL)]) Shl Cast(c2fb_c_int, 48ULL)))))) + (Cast(c2fb_uint64, (Cast(c2fb_uint64, arg0[Cast(c2fb_c_int, 2ULL)]) Shl Cast(c2fb_c_int, 40ULL)))))) + (Cast(c2fb_uint64, (Cast(c2fb_uint64, arg0[Cast(c2fb_c_int, 3ULL)]) Shl Cast(c2fb_c_int, 32ULL)))))) + (Cast(c2fb_uint64, (Cast(c2fb_uint64, arg0[Cast(c2fb_c_int, 4ULL)]) Shl Cast(c2fb_c_int, 24ULL)))))) + (Cast(c2fb_uint64, (Cast(c2fb_uint64, arg0[Cast(c2fb_c_int, 5ULL)]) Shl Cast(c2fb_c_int, 16ULL)))))) + (Cast(c2fb_uint64, (Cast(c2fb_uint64, arg0[Cast(c2fb_c_int, 6ULL)]) Shl Cast(c2fb_c_int, 8ULL)))))) + (Cast(c2fb_uint64, (Cast(c2fb_uint64, arg0[Cast(c2fb_c_int, 7ULL)]) Shl Cast(c2fb_c_int, &O0ULL))))))
 End Function
 Private Function fts5GetU32 CDecl Alias "fts5GetU32" (ByVal arg0 As Const UByte Ptr) As c2fb_c_uint
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 742
     Return Cast(c2fb_c_uint, (Cast(c2fb_c_uint, (Cast(c2fb_c_uint, ((Cast(c2fb_c_uint, (Cast(c2fb_c_uint, arg0[Cast(c2fb_c_int, &O0ULL)]) Shl Cast(c2fb_c_int, 24ULL)))) + (Cast(c2fb_c_uint, (Cast(c2fb_c_uint, arg0[Cast(c2fb_c_int, 1ULL)]) Shl Cast(c2fb_c_int, 16ULL)))))) + (Cast(c2fb_c_uint, (Cast(c2fb_c_uint, arg0[Cast(c2fb_c_int, 2ULL)]) Shl Cast(c2fb_c_int, 8ULL)))))) + (Cast(c2fb_c_uint, (Cast(c2fb_c_uint, arg0[Cast(c2fb_c_int, 3ULL)]) Shl Cast(c2fb_c_int, &O0ULL))))))
 End Function
 Private Sub fts5PutU64 CDecl Alias "fts5PutU64" (ByVal arg0 As UByte Ptr, ByVal arg1 As c2fb_uint64)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 753
     Dim c2fb_temp_0 As UByte Ptr
     Dim c2fb_temp_1 As UByte
@@ -526,7 +526,7 @@ Private Sub fts5PutU64 CDecl Alias "fts5PutU64" (ByVal arg0 As UByte Ptr, ByVal 
     (*c2fb_temp_14) = c2fb_temp_15
 End Sub
 Private Sub fts5PutU32 CDecl Alias "fts5PutU32" (ByVal arg0 As UByte Ptr, ByVal arg1 As c2fb_c_uint)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 768
     Dim c2fb_temp_0 As UByte Ptr
     Dim c2fb_temp_1 As UByte
@@ -551,7 +551,7 @@ Private Sub fts5PutU32 CDecl Alias "fts5PutU32" (ByVal arg0 As UByte Ptr, ByVal 
     (*c2fb_temp_6) = c2fb_temp_7
 End Sub
 Private Function fts5IdxMalloc CDecl Alias "fts5IdxMalloc" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_int64) As Any Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 781
     Return CPtr(Any Ptr, c2fb_external_sqlite3Fts5MallocZero(CPtr(c2fb_c_int Ptr, @(arg0->rc)), arg1))
 End Function
@@ -921,7 +921,7 @@ Private Sub fts5AssertMultiIterSetup CDecl _
 End Sub
 #endif
 Private Function fts5BufferCompare CDecl Alias "fts5BufferCompare" (ByVal arg0 As c2fb_Fts5Buffer Ptr, ByVal arg1 As c2fb_Fts5Buffer Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 813
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -945,7 +945,7 @@ Private Function fts5BufferCompare CDecl Alias "fts5BufferCompare" (ByVal arg0 A
     Return (IIf((-Cast(c2fb_c_int, ((local1 = Cast(c2fb_c_int, &O0ULL))))), (Cast(c2fb_c_int, (arg0->n - arg1->n))), local1))
 End Function
 Private Function fts5LeafFirstTermOff CDecl Alias "fts5LeafFirstTermOff" (ByVal arg0 As c2fb_Fts5Data Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 822
     Dim local0 As c2fb_c_int
 
@@ -954,7 +954,7 @@ Private Function fts5LeafFirstTermOff CDecl Alias "fts5LeafFirstTermOff" (ByVal 
     Return local0
 End Function
 Private Sub fts5IndexCloseReader CDecl Alias "fts5IndexCloseReader" (ByVal arg0 As c2fb_Fts5Index Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 831
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_sqlite3_blob Ptr
@@ -982,7 +982,7 @@ Private Sub fts5IndexCloseReader CDecl Alias "fts5IndexCloseReader" (ByVal arg0 
     End If
 End Sub
 Private Function fts5DataRead CDecl Alias "fts5DataRead" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_int64) As c2fb_Fts5Data Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 847
     Dim local0 As c2fb_Fts5Data Ptr
     Dim local1 As c2fb_c_int
@@ -1125,12 +1125,12 @@ Private Function fts5DataRead CDecl Alias "fts5DataRead" (ByVal arg0 As c2fb_Fts
     Return local0
 End Function
 Private Sub fts5DataRelease CDecl Alias "fts5DataRelease" (ByVal arg0 As c2fb_Fts5Data Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 922
     sqlite3_free(CPtr(Any Ptr, arg0))
 End Sub
 Private Function fts5LeafRead CDecl Alias "fts5LeafRead" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_int64) As c2fb_Fts5Data Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 930
     Dim local0 As c2fb_Fts5Data Ptr
     Dim c2fb_temp_0 As Long Ptr
@@ -1160,7 +1160,7 @@ Private Function fts5LeafRead CDecl Alias "fts5LeafRead" (ByVal arg0 As c2fb_Fts
     Return local0
 End Function
 Private Function fts5IndexPrepareStmt CDecl Alias "fts5IndexPrepareStmt" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_sqlite3_stmt Ptr Ptr, ByVal arg2 As ZString Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 946
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As Long Ptr
@@ -1186,7 +1186,7 @@ Private Function fts5IndexPrepareStmt CDecl Alias "fts5IndexPrepareStmt" (ByVal 
     Return arg0->rc
 End Function
 Private Sub fts5DataWrite CDecl Alias "fts5DataWrite" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_int64, ByVal arg2 As Const UByte Ptr, ByVal arg3 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 972
     Dim local0 As c2fb_Fts5Config Ptr
     Dim c2fb_temp_0 As Long Ptr
@@ -1212,7 +1212,7 @@ Private Sub fts5DataWrite CDecl Alias "fts5DataWrite" (ByVal arg0 As c2fb_Fts5In
     sqlite3_bind_null(CPtr(Any Ptr, CPtr(c2fb_sqlite3_stmt Ptr, arg0->pWriter)), Cast(c2fb_c_int, 2ULL))
 End Sub
 Private Sub fts5DataDelete CDecl Alias "fts5DataDelete" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_int64, ByVal arg2 As c2fb_int64)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 996
     Dim local0 As c2fb_Fts5Config Ptr
     Dim local1 As ZString Ptr
@@ -1238,7 +1238,7 @@ Private Sub fts5DataDelete CDecl Alias "fts5DataDelete" (ByVal arg0 As c2fb_Fts5
     c2fb_temp_1 = Cast(c2fb_c_int, (*c2fb_temp_0))
 End Sub
 Private Sub fts5DataRemoveSegment CDecl Alias "fts5DataRemoveSegment" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5StructureSegment Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1017
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_int64
@@ -1272,7 +1272,7 @@ Private Sub fts5DataRemoveSegment CDecl Alias "fts5DataRemoveSegment" (ByVal arg
     End If
 End Sub
 Private Sub fts5StructureRelease CDecl Alias "fts5StructureRelease" (ByVal arg0 As c2fb_Fts5Structure Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1046
     Dim c2fb_temp_0 As Long Ptr
     Dim c2fb_temp_1 As c2fb_c_int
@@ -1311,7 +1311,7 @@ Private Sub fts5StructureRelease CDecl Alias "fts5StructureRelease" (ByVal arg0 
     End If
 End Sub
 Private Sub fts5StructureRef CDecl Alias "fts5StructureRef" (ByVal arg0 As c2fb_Fts5Structure Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1057
     Dim c2fb_temp_0 As Long Ptr
     Dim c2fb_temp_1 As c2fb_c_int
@@ -1321,20 +1321,20 @@ Private Sub fts5StructureRef CDecl Alias "fts5StructureRef" (ByVal arg0 As c2fb_
     (*c2fb_temp_0) = Cast(c2fb_c_int, Cast(c2fb_c_int, (c2fb_temp_1 + 1)))
 End Sub
 Function sqlite3Fts5StructureRef CDecl Alias "sqlite3Fts5StructureRef" (ByVal arg0 As c2fb_Fts5Index Ptr) As Any Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1061
     fts5StructureRef(CPtr(c2fb_Fts5Structure Ptr, arg0->pStruct))
     Return CPtr(Any Ptr, CPtr(c2fb_Fts5Structure Ptr, arg0->pStruct))
 End Function
 Sub sqlite3Fts5StructureRelease CDecl Alias "sqlite3Fts5StructureRelease" (ByVal arg0 As Any Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1065
     If arg0 Then
         fts5StructureRelease(CPtr(c2fb_Fts5Structure Ptr, arg0))
     End If
 End Sub
 Function sqlite3Fts5StructureTest CDecl Alias "sqlite3Fts5StructureTest" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As Any Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1070
     If (-Cast(c2fb_c_int, ((CPtr(c2fb_Fts5Structure Ptr, arg0->pStruct) <> CPtr(c2fb_Fts5Structure Ptr, arg1))))) Then
         Return Cast(c2fb_c_int, 4ULL)
@@ -1406,7 +1406,7 @@ Private Sub fts5StructureMakeWritable CDecl Alias "fts5StructureMakeWritable" (B
     End If
 End Sub
 Private Function fts5StructureDecode CDecl Alias "fts5StructureDecode" (ByVal arg0 As Const UByte Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_c_int Ptr, ByVal arg3 As c2fb_Fts5Structure Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1125
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -1627,7 +1627,7 @@ Private Function fts5StructureDecode CDecl Alias "fts5StructureDecode" (ByVal ar
     Return local0
 End Function
 Private Sub fts5StructureAddLevel CDecl Alias "fts5StructureAddLevel" (ByVal arg0 As c2fb_c_int Ptr, ByVal arg1 As c2fb_Fts5Structure Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1234
     Dim local0 As c2fb_Fts5Structure Ptr
     Dim local1 As c2fb_c_int
@@ -1669,7 +1669,7 @@ Private Sub fts5StructureAddLevel CDecl Alias "fts5StructureAddLevel" (ByVal arg
     End If
 End Sub
 Private Sub fts5StructureExtendLevel CDecl Alias "fts5StructureExtendLevel" (ByVal arg0 As c2fb_c_int Ptr, ByVal arg1 As c2fb_Fts5Structure Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1257
     Dim local0 As c2fb_Fts5StructureLevel Ptr
     Dim local1 As c2fb_Fts5StructureSegment Ptr
@@ -1713,7 +1713,7 @@ Private Sub fts5StructureExtendLevel CDecl Alias "fts5StructureExtendLevel" (ByV
     End If
 End Sub
 Private Function fts5StructureReadUncached CDecl Alias "fts5StructureReadUncached" (ByVal arg0 As c2fb_Fts5Index Ptr) As c2fb_Fts5Structure Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1286
     Dim local0 As c2fb_Fts5Structure Ptr
     Dim local1 As c2fb_Fts5Config Ptr
@@ -1761,7 +1761,7 @@ Private Function fts5StructureReadUncached CDecl Alias "fts5StructureReadUncache
     Return local0
 End Function
 Private Function fts5IndexDataVersion CDecl Alias "fts5IndexDataVersion" (ByVal arg0 As c2fb_Fts5Index Ptr) As c2fb_int64
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1316
     Dim local0 As c2fb_int64
     Dim c2fb_temp_0 As Long Ptr
@@ -1793,7 +1793,7 @@ Private Function fts5IndexDataVersion CDecl Alias "fts5IndexDataVersion" (ByVal 
     Return local0
 End Function
 Private Function fts5StructureRead CDecl Alias "fts5StructureRead" (ByVal arg0 As c2fb_Fts5Index Ptr) As c2fb_Fts5Structure Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1347
     Dim c2fb_temp_0 As c2fb_i64 Ptr
     Dim c2fb_temp_1 As c2fb_int64
@@ -1827,7 +1827,7 @@ Private Function fts5StructureRead CDecl Alias "fts5StructureRead" (ByVal arg0 A
     Return CPtr(c2fb_Fts5Structure Ptr, arg0->pStruct)
 End Function
 Private Sub fts5StructureInvalidate CDecl Alias "fts5StructureInvalidate" (ByVal arg0 As c2fb_Fts5Index Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1386
     Dim c2fb_temp_0 As c2fb_Fts5Structure_ Ptr Ptr
     Dim c2fb_temp_1 As c2fb_Fts5Structure Ptr
@@ -1857,7 +1857,7 @@ Private Function fts5StructureCountSegments CDecl Alias "fts5StructureCountSegme
 End Function
 #endif
 Private Sub fts5StructureWrite CDecl Alias "fts5StructureWrite" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5Structure Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1429
     Dim local0 As c2fb_Fts5Buffer
     Dim local1 As c2fb_c_int
@@ -1973,12 +1973,12 @@ Private Sub fts5StructureWrite CDecl Alias "fts5StructureWrite" (ByVal arg0 As c
     End If
 End Sub
 Private Function fts5SegmentSize CDecl Alias "fts5SegmentSize" (ByVal arg0 As c2fb_Fts5StructureSegment Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1496
     Return Cast(c2fb_c_int, (Cast(c2fb_c_int, (Cast(c2fb_c_int, 1ULL) + arg0->pgnoLast)) - arg0->pgnoFirst))
 End Function
 Private Sub fts5StructurePromoteTo CDecl Alias "fts5StructurePromoteTo" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_Fts5Structure Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1505
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -2037,7 +2037,7 @@ Private Sub fts5StructurePromoteTo CDecl Alias "fts5StructurePromoteTo" (ByVal a
     End If
 End Sub
 Private Sub fts5StructurePromote CDecl Alias "fts5StructurePromote" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_Fts5Structure Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1548
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -2119,7 +2119,7 @@ Private Sub fts5StructurePromote CDecl Alias "fts5StructurePromote" (ByVal arg0 
     End If
 End Sub
 Private Function fts5DlidxLvlNext CDecl Alias "fts5DlidxLvlNext" (ByVal arg0 As c2fb_Fts5DlidxLvl Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1599
     Dim local0 As c2fb_Fts5Data Ptr
     Dim c2fb_temp_0 As Long Ptr
@@ -2205,7 +2205,7 @@ Private Function fts5DlidxLvlNext CDecl Alias "fts5DlidxLvlNext" (ByVal arg0 As 
     Return arg0->bEof
 End Function
 Private Function fts5DlidxIterNextR CDecl Alias "fts5DlidxIterNextR" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5DlidxIter Ptr, ByVal arg2 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1631
     Dim local0 As c2fb_Fts5DlidxLvl Ptr
     Dim c2fb_temp_0 As Any Ptr
@@ -2236,12 +2236,12 @@ Private Function fts5DlidxIterNextR CDecl Alias "fts5DlidxIterNextR" (ByVal arg0
     Return CPtr(c2fb_Fts5DlidxLvl Ptr, (c2fb_Fts5DlidxIter_aLvl_tail_ptr(arg1)))[Cast(c2fb_c_int, &O0ULL)].bEof
 End Function
 Private Function fts5DlidxIterNext CDecl Alias "fts5DlidxIterNext" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5DlidxIter Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1651
     Return fts5DlidxIterNextR(arg0, arg1, Cast(c2fb_c_int, &O0ULL))
 End Function
 Private Function fts5DlidxIterFirst CDecl Alias "fts5DlidxIterFirst" (ByVal arg0 As c2fb_Fts5DlidxIter Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1666
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -2267,7 +2267,7 @@ Private Function fts5DlidxIterEof CDecl Alias "fts5DlidxIterEof" (ByVal arg0 As 
 End Function
 
 Private Sub fts5DlidxIterLast CDecl Alias "fts5DlidxIterLast" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5DlidxIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1679
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -2310,7 +2310,7 @@ Private Sub fts5DlidxIterLast CDecl Alias "fts5DlidxIterLast" (ByVal arg0 As c2f
     c2fb_flow_0:
 End Sub
 Private Function fts5DlidxLvlPrev CDecl Alias "fts5DlidxLvlPrev" (ByVal arg0 As c2fb_Fts5DlidxLvl Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1702
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As Long Ptr
@@ -2386,7 +2386,7 @@ Private Function fts5DlidxLvlPrev CDecl Alias "fts5DlidxLvlPrev" (ByVal arg0 As 
     Return arg0->bEof
 End Function
 Private Function fts5DlidxIterPrevR CDecl Alias "fts5DlidxIterPrevR" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5DlidxIter Ptr, ByVal arg2 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1735
     Dim local0 As c2fb_Fts5DlidxLvl Ptr
     Dim c2fb_temp_0 As Any Ptr
@@ -2427,12 +2427,12 @@ Private Function fts5DlidxIterPrevR CDecl Alias "fts5DlidxIterPrevR" (ByVal arg0
     Return CPtr(c2fb_Fts5DlidxLvl Ptr, (c2fb_Fts5DlidxIter_aLvl_tail_ptr(arg1)))[Cast(c2fb_c_int, &O0ULL)].bEof
 End Function
 Private Function fts5DlidxIterPrev CDecl Alias "fts5DlidxIterPrev" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5DlidxIter Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1758
     Return fts5DlidxIterPrevR(arg0, arg1, Cast(c2fb_c_int, &O0ULL))
 End Function
 Private Sub fts5DlidxIterFree CDecl Alias "fts5DlidxIterFree" (ByVal arg0 As c2fb_Fts5DlidxIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1765
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -2453,7 +2453,7 @@ Private Sub fts5DlidxIterFree CDecl Alias "fts5DlidxIterFree" (ByVal arg0 As c2f
     End If
 End Sub
 Private Function fts5DlidxIterInit CDecl Alias "fts5DlidxIterInit" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_c_int) As c2fb_Fts5DlidxIter Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1775
     Dim local0 As c2fb_Fts5DlidxIter Ptr
     Dim local1 As c2fb_c_int
@@ -2544,17 +2544,17 @@ Private Function fts5DlidxIterInit CDecl Alias "fts5DlidxIterInit" (ByVal arg0 A
     Return local0
 End Function
 Private Function fts5DlidxIterRowid CDecl Alias "fts5DlidxIterRowid" (ByVal arg0 As c2fb_Fts5DlidxIter Ptr) As c2fb_int64
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1825
     Return CPtr(c2fb_Fts5DlidxLvl Ptr, (c2fb_Fts5DlidxIter_aLvl_tail_ptr(arg0)))[Cast(c2fb_c_int, &O0ULL)].iRowid
 End Function
 Private Function fts5DlidxIterPgno CDecl Alias "fts5DlidxIterPgno" (ByVal arg0 As c2fb_Fts5DlidxIter Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1828
     Return CPtr(c2fb_Fts5DlidxLvl Ptr, (c2fb_Fts5DlidxIter_aLvl_tail_ptr(arg0)))[Cast(c2fb_c_int, &O0ULL)].iLeafPgno
 End Function
 Private Sub fts5SegIterNextPage CDecl Alias "fts5SegIterNextPage" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1835
     Dim local0 As c2fb_Fts5Data Ptr
     Dim local1 As c2fb_Fts5StructureSegment Ptr
@@ -2625,7 +2625,7 @@ Private Sub fts5SegIterNextPage CDecl Alias "fts5SegIterNextPage" (ByVal arg0 As
     End If
 End Sub
 Private Function fts5GetPoslistSize CDecl Alias "fts5GetPoslistSize" (ByVal arg0 As Const UByte Ptr, ByVal arg1 As c2fb_c_int Ptr, ByVal arg2 As c2fb_c_int Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1873
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -2663,7 +2663,7 @@ End Function
 
 
 Private Sub fts5SegIterLoadNPos CDecl Alias "fts5SegIterLoadNPos" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1894
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -2755,7 +2755,7 @@ Private Sub fts5SegIterLoadNPos CDecl Alias "fts5SegIterLoadNPos" (ByVal arg0 As
     End If
 End Sub
 Private Sub fts5SegIterLoadRowid CDecl Alias "fts5SegIterLoadRowid" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1923
     Dim local0 As UByte Ptr
     Dim local1 As c2fb_int64
@@ -2791,7 +2791,7 @@ Private Sub fts5SegIterLoadRowid CDecl Alias "fts5SegIterLoadRowid" (ByVal arg0 
     c2fb_temp_4 = Cast(c2fb_int64, (*c2fb_temp_3))
 End Sub
 Private Sub fts5SegIterLoadTerm CDecl Alias "fts5SegIterLoadTerm" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr, ByVal arg2 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1956
     Dim local0 As UByte Ptr
     Dim local1 As c2fb_int64
@@ -2862,7 +2862,7 @@ Private Sub fts5SegIterLoadTerm CDecl Alias "fts5SegIterLoadTerm" (ByVal arg0 As
     fts5SegIterLoadRowid(arg0, arg1)
 End Sub
 Private Sub fts5SegIterSetNext CDecl Alias "fts5SegIterSetNext" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 1989
     Type c2fb_callback_storage_0 As Sub CDecl(ByVal arg0 As c2fb_Fts5Index_ Ptr, ByVal arg1 As c2fb_Fts5SegIter_ Ptr, ByVal arg2 As Long Ptr)
     Dim c2fb_temp_0 As c2fb_callback_storage_0 Ptr
@@ -2894,7 +2894,7 @@ Private Sub fts5SegIterSetNext CDecl Alias "fts5SegIterSetNext" (ByVal arg0 As c
     End If
 End Sub
 Private Sub fts5SegIterAllocTombstone CDecl Alias "fts5SegIterAllocTombstone" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 2004
     Dim local0 As c2fb_int64
     Dim local1 As c2fb_int64
@@ -2930,7 +2930,7 @@ Private Sub fts5SegIterAllocTombstone CDecl Alias "fts5SegIterAllocTombstone" (B
     End If
 End Sub
 Private Sub fts5SegIterInit CDecl Alias "fts5SegIterInit" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5StructureSegment Ptr, ByVal arg2 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 2026
     Dim c2fb_temp_0 As Any Ptr
     Dim c2fb_temp_1 As c2fb_Fts5StructureSegment_ Ptr Ptr
@@ -2981,7 +2981,7 @@ Private Sub fts5SegIterInit CDecl Alias "fts5SegIterInit" (ByVal arg0 As c2fb_Ft
     End If
 End Sub
 Private Sub fts5SegIterReverseInitPage CDecl Alias "fts5SegIterReverseInitPage" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 2078
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -3095,7 +3095,7 @@ Private Sub fts5SegIterReverseInitPage CDecl Alias "fts5SegIterReverseInitPage" 
     fts5SegIterLoadNPos(arg0, arg1)
 End Sub
 Private Sub fts5SegIterReverseNewPage CDecl Alias "fts5SegIterReverseNewPage" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 2132
     Dim c2fb_temp_0 As c2fb_Fts5Data_ Ptr Ptr
     Dim c2fb_temp_1 As c2fb_Fts5Data Ptr
@@ -3198,7 +3198,7 @@ Private Sub fts5SegIterReverseNewPage CDecl Alias "fts5SegIterReverseNewPage" (B
     End If
 End Sub
 Private Function fts5MultiIterIsEmpty CDecl Alias "fts5MultiIterIsEmpty" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5Iter Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 2188
     Dim local0 As c2fb_Fts5SegIter Ptr
 
@@ -3206,7 +3206,7 @@ Private Function fts5MultiIterIsEmpty CDecl Alias "fts5MultiIterIsEmpty" (ByVal 
     Return ((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((arg0->rc = Cast(c2fb_c_int, &O0ULL))))) <> 0) AndAlso (CPtr(c2fb_Fts5Data Ptr, local0->pLeaf) <> 0) AndAlso ((-Cast(c2fb_c_int, ((local0->nPos = Cast(c2fb_c_int, &O0ULL))))) <> 0))))))
 End Function
 Private Sub fts5SegIterNext_Reverse CDecl Alias "fts5SegIterNext_Reverse" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr, ByVal arg2 As c2fb_c_int Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 2198
     Dim local0 As UByte Ptr
     Dim local1 As c2fb_c_int
@@ -3257,7 +3257,7 @@ Private Sub fts5SegIterNext_Reverse CDecl Alias "fts5SegIterNext_Reverse" (ByVal
     End If
 End Sub
 Private Sub fts5SegIterNext_None CDecl Alias "fts5SegIterNext_None" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr, ByVal arg2 As c2fb_c_int Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 2232
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -3390,7 +3390,7 @@ Private Sub fts5SegIterNext_None CDecl Alias "fts5SegIterNext_None" (ByVal arg0 
     c2fb_temp_25 = CPtr(c2fb_Fts5Data Ptr, (*c2fb_temp_24))
 End Sub
 Private Sub fts5SegIterNext CDecl Alias "fts5SegIterNext" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr, ByVal arg2 As c2fb_c_int Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 2305
     Dim local0 As c2fb_Fts5Data Ptr
     Dim local1 As c2fb_c_int
@@ -3642,7 +3642,7 @@ Private Sub fts5SegIterNext CDecl Alias "fts5SegIterNext" (ByVal arg0 As c2fb_Ft
     End If
 End Sub
 Private Sub fts5SegIterReverse CDecl Alias "fts5SegIterReverse" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 2436
     Dim local0 As c2fb_Fts5DlidxIter Ptr
     Dim local1 As c2fb_Fts5Data Ptr
@@ -3799,7 +3799,7 @@ Private Sub fts5SegIterReverse CDecl Alias "fts5SegIterReverse" (ByVal arg0 As c
     fts5SegIterReverseInitPage(arg0, arg1)
 End Sub
 Private Sub fts5SegIterLoadDlidx CDecl Alias "fts5SegIterLoadDlidx" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 2527
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -3821,7 +3821,7 @@ Private Sub fts5SegIterLoadDlidx CDecl Alias "fts5SegIterLoadDlidx" (ByVal arg0 
     c2fb_temp_1 = CPtr(c2fb_Fts5DlidxIter Ptr, (*c2fb_temp_0))
 End Sub
 Private Sub fts5LeafSeek CDecl Alias "fts5LeafSeek" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_Fts5SegIter Ptr, ByVal arg3 As Const UByte Ptr, ByVal arg4 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 2561
     Dim local0 As c2fb_c_uint
     Dim local1 As Const UByte Ptr
@@ -4059,7 +4059,7 @@ Private Sub fts5LeafSeek CDecl Alias "fts5LeafSeek" (ByVal arg0 As c2fb_Fts5Inde
     fts5SegIterLoadNPos(arg0, arg2)
 End Sub
 Private Function fts5IdxSelectStmt CDecl Alias "fts5IdxSelectStmt" (ByVal arg0 As c2fb_Fts5Index Ptr) As c2fb_sqlite3_stmt Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 2691
     Dim local0 As c2fb_Fts5Config Ptr
 
@@ -4070,7 +4070,7 @@ Private Function fts5IdxSelectStmt CDecl Alias "fts5IdxSelectStmt" (ByVal arg0 A
     Return CPtr(c2fb_sqlite3_stmt Ptr, arg0->pIdxSelect)
 End Function
 Private Sub fts5SegIterSeekInit CDecl Alias "fts5SegIterSeekInit" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As Const UByte Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_Fts5StructureSegment Ptr, ByVal arg5 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 2710
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -4174,7 +4174,7 @@ Private Sub fts5SegIterSeekInit CDecl Alias "fts5SegIterSeekInit" (ByVal arg0 As
     ' C unused-parameter annotation
 End Sub
 Private Function fts5IdxNextStmt CDecl Alias "fts5IdxNextStmt" (ByVal arg0 As c2fb_Fts5Index Ptr) As c2fb_sqlite3_stmt Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 2792
     Dim local0 As c2fb_Fts5Config Ptr
 
@@ -4185,7 +4185,7 @@ Private Function fts5IdxNextStmt CDecl Alias "fts5IdxNextStmt" (ByVal arg0 As c2
     Return CPtr(c2fb_sqlite3_stmt Ptr, arg0->pIdxNextSelect)
 End Function
 Private Sub fts5SegIterNextInit CDecl Alias "fts5SegIterNextInit" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_Fts5StructureSegment Ptr, ByVal arg4 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 2810
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -4295,7 +4295,7 @@ Private Sub fts5SegIterNextInit CDecl Alias "fts5SegIterNextInit" (ByVal arg0 As
     End If
 End Sub
 Private Sub fts5SegIterHashInit CDecl Alias "fts5SegIterHashInit" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As Const UByte Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 2873
     Dim local0 As c2fb_c_int
     Dim local1 As Const UByte Ptr
@@ -4412,7 +4412,7 @@ Private Sub fts5SegIterHashInit CDecl Alias "fts5SegIterHashInit" (ByVal arg0 As
     fts5SegIterSetNext(arg0, arg4)
 End Sub
 Private Sub fts5IndexFreeArray CDecl Alias "fts5IndexFreeArray" (ByVal arg0 As c2fb_Fts5Data Ptr Ptr, ByVal arg1 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 2940
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -4433,7 +4433,7 @@ Private Sub fts5IndexFreeArray CDecl Alias "fts5IndexFreeArray" (ByVal arg0 As c
     End If
 End Sub
 Private Sub fts5TombstoneArrayDelete CDecl Alias "fts5TombstoneArrayDelete" (ByVal arg0 As c2fb_Fts5TombstoneArray Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 2954
     Dim c2fb_temp_0 As Long Ptr
     Dim c2fb_temp_1 As c2fb_c_int
@@ -4461,7 +4461,7 @@ Private Sub fts5TombstoneArrayDelete CDecl Alias "fts5TombstoneArrayDelete" (ByV
     End If
 End Sub
 Private Sub fts5SegIterClear CDecl Alias "fts5SegIterClear" (ByVal arg0 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 2970
     Dim c2fb_temp_0 As Any Ptr
 
@@ -4474,7 +4474,7 @@ Private Sub fts5SegIterClear CDecl Alias "fts5SegIterClear" (ByVal arg0 As c2fb_
     c2fb_temp_0 = CPtr(Any Ptr, c2fb_crt_memset(CPtr(Any Ptr, arg0), Cast(c2fb_c_int, &O0ULL), Cast(c2fb_size_t, SizeOf(c2fb_Fts5SegIter))))
 End Sub
 Private Function fts5MultiIterDoCompare CDecl Alias "fts5MultiIterDoCompare" (ByVal arg0 As c2fb_Fts5Iter Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3075
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -4567,7 +4567,7 @@ Private Function fts5MultiIterDoCompare CDecl Alias "fts5MultiIterDoCompare" (By
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Sub fts5SegIterGotoPage CDecl Alias "fts5SegIterGotoPage" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr, ByVal arg2 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3129
     Dim c2fb_temp_0 As c2fb_Fts5Data_ Ptr Ptr
     Dim c2fb_temp_1 As c2fb_Fts5Data Ptr
@@ -4624,7 +4624,7 @@ Private Sub fts5SegIterGotoPage CDecl Alias "fts5SegIterGotoPage" (ByVal arg0 As
     End If
 End Sub
 Private Sub fts5SegIterNextFrom CDecl Alias "fts5SegIterNextFrom" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr, ByVal arg2 As c2fb_int64)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3169
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_Fts5DlidxIter Ptr
@@ -4700,7 +4700,7 @@ Private Sub fts5SegIterNextFrom CDecl Alias "fts5SegIterNextFrom" (ByVal arg0 As
     c2fb_flow_4:
 End Sub
 Private Sub fts5MultiIterFree CDecl Alias "fts5MultiIterFree" (ByVal arg0 As c2fb_Fts5Iter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3222
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -4722,7 +4722,7 @@ Private Sub fts5MultiIterFree CDecl Alias "fts5MultiIterFree" (ByVal arg0 As c2f
     End If
 End Sub
 Private Sub fts5MultiIterAdvanced CDecl Alias "fts5MultiIterAdvanced" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5Iter Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3233
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -4753,7 +4753,7 @@ Private Sub fts5MultiIterAdvanced CDecl Alias "fts5MultiIterAdvanced" (ByVal arg
     c2fb_flow_0:
 End Sub
 Private Function fts5MultiIterAdvanceRowid CDecl Alias "fts5MultiIterAdvanceRowid" (ByVal arg0 As c2fb_Fts5Iter Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_Fts5SegIter Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3261
     Dim local0 As c2fb_Fts5SegIter Ptr
     Dim local1 As c2fb_c_int
@@ -4830,7 +4830,7 @@ Private Function fts5MultiIterAdvanceRowid CDecl Alias "fts5MultiIterAdvanceRowi
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Sub fts5MultiIterSetEof CDecl Alias "fts5MultiIterSetEof" (ByVal arg0 As c2fb_Fts5Iter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3304
     Dim local0 As c2fb_Fts5SegIter Ptr
     Dim c2fb_temp_0 As c2fb_u8 Ptr
@@ -4849,7 +4849,7 @@ Private Sub fts5MultiIterSetEof CDecl Alias "fts5MultiIterSetEof" (ByVal arg0 As
     c2fb_temp_3 = Cast(c2fb_int64, (*c2fb_temp_2))
 End Sub
 Private Function fts5IndexTombstoneQuery CDecl Alias "fts5IndexTombstoneQuery" (ByVal arg0 As c2fb_Fts5Data Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_uint64) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3324
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -4906,7 +4906,7 @@ Private Function fts5IndexTombstoneQuery CDecl Alias "fts5IndexTombstoneQuery" (
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Function fts5MultiIterIsDeleted CDecl Alias "fts5MultiIterIsDeleted" (ByVal arg0 As c2fb_Fts5Iter Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3360
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_Fts5SegIter Ptr
@@ -4934,7 +4934,7 @@ Private Function fts5MultiIterIsDeleted CDecl Alias "fts5MultiIterIsDeleted" (By
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Sub fts5MultiIterNext CDecl Alias "fts5MultiIterNext" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5Iter Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_int64)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3396
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -4979,7 +4979,7 @@ Private Sub fts5MultiIterNext CDecl Alias "fts5MultiIterNext" (ByVal arg0 As c2f
     c2fb_flow_0:
 End Sub
 Private Sub fts5MultiIterNext2 CDecl Alias "fts5MultiIterNext2" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5Iter Ptr, ByVal arg2 As c2fb_c_int Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3436
     Dim c2fb_temp_0 As c2fb_c_int Ptr
     Dim c2fb_temp_1 As c2fb_c_int
@@ -5016,12 +5016,12 @@ Private Sub fts5MultiIterNext2 CDecl Alias "fts5MultiIterNext2" (ByVal arg0 As c
     End If
 End Sub
 Private Sub fts5IterSetOutputs_Noop CDecl Alias "fts5IterSetOutputs_Noop" (ByVal arg0 As c2fb_Fts5Iter Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3466
     ' C unused-parameter annotation
 End Sub
 Private Function fts5MultiIterAlloc CDecl Alias "fts5MultiIterAlloc" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_c_int) As c2fb_Fts5Iter Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3470
     Dim local0 As c2fb_Fts5Iter Ptr
     Dim local1 As c2fb_int64
@@ -5072,7 +5072,7 @@ Private Function fts5MultiIterAlloc CDecl Alias "fts5MultiIterAlloc" (ByVal arg0
     Return local0
 End Function
 Private Sub fts5PoslistCallback CDecl Alias "fts5PoslistCallback" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As Any Ptr, ByVal arg2 As Const UByte Ptr, ByVal arg3 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3491
     Dim c2fb_temp_0 As Any Ptr
     Dim c2fb_temp_1 As Long Ptr
@@ -5102,7 +5102,7 @@ Private Function fts5IndexColsetTest CDecl Alias "fts5IndexColsetTest" (ByVal ar
 End Function
 
 Private Sub fts5PoslistOffsetsCallback CDecl Alias "fts5PoslistOffsetsCallback" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As Any Ptr, ByVal arg2 As Const UByte Ptr, ByVal arg3 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3529
     Dim local0 As c2fb_PoslistOffsetsCtx Ptr
     Dim local1 As c2fb_c_int
@@ -5149,7 +5149,7 @@ Private Sub fts5PoslistOffsetsCallback CDecl Alias "fts5PoslistOffsetsCallback" 
     End If
 End Sub
 Private Sub fts5PoslistFilterCallback CDecl Alias "fts5PoslistFilterCallback" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As Any Ptr, ByVal arg2 As Const UByte Ptr, ByVal arg3 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3552
     Dim local0 As c2fb_PoslistCallbackCtx Ptr
     Dim local1 As c2fb_c_int
@@ -5293,7 +5293,7 @@ Private Sub fts5PoslistFilterCallback CDecl Alias "fts5PoslistFilterCallback" (B
     End If
 End Sub
 Private Sub fts5ChunkIterate CDecl Alias "fts5ChunkIterate" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr, ByVal arg2 As Any Ptr, ByVal arg3 As c2fb_callback_355)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3603
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_Fts5Data Ptr
@@ -5361,7 +5361,7 @@ Private Sub fts5ChunkIterate CDecl Alias "fts5ChunkIterate" (ByVal arg0 As c2fb_
     c2fb_flow_0:
 End Sub
 Private Sub fts5SegiterPoslist CDecl Alias "fts5SegiterPoslist" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr, ByVal arg2 As c2fb_Fts5Colset Ptr, ByVal arg3 As c2fb_Fts5Buffer Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3653
     Dim c2fb_temp_0 As Any Ptr
     Dim local0 As c2fb_PoslistCallbackCtx
@@ -5511,7 +5511,7 @@ Private Sub fts5IndexExtractColset CDecl Alias "fts5IndexExtractColset" (ByVal a
 End Sub
 
 Private Sub fts5IterSetOutputs_None CDecl Alias "fts5IterSetOutputs_None" (ByVal arg0 As c2fb_Fts5Iter Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3758
     Dim c2fb_temp_0 As c2fb_i64 Ptr
     Dim c2fb_temp_1 As c2fb_int64
@@ -5529,7 +5529,7 @@ Private Sub fts5IterSetOutputs_None CDecl Alias "fts5IterSetOutputs_None" (ByVal
     c2fb_temp_3 = Cast(c2fb_c_int, (*c2fb_temp_2))
 End Sub
 Private Sub fts5IterSetOutputs_Nocolset CDecl Alias "fts5IterSetOutputs_Nocolset" (ByVal arg0 As c2fb_Fts5Iter Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3768
     Dim c2fb_temp_0 As c2fb_i64 Ptr
     Dim c2fb_temp_1 As c2fb_int64
@@ -5565,7 +5565,7 @@ Private Sub fts5IterSetOutputs_Nocolset CDecl Alias "fts5IterSetOutputs_Nocolset
     End If
 End Sub
 Private Sub fts5IterSetOutputs_ZeroColset CDecl Alias "fts5IterSetOutputs_ZeroColset" (ByVal arg0 As c2fb_Fts5Iter Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3793
     Dim c2fb_temp_0 As Long Ptr
     Dim c2fb_temp_1 As c2fb_c_int
@@ -5583,7 +5583,7 @@ Private Sub fts5IterSetOutputs_ZeroColset CDecl Alias "fts5IterSetOutputs_ZeroCo
     c2fb_temp_3 = Cast(UByte, (*c2fb_temp_2))
 End Sub
 Private Sub fts5IterSetOutputs_Col CDecl Alias "fts5IterSetOutputs_Col" (ByVal arg0 As c2fb_Fts5Iter Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3804
     Dim c2fb_temp_0 As c2fb_i64 Ptr
     Dim c2fb_temp_1 As c2fb_int64
@@ -5608,7 +5608,7 @@ Private Sub fts5IterSetOutputs_Col CDecl Alias "fts5IterSetOutputs_Col" (ByVal a
     c2fb_temp_5 = Cast(c2fb_c_int, (*c2fb_temp_4))
 End Sub
 Private Sub fts5IterSetOutputs_Full CDecl Alias "fts5IterSetOutputs_Full" (ByVal arg0 As c2fb_Fts5Iter Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3865
     Dim local0 As c2fb_Fts5Colset Ptr
     Dim c2fb_temp_0 As c2fb_i64 Ptr
@@ -5744,7 +5744,7 @@ Private Sub fts5IterSetOutputCb CDecl Alias "fts5IterSetOutputCb" (ByVal arg0 As
 End Sub
 
 Private Sub fts5MultiIterFinishSetup CDecl Alias "fts5MultiIterFinishSetup" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5Iter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3926
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -5787,7 +5787,7 @@ Private Sub fts5MultiIterFinishSetup CDecl Alias "fts5MultiIterFinishSetup" (ByV
     End If
 End Sub
 Private Sub fts5MultiIterNew CDecl Alias "fts5MultiIterNew" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5Structure Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_Fts5Colset Ptr, ByVal arg4 As Const UByte Ptr, ByVal arg5 As c2fb_c_int, ByVal arg6 As c2fb_c_int, ByVal arg7 As c2fb_c_int, ByVal arg8 As c2fb_Fts5Iter Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 3960
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -5955,7 +5955,7 @@ Private Sub fts5MultiIterNew CDecl Alias "fts5MultiIterNew" (ByVal arg0 As c2fb_
     Return
 End Sub
 Private Sub fts5MultiIterNew2 CDecl Alias "fts5MultiIterNew2" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5Data Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_Fts5Iter Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4049
     Dim local0 As c2fb_Fts5Iter Ptr
     Dim c2fb_temp_0 As c2fb_Fts5Iter Ptr
@@ -6035,20 +6035,20 @@ Private Sub fts5MultiIterNew2 CDecl Alias "fts5MultiIterNew2" (ByVal arg0 As c2f
     fts5DataRelease(arg1)
 End Sub
 Private Function fts5MultiIterEof CDecl Alias "fts5MultiIterEof" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5Iter Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4088
     ' C unused-parameter annotation
     ' C unused-parameter annotation
     Return ((-Cast(c2fb_c_int, (((arg0->rc <> 0) OrElse (arg1->base.bEof <> 0))))))
 End Function
 Private Function fts5MultiIterRowid CDecl Alias "fts5MultiIterRowid" (ByVal arg0 As c2fb_Fts5Iter Ptr) As c2fb_int64
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4101
     ' C unused-parameter annotation
     Return CPtr(c2fb_Fts5SegIter Ptr, (c2fb_Fts5Iter_aSeg_tail_ptr(arg0)))[CPtr(c2fb_Fts5CResult Ptr, CPtr(c2fb_Fts5CResult Ptr, arg0->aFirst))[Cast(c2fb_c_int, 1ULL)].iFirst].iRowid
 End Function
 Private Sub fts5MultiIterNextFrom CDecl Alias "fts5MultiIterNextFrom" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5Iter Ptr, ByVal arg2 As c2fb_int64)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4109
     Dim local0 As c2fb_int64
     Dim c2fb_temp_0 As c2fb_int64
@@ -6072,7 +6072,7 @@ Private Sub fts5MultiIterNextFrom CDecl Alias "fts5MultiIterNextFrom" (ByVal arg
     c2fb_flow_0:
 End Sub
 Private Function fts5MultiIterTerm CDecl Alias "fts5MultiIterTerm" (ByVal arg0 As c2fb_Fts5Iter Ptr, ByVal arg1 As c2fb_c_int Ptr) As Const UByte Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4128
     Dim local0 As c2fb_Fts5SegIter Ptr
     Dim c2fb_temp_0 As c2fb_c_int Ptr
@@ -6085,7 +6085,7 @@ Private Function fts5MultiIterTerm CDecl Alias "fts5MultiIterTerm" (ByVal arg0 A
     Return CPtr(Const UByte Ptr, local0->term.p)
 End Function
 Private Function fts5AllocateSegid CDecl Alias "fts5AllocateSegid" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5Structure Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4143
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As Long Ptr
@@ -6173,7 +6173,7 @@ Private Function fts5AllocateSegid CDecl Alias "fts5AllocateSegid" (ByVal arg0 A
     Return local0
 End Function
 Private Sub fts5IndexDiscardData CDecl Alias "fts5IndexDiscardData" (ByVal arg0 As c2fb_Fts5Index Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4200
     Dim c2fb_temp_0 As Long Ptr
     Dim c2fb_temp_1 As c2fb_c_int
@@ -6206,7 +6206,7 @@ Private Sub fts5IndexDiscardData CDecl Alias "fts5IndexDiscardData" (ByVal arg0 
     c2fb_temp_7 = Cast(c2fb_c_int, (*c2fb_temp_6))
 End Sub
 Private Function fts5PrefixCompress CDecl Alias "fts5PrefixCompress" (ByVal arg0 As c2fb_c_int, ByVal arg1 As Const UByte Ptr, ByVal arg2 As Const UByte Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4218
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -6227,7 +6227,7 @@ Private Function fts5PrefixCompress CDecl Alias "fts5PrefixCompress" (ByVal arg0
     Return local0
 End Function
 Private Sub fts5WriteDlidxClear CDecl Alias "fts5WriteDlidxClear" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegWriter Ptr, ByVal arg2 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4226
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -6271,7 +6271,7 @@ Private Sub fts5WriteDlidxClear CDecl Alias "fts5WriteDlidxClear" (ByVal arg0 As
     c2fb_flow_0:
 End Sub
 Private Function fts5WriteDlidxGrow CDecl Alias "fts5WriteDlidxGrow" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegWriter Ptr, ByVal arg2 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4252
     Dim local0 As c2fb_Fts5DlidxWriter Ptr
     Dim c2fb_temp_0 As Long Ptr
@@ -6306,7 +6306,7 @@ Private Function fts5WriteDlidxGrow CDecl Alias "fts5WriteDlidxGrow" (ByVal arg0
     Return arg0->rc
 End Function
 Private Function fts5WriteFlushDlidx CDecl Alias "fts5WriteFlushDlidx" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegWriter Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4278
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -6326,7 +6326,7 @@ Private Function fts5WriteFlushDlidx CDecl Alias "fts5WriteFlushDlidx" (ByVal ar
     Return local0
 End Function
 Private Sub fts5WriteFlushBtree CDecl Alias "fts5WriteFlushBtree" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegWriter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4302
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -6364,7 +6364,7 @@ Private Sub fts5WriteFlushBtree CDecl Alias "fts5WriteFlushBtree" (ByVal arg0 As
     c2fb_temp_4 = Cast(c2fb_c_int, (*c2fb_temp_3))
 End Sub
 Private Sub fts5WriteBtreeTerm CDecl Alias "fts5WriteBtreeTerm" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegWriter Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As Const UByte Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4331
     Dim c2fb_temp_0 As Long Ptr
     Dim c2fb_temp_1 As c2fb_c_int
@@ -6379,7 +6379,7 @@ Private Sub fts5WriteBtreeTerm CDecl Alias "fts5WriteBtreeTerm" (ByVal arg0 As c
     End If
 End Sub
 Private Sub fts5WriteBtreeNoTerm CDecl Alias "fts5WriteBtreeNoTerm" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegWriter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4347
     Dim local0 As c2fb_Fts5DlidxWriter Ptr
     Dim c2fb_temp_0 As Long Ptr
@@ -6399,7 +6399,7 @@ Private Sub fts5WriteBtreeNoTerm CDecl Alias "fts5WriteBtreeNoTerm" (ByVal arg0 
     (*c2fb_temp_0) = Cast(c2fb_c_int, Cast(c2fb_c_int, (c2fb_temp_1 + 1)))
 End Sub
 Private Function fts5DlidxExtractFirstRowid CDecl Alias "fts5DlidxExtractFirstRowid" (ByVal arg0 As c2fb_Fts5Buffer Ptr) As c2fb_int64
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4363
     Dim local0 As c2fb_int64
     Dim local1 As c2fb_c_int
@@ -6413,7 +6413,7 @@ Private Function fts5DlidxExtractFirstRowid CDecl Alias "fts5DlidxExtractFirstRo
     Return local0
 End Function
 Private Sub fts5WriteDlidxAppend CDecl Alias "fts5WriteDlidxAppend" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegWriter Ptr, ByVal arg2 As c2fb_int64)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4377
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -6521,7 +6521,7 @@ Private Sub fts5WriteDlidxAppend CDecl Alias "fts5WriteDlidxAppend" (ByVal arg0 
     c2fb_flow_0:
 End Sub
 Private Sub fts5WriteFlushLeaf CDecl Alias "fts5WriteFlushLeaf" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegWriter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4437
     Static local0(0 To 3) As UByte = {Cast(UByte, Cast(c2fb_c_int, &H00ULL)), Cast(UByte, Cast(c2fb_c_int, &H00ULL)), Cast(UByte, Cast(c2fb_c_int, &H00ULL)), Cast(UByte, Cast(c2fb_c_int, &H00ULL))}
     Dim local1 As c2fb_Fts5PageWriter Ptr
@@ -6588,7 +6588,7 @@ Private Sub fts5WriteFlushLeaf CDecl Alias "fts5WriteFlushLeaf" (ByVal arg0 As c
     c2fb_temp_10 = Cast(UByte, (*c2fb_temp_9))
 End Sub
 Private Sub fts5WriteAppendTerm CDecl Alias "fts5WriteAppendTerm" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegWriter Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As Const UByte Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4483
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_Fts5PageWriter Ptr
@@ -6694,7 +6694,7 @@ Private Sub fts5WriteAppendTerm CDecl Alias "fts5WriteAppendTerm" (ByVal arg0 As
     c2fb_temp_16 = Cast(c2fb_c_int, (*c2fb_temp_15))
 End Sub
 Private Sub fts5WriteAppendRowid CDecl Alias "fts5WriteAppendRowid" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegWriter Ptr, ByVal arg2 As c2fb_int64)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4564
     Dim local0 As c2fb_Fts5PageWriter Ptr
     Dim c2fb_temp_0 As c2fb_i64 Ptr
@@ -6734,7 +6734,7 @@ Private Sub fts5WriteAppendRowid CDecl Alias "fts5WriteAppendRowid" (ByVal arg0 
     End If
 End Sub
 Private Sub fts5WriteAppendPoslistData CDecl Alias "fts5WriteAppendPoslistData" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegWriter Ptr, ByVal arg2 As Const UByte Ptr, ByVal arg3 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4599
     Dim local0 As c2fb_Fts5PageWriter Ptr
     Dim local1 As Const UByte Ptr
@@ -6778,7 +6778,7 @@ Private Sub fts5WriteAppendPoslistData CDecl Alias "fts5WriteAppendPoslistData" 
     End If
 End Sub
 Private Sub fts5WriteFinish CDecl Alias "fts5WriteFinish" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegWriter Ptr, ByVal arg2 As c2fb_c_int Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4633
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_Fts5PageWriter Ptr
@@ -6821,7 +6821,7 @@ Private Sub fts5WriteFinish CDecl Alias "fts5WriteFinish" (ByVal arg0 As c2fb_Ft
     sqlite3_free(CPtr(Any Ptr, CPtr(c2fb_Fts5DlidxWriter Ptr, arg1->aDlidx)))
 End Sub
 Private Sub fts5WriteInit CDecl Alias "fts5WriteInit" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegWriter Ptr, ByVal arg2 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4661
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As Any Ptr
@@ -6881,7 +6881,7 @@ Private Sub fts5WriteInit CDecl Alias "fts5WriteInit" (ByVal arg0 As c2fb_Fts5In
     End If
 End Sub
 Private Sub fts5TrimSegments CDecl Alias "fts5TrimSegments" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5Iter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4708
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_Fts5Buffer
@@ -6976,7 +6976,7 @@ Private Sub fts5TrimSegments CDecl Alias "fts5TrimSegments" (ByVal arg0 As c2fb_
     c2fb_external_sqlite3Fts5BufferFree(CPtr(c2fb_Fts5Buffer Ptr, @(local1)))
 End Sub
 Private Sub fts5MergeChunkCallback CDecl Alias "fts5MergeChunkCallback" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As Any Ptr, ByVal arg2 As Const UByte Ptr, ByVal arg3 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4774
     Dim local0 As c2fb_Fts5SegWriter Ptr
 
@@ -6984,7 +6984,7 @@ Private Sub fts5MergeChunkCallback CDecl Alias "fts5MergeChunkCallback" (ByVal a
     fts5WriteAppendPoslistData(arg0, local0, arg2, arg3)
 End Sub
 Private Sub fts5IndexMergeLevel CDecl Alias "fts5IndexMergeLevel" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5Structure Ptr Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_c_int Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4786
     Dim local0 As c2fb_Fts5Structure Ptr
     Dim local1 As c2fb_Fts5StructureLevel Ptr
@@ -7267,7 +7267,7 @@ Private Sub fts5IndexMergeLevel CDecl Alias "fts5IndexMergeLevel" (ByVal arg0 As
     End If
 End Sub
 Private Function fts5IndexFindDeleteMerge CDecl Alias "fts5IndexFindDeleteMerge" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5Structure Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4948
     Dim local0 As c2fb_Fts5Config Ptr
     Dim local1 As c2fb_c_int
@@ -7333,7 +7333,7 @@ Private Function fts5IndexFindDeleteMerge CDecl Alias "fts5IndexFindDeleteMerge"
     Return local1
 End Function
 Private Function fts5IndexMerge CDecl Alias "fts5IndexMerge" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5Structure Ptr Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 4987
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -7412,7 +7412,7 @@ Private Function fts5IndexMerge CDecl Alias "fts5IndexMerge" (ByVal arg0 As c2fb
     Return local1
 End Function
 Private Sub fts5IndexAutomerge CDecl Alias "fts5IndexAutomerge" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5Structure Ptr Ptr, ByVal arg2 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 5043
     Dim local0 As c2fb_Fts5Structure Ptr
     Dim local1 As c2fb_uint64
@@ -7443,7 +7443,7 @@ Private Sub fts5IndexAutomerge CDecl Alias "fts5IndexAutomerge" (ByVal arg0 As c
     End If
 End Sub
 Private Sub fts5IndexCrisismerge CDecl Alias "fts5IndexCrisismerge" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5Structure Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 5064
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_Fts5Structure Ptr
@@ -7471,7 +7471,7 @@ Private Sub fts5IndexCrisismerge CDecl Alias "fts5IndexCrisismerge" (ByVal arg0 
     End If
 End Sub
 Private Function fts5IndexReturn CDecl Alias "fts5IndexReturn" (ByVal arg0 As c2fb_Fts5Index Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 5082
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As Long Ptr
@@ -7485,13 +7485,13 @@ Private Function fts5IndexReturn CDecl Alias "fts5IndexReturn" (ByVal arg0 As c2
     Return local0
 End Function
 Sub sqlite3Fts5IndexCloseReader CDecl Alias "sqlite3Fts5IndexCloseReader" (ByVal arg0 As c2fb_Fts5Index Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 5091
     fts5IndexCloseReader(arg0)
     fts5IndexReturn(arg0)
 End Sub
 Private Function fts5PoslistPrefix CDecl Alias "fts5PoslistPrefix" (ByVal arg0 As Const UByte Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 5107
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_uint
@@ -7518,7 +7518,7 @@ Private Function fts5PoslistPrefix CDecl Alias "fts5PoslistPrefix" (ByVal arg0 A
     Return local0
 End Function
 Private Sub fts5SecureDeleteIdxEntry CDecl Alias "fts5SecureDeleteIdxEntry" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 5132
     Dim c2fb_temp_0 As Long Ptr
     Dim c2fb_temp_1 As c2fb_c_int
@@ -7540,7 +7540,7 @@ Private Sub fts5SecureDeleteIdxEntry CDecl Alias "fts5SecureDeleteIdxEntry" (ByV
     End If
 End Sub
 Private Sub fts5SecureDeleteOverflow CDecl Alias "fts5SecureDeleteOverflow" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5StructureSegment Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_c_int Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 5164
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -7684,7 +7684,7 @@ Private Sub fts5SecureDeleteOverflow CDecl Alias "fts5SecureDeleteOverflow" (ByV
     fts5DataRelease(local2)
 End Sub
 Private Sub fts5DoSecureDelete CDecl Alias "fts5DoSecureDelete" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 5262
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -8101,7 +8101,7 @@ Private Sub fts5DoSecureDelete CDecl Alias "fts5DoSecureDelete" (ByVal arg0 As c
     sqlite3_free(CPtr(Any Ptr, local9))
 End Sub
 Private Function fts5FlushSecureDelete CDecl Alias "fts5FlushSecureDelete" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5Structure Ptr, ByVal arg2 As Const ZString Ptr, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_int64) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 5571
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_Fts5Iter Ptr
@@ -8159,7 +8159,7 @@ Private Function fts5FlushSecureDelete CDecl Alias "fts5FlushSecureDelete" (ByVa
     Return arg0->rc
 End Function
 Private Sub fts5FlushOneHash CDecl Alias "fts5FlushOneHash" (ByVal arg0 As c2fb_Fts5Index Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 5627
     Dim local0 As c2fb_Fts5Hash Ptr
     Dim local1 As c2fb_Fts5Structure Ptr
@@ -8557,7 +8557,7 @@ Private Sub fts5FlushOneHash CDecl Alias "fts5FlushOneHash" (ByVal arg0 As c2fb_
     fts5StructureRelease(CPtr(_c2fb_record_c2fb_Fts5Structure Ptr, local1))
 End Sub
 Private Sub fts5IndexFlush CDecl Alias "fts5IndexFlush" (ByVal arg0 As c2fb_Fts5Index Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 5836
     Dim c2fb_temp_0 As Long Ptr
     Dim c2fb_temp_1 As c2fb_c_int
@@ -8694,7 +8694,7 @@ Private Function fts5IndexOptimizeStruct CDecl Alias "fts5IndexOptimizeStruct" (
 End Function
 
 Function sqlite3Fts5IndexOptimize CDecl Alias "sqlite3Fts5IndexOptimize" (ByVal arg0 As c2fb_Fts5Index Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 5925
     Dim local0 As c2fb_Fts5Structure Ptr
     Dim local1 As c2fb_Fts5Structure Ptr
@@ -8759,7 +8759,7 @@ Function sqlite3Fts5IndexOptimize CDecl Alias "sqlite3Fts5IndexOptimize" (ByVal 
     Return fts5IndexReturn(arg0)
 End Function
 Function sqlite3Fts5IndexMerge CDecl Alias "sqlite3Fts5IndexMerge" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 5961
     Dim local0 As c2fb_Fts5Structure Ptr
     Dim c2fb_temp_0 As c2fb_Fts5Structure Ptr
@@ -8796,13 +8796,13 @@ Function sqlite3Fts5IndexMerge CDecl Alias "sqlite3Fts5IndexMerge" (ByVal arg0 A
     Return fts5IndexReturn(arg0)
 End Function
 Private Sub fts5AppendRowid CDecl Alias "fts5AppendRowid" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_uint64, ByVal arg2 As c2fb_Fts5Iter Ptr, ByVal arg3 As c2fb_Fts5Buffer Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 5986
     ' C unused-parameter annotation
     c2fb_external_sqlite3Fts5BufferAppendVarint(CPtr(c2fb_c_int Ptr, @(arg0->rc)), arg3, Cast(c2fb_int64, arg1))
 End Sub
 Private Sub fts5AppendPoslist CDecl Alias "fts5AppendPoslist" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_uint64, ByVal arg2 As c2fb_Fts5Iter Ptr, ByVal arg3 As c2fb_Fts5Buffer Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 5996
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -8842,7 +8842,7 @@ Private Sub fts5AppendPoslist CDecl Alias "fts5AppendPoslist" (ByVal arg0 As c2f
     End If
 End Sub
 Private Sub fts5DoclistIterNext CDecl Alias "fts5DoclistIterNext" (ByVal arg0 As c2fb_Fts5DoclistIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6014
     Dim local0 As UByte Ptr
     Dim c2fb_temp_0 As c2fb_u8 Ptr Ptr
@@ -8913,7 +8913,7 @@ Private Sub fts5DoclistIterNext CDecl Alias "fts5DoclistIterNext" (ByVal arg0 As
     End If
 End Sub
 Private Sub fts5DoclistIterInit CDecl Alias "fts5DoclistIterInit" (ByVal arg0 As c2fb_Fts5Buffer Ptr, ByVal arg1 As c2fb_Fts5DoclistIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6043
     Dim c2fb_temp_0 As Any Ptr
     Dim c2fb_temp_1 As c2fb_u8 Ptr Ptr
@@ -8935,7 +8935,7 @@ Private Sub fts5DoclistIterInit CDecl Alias "fts5DoclistIterInit" (ByVal arg0 As
     End If
 End Sub
 Private Sub fts5BufferSwap CDecl Alias "fts5BufferSwap" (ByVal arg0 As c2fb_Fts5Buffer Ptr, ByVal arg1 As c2fb_Fts5Buffer Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6082
     Dim local0 As c2fb_Fts5Buffer
     Dim c2fb_temp_0 As c2fb_Fts5Buffer Ptr
@@ -8952,7 +8952,7 @@ Private Sub fts5BufferSwap CDecl Alias "fts5BufferSwap" (ByVal arg0 As c2fb_Fts5
     (*c2fb_temp_2) = c2fb_temp_3
 End Sub
 Private Sub fts5NextRowid CDecl Alias "fts5NextRowid" (ByVal arg0 As c2fb_Fts5Buffer Ptr, ByVal arg1 As c2fb_c_int Ptr, ByVal arg2 As c2fb_int64 Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6088
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int Ptr
@@ -8979,7 +8979,7 @@ Private Sub fts5NextRowid CDecl Alias "fts5NextRowid" (ByVal arg0 As c2fb_Fts5Bu
     End If
 End Sub
 Private Sub fts5MergeRowidLists CDecl Alias "fts5MergeRowidLists" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5Buffer Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_Fts5Buffer Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6103
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -9046,7 +9046,7 @@ Private Sub fts5MergeRowidLists CDecl Alias "fts5MergeRowidLists" (ByVal arg0 As
     c2fb_external_sqlite3Fts5BufferFree(CPtr(c2fb_Fts5Buffer Ptr, @(local6)))
 End Sub
 Private Sub fts5PrefixMergerInsertByRowid CDecl Alias "fts5PrefixMergerInsertByRowid" (ByVal arg0 As c2fb_PrefixMerger Ptr Ptr, ByVal arg1 As c2fb_PrefixMerger Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6155
     Dim local0 As c2fb_PrefixMerger Ptr Ptr
     Dim c2fb_temp_0 As c2fb_PrefixMerger Ptr Ptr
@@ -9073,7 +9073,7 @@ Private Sub fts5PrefixMergerInsertByRowid CDecl Alias "fts5PrefixMergerInsertByR
     End If
 End Sub
 Private Sub fts5PrefixMergerInsertByPosition CDecl Alias "fts5PrefixMergerInsertByPosition" (ByVal arg0 As c2fb_PrefixMerger Ptr Ptr, ByVal arg1 As c2fb_PrefixMerger Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6169
     Dim local0 As c2fb_PrefixMerger Ptr Ptr
     Dim c2fb_temp_0 As c2fb_PrefixMerger Ptr Ptr
@@ -9100,7 +9100,7 @@ Private Sub fts5PrefixMergerInsertByPosition CDecl Alias "fts5PrefixMergerInsert
     End If
 End Sub
 Private Sub fts5MergePrefixLists CDecl Alias "fts5MergePrefixLists" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5Buffer Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_Fts5Buffer Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6188
     Dim local0(0 To 15) As c2fb_PrefixMerger
     Dim local1 As c2fb_PrefixMerger Ptr
@@ -9345,7 +9345,7 @@ Private Sub fts5MergePrefixLists CDecl Alias "fts5MergePrefixLists" (ByVal arg0 
     (*c2fb_temp_41) = c2fb_temp_42
 End Sub
 Private Function fts5VisitEntries CDecl Alias "fts5VisitEntries" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5Colset Ptr, ByVal arg2 As UByte Ptr, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_c_int, ByVal arg5 As c2fb_callback_356, ByVal arg6 As Any Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6362
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_Fts5Iter Ptr
@@ -9390,7 +9390,7 @@ Private Function fts5VisitEntries CDecl Alias "fts5VisitEntries" (ByVal arg0 As 
     Return arg0->rc
 End Function
 Private Sub fts5TokendataMerge CDecl Alias "fts5TokendataMerge" (ByVal arg0 As c2fb_Fts5TokenDataMap Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_Fts5TokenDataMap Ptr, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_Fts5TokenDataMap Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6483
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -9419,7 +9419,7 @@ Private Sub fts5TokendataMerge CDecl Alias "fts5TokendataMerge" (ByVal arg0 As c
     c2fb_flow_0:
 End Sub
 Private Sub fts5TokendataIterAppendMap CDecl Alias "fts5TokendataIterAppendMap" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5TokenDataIter Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_int64, ByVal arg5 As c2fb_int64)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6511
     Dim local0 As c2fb_int64
     Dim local1 As c2fb_int64
@@ -9487,7 +9487,7 @@ Private Sub fts5TokendataIterAppendMap CDecl Alias "fts5TokendataIterAppendMap" 
     End If
 End Sub
 Private Sub fts5TokendataIterSortMap CDecl Alias "fts5TokendataIterSortMap" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5TokenDataIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6549
     Dim local0 As c2fb_Fts5TokenDataMap Ptr
     Dim local1 As c2fb_int64
@@ -9551,7 +9551,7 @@ Private Sub fts5TokendataIterSortMap CDecl Alias "fts5TokendataIterSortMap" (ByV
     End If
 End Sub
 Private Sub fts5TokendataIterDelete CDecl Alias "fts5TokendataIterDelete" (ByVal arg0 As c2fb_Fts5TokenDataIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6592
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -9575,7 +9575,7 @@ Private Sub fts5TokendataIterDelete CDecl Alias "fts5TokendataIterDelete" (ByVal
     End If
 End Sub
 Private Sub prefixIterSetupTokendataCb CDecl Alias "prefixIterSetupTokendataCb" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As Any Ptr, ByVal arg2 As c2fb_Fts5Iter Ptr, ByVal arg3 As Const UByte Ptr, ByVal arg4 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6623
     Dim local0 As c2fb_TokendataSetupCtx Ptr
     Dim local1 As c2fb_c_int
@@ -9606,7 +9606,7 @@ Private Sub prefixIterSetupTokendataCb CDecl Alias "prefixIterSetupTokendataCb" 
     c2fb_flow_0:
 End Sub
 Private Sub prefixIterSetupCb CDecl Alias "prefixIterSetupCb" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As Any Ptr, ByVal arg2 As c2fb_Fts5Iter Ptr, ByVal arg3 As Const UByte Ptr, ByVal arg4 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6668
     Dim local0 As c2fb_PrefixSetupCtx Ptr
     Dim local1 As c2fb_c_int
@@ -9681,7 +9681,7 @@ Private Sub prefixIterSetupCb CDecl Alias "prefixIterSetupCb" (ByVal arg0 As c2f
     End If
 End Sub
 Function sqlite3Fts5IndexBeginWrite CDecl Alias "sqlite3Fts5IndexBeginWrite" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_int64) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6812
     Dim c2fb_temp_0 As Long Ptr
     Dim c2fb_temp_1 As c2fb_c_int
@@ -9718,7 +9718,7 @@ Function sqlite3Fts5IndexBeginWrite CDecl Alias "sqlite3Fts5IndexBeginWrite" (By
     Return fts5IndexReturn(arg0)
 End Function
 Function sqlite3Fts5IndexSync CDecl Alias "sqlite3Fts5IndexSync" (ByVal arg0 As c2fb_Fts5Index Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6839
     ' C unused-parameter annotation
     fts5IndexFlush(arg0)
@@ -9726,7 +9726,7 @@ Function sqlite3Fts5IndexSync CDecl Alias "sqlite3Fts5IndexSync" (ByVal arg0 As 
     Return fts5IndexReturn(arg0)
 End Function
 Function sqlite3Fts5IndexRollback CDecl Alias "sqlite3Fts5IndexRollback" (ByVal arg0 As c2fb_Fts5Index Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6852
     fts5IndexCloseReader(arg0)
     fts5IndexDiscardData(arg0)
@@ -9748,7 +9748,7 @@ Function sqlite3Fts5IndexReinit CDecl Alias "sqlite3Fts5IndexReinit" (ByVal arg0
 End Function
 ' c2fb body diagnostic [unsupported-assignment-expression] line 6864: sqlite3Fts5IndexReinit: assignment parser stopped at byte 7 (union {     Fts5Structure sFts;     u8 tmpSpace[(                 __builtin_offsetof (                 Fts5Structure    ): {     Fts5Structure sFts;     u8 tmpSpace[(                 __builtin_offsetof (
 Function sqlite3Fts5IndexOpen CDecl Alias "sqlite3Fts5IndexOpen" (ByVal arg0 As c2fb_Fts5Config Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_Fts5Index Ptr Ptr, ByVal arg3 As ZString Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6889
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_Fts5Index Ptr
@@ -9809,7 +9809,7 @@ Function sqlite3Fts5IndexOpen CDecl Alias "sqlite3Fts5IndexOpen" (ByVal arg0 As 
     Return local0
 End Function
 Function sqlite3Fts5IndexClose CDecl Alias "sqlite3Fts5IndexClose" (ByVal arg0 As c2fb_Fts5Index Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6930
     Dim local0 As c2fb_c_int
 
@@ -9832,7 +9832,7 @@ Function sqlite3Fts5IndexClose CDecl Alias "sqlite3Fts5IndexClose" (ByVal arg0 A
     Return local0
 End Function
 Function sqlite3Fts5IndexCharlenToBytelen CDecl Alias "sqlite3Fts5IndexCharlenToBytelen" (ByVal arg0 As Const ZString Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6955
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -9876,7 +9876,7 @@ Function sqlite3Fts5IndexCharlenToBytelen CDecl Alias "sqlite3Fts5IndexCharlenTo
     Return local0
 End Function
 Private Function fts5IndexCharlen CDecl Alias "fts5IndexCharlen" (ByVal arg0 As Const ZString Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6982
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -9905,7 +9905,7 @@ Private Function fts5IndexCharlen CDecl Alias "fts5IndexCharlen" (ByVal arg0 As 
     Return local0
 End Function
 Function sqlite3Fts5IndexWrite CDecl Alias "sqlite3Fts5IndexWrite" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_c_int, ByVal arg3 As Const ZString Ptr, ByVal arg4 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7004
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -9941,12 +9941,12 @@ Function sqlite3Fts5IndexWrite CDecl Alias "sqlite3Fts5IndexWrite" (ByVal arg0 A
     Return local1
 End Function
 Private Function fts5IsTokendataPrefix CDecl Alias "fts5IsTokendataPrefix" (ByVal arg0 As c2fb_Fts5Buffer Ptr, ByVal arg1 As Const UByte Ptr, ByVal arg2 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7042
     Return ((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((arg0->n >= arg2)))) <> 0) AndAlso ((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, &O0ULL) = c2fb_crt_memcmp(CPtr(Const Any Ptr, arg0->p), CPtr(Const Any Ptr, arg1), arg2))))) <> 0) AndAlso (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((arg0->n = arg2)))) <> 0) OrElse ((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, arg0->p[arg2]) = Cast(c2fb_c_int, &H00ULL))))) <> 0)))))) <> 0))))))
 End Function
 Private Sub fts5SegIterSetEOF CDecl Alias "fts5SegIterSetEOF" (ByVal arg0 As c2fb_Fts5SegIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7057
     Dim c2fb_temp_0 As c2fb_Fts5Data_ Ptr Ptr
     Dim c2fb_temp_1 As c2fb_Fts5Data Ptr
@@ -9958,7 +9958,7 @@ Private Sub fts5SegIterSetEOF CDecl Alias "fts5SegIterSetEOF" (ByVal arg0 As c2f
     c2fb_temp_1 = CPtr(c2fb_Fts5Data Ptr, (*c2fb_temp_0))
 End Sub
 Private Sub fts5IterClose CDecl Alias "fts5IterClose" (ByVal arg0 As c2fb_Fts5IndexIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7062
     Dim local0 As c2fb_Fts5Iter Ptr
     Dim local1 As c2fb_Fts5Index Ptr
@@ -9972,7 +9972,7 @@ Private Sub fts5IterClose CDecl Alias "fts5IterClose" (ByVal arg0 As c2fb_Fts5In
     End If
 End Sub
 Private Sub fts5IterSetOutputsTokendata CDecl Alias "fts5IterSetOutputsTokendata" (ByVal arg0 As c2fb_Fts5Iter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7115
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -10236,7 +10236,7 @@ Private Sub fts5IterSetOutputsTokendata CDecl Alias "fts5IterSetOutputsTokendata
     End If
 End Sub
 Private Sub fts5TokendataIterNext CDecl Alias "fts5TokendataIterNext" (ByVal arg0 As c2fb_Fts5Iter Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_int64)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7241
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_Fts5TokenDataIter Ptr
@@ -10270,14 +10270,14 @@ Private Sub fts5TokendataIterNext CDecl Alias "fts5TokendataIterNext" (ByVal arg
     End If
 End Sub
 Private Sub fts5TokendataSetTermIfEof CDecl Alias "fts5TokendataSetTermIfEof" (ByVal arg0 As c2fb_Fts5Iter Ptr, ByVal arg1 As c2fb_Fts5Buffer Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7270
     If (-Cast(c2fb_c_int, (((arg0 <> 0) AndAlso ((-Cast(c2fb_c_int, ((CPtr(c2fb_Fts5SegIter Ptr, (c2fb_Fts5Iter_aSeg_tail_ptr(arg0)))[Cast(c2fb_c_int, &O0ULL)].pLeaf = Cast(c2fb_c_int, &O0ULL))))) <> 0))))) Then
         c2fb_external_sqlite3Fts5BufferSet(CPtr(c2fb_c_int Ptr, @(CPtr(c2fb_Fts5Index Ptr, arg0->pIndex)->rc)), @(CPtr(c2fb_Fts5SegIter Ptr, (c2fb_Fts5Iter_aSeg_tail_ptr(arg0)))[Cast(c2fb_c_int, &O0ULL)].term), arg1->n, CPtr(Const UByte Ptr, arg1->p))
     End If
 End Sub
 Function sqlite3Fts5IndexQuery CDecl Alias "sqlite3Fts5IndexQuery" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_Fts5Colset Ptr, ByVal arg5 As c2fb_Fts5IndexIter Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7422
     Dim local0 As c2fb_Fts5Config Ptr
     Dim local1 As c2fb_Fts5Iter Ptr
@@ -10413,7 +10413,7 @@ Function sqlite3Fts5IndexQuery CDecl Alias "sqlite3Fts5IndexQuery" (ByVal arg0 A
     Return fts5IndexReturn(arg0)
 End Function
 Function sqlite3Fts5IterNext CDecl Alias "sqlite3Fts5IterNext" (ByVal arg0 As c2fb_Fts5IndexIter Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7524
     Dim local0 As c2fb_Fts5Iter Ptr
 
@@ -10428,7 +10428,7 @@ Function sqlite3Fts5IterNext CDecl Alias "sqlite3Fts5IterNext" (ByVal arg0 As c2
     Return fts5IndexReturn(CPtr(c2fb_Fts5Index Ptr, local0->pIndex))
 End Function
 Function sqlite3Fts5IterNextScan CDecl Alias "sqlite3Fts5IterNextScan" (ByVal arg0 As c2fb_Fts5IndexIter Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7539
     Dim local0 As c2fb_Fts5Iter Ptr
     Dim local1 As c2fb_Fts5Index Ptr
@@ -10459,7 +10459,7 @@ Function sqlite3Fts5IterNextScan CDecl Alias "sqlite3Fts5IterNextScan" (ByVal ar
     Return fts5IndexReturn(CPtr(c2fb_Fts5Index Ptr, local0->pIndex))
 End Function
 Function sqlite3Fts5IterNextFrom CDecl Alias "sqlite3Fts5IterNextFrom" (ByVal arg0 As c2fb_Fts5IndexIter Ptr, ByVal arg1 As c2fb_int64) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7563
     Dim local0 As c2fb_Fts5Iter Ptr
 
@@ -10473,7 +10473,7 @@ Function sqlite3Fts5IterNextFrom CDecl Alias "sqlite3Fts5IterNextFrom" (ByVal ar
     Return fts5IndexReturn(CPtr(c2fb_Fts5Index Ptr, local0->pIndex))
 End Function
 Function sqlite3Fts5IterTerm CDecl Alias "sqlite3Fts5IterTerm" (ByVal arg0 As c2fb_Fts5IndexIter Ptr, ByVal arg1 As c2fb_c_int Ptr) As Const ZString Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7577
     Dim local0 As c2fb_c_int
     Dim local1 As Const ZString Ptr
@@ -10489,7 +10489,7 @@ Function sqlite3Fts5IterTerm CDecl Alias "sqlite3Fts5IterTerm" (ByVal arg0 As c2
     Return CPtr(Const ZString Ptr, (IIf(local1, CPtr(Byte Ptr, @(CPtr(Const Byte Ptr, local1)[Cast(c2fb_c_int, 1ULL)])), CPtr(Byte Ptr, Cast(Integer, Cast(c2fb_c_int, &O0ULL))))))
 End Function
 Function sqlite3Fts5IterToken CDecl Alias "sqlite3Fts5IterToken" (ByVal arg0 As c2fb_Fts5IndexIter Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_int64, ByVal arg4 As c2fb_c_int, ByVal arg5 As c2fb_c_int, ByVal arg6 As Const ZString Ptr Ptr, ByVal arg7 As c2fb_c_int Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7638
     Dim local0 As c2fb_Fts5Iter Ptr
     Dim local1 As c2fb_Fts5TokenDataIter Ptr
@@ -10590,7 +10590,7 @@ Function sqlite3Fts5IterToken CDecl Alias "sqlite3Fts5IterToken" (ByVal arg0 As 
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Sub sqlite3Fts5IndexIterClearTokendata CDecl Alias "sqlite3Fts5IndexIterClearTokendata" (ByVal arg0 As c2fb_Fts5IndexIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7704
     Dim local0 As c2fb_Fts5Iter Ptr
     Dim c2fb_temp_0 As c2fb_i64 Ptr
@@ -10605,7 +10605,7 @@ Sub sqlite3Fts5IndexIterClearTokendata CDecl Alias "sqlite3Fts5IndexIterClearTok
     End If
 End Sub
 Sub sqlite3Fts5IterClose CDecl Alias "sqlite3Fts5IterClose" (ByVal arg0 As c2fb_Fts5IndexIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7759
     Dim local0 As c2fb_Fts5Index Ptr
 
@@ -10616,7 +10616,7 @@ Sub sqlite3Fts5IterClose CDecl Alias "sqlite3Fts5IterClose" (ByVal arg0 As c2fb_
     End If
 End Sub
 Function sqlite3Fts5IndexGetAverages CDecl Alias "sqlite3Fts5IndexGetAverages" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_int64 Ptr, ByVal arg2 As c2fb_int64 Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7773
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_Fts5Data Ptr
@@ -10659,19 +10659,19 @@ Function sqlite3Fts5IndexGetAverages CDecl Alias "sqlite3Fts5IndexGetAverages" (
     Return fts5IndexReturn(arg0)
 End Function
 Function sqlite3Fts5IndexSetAverages CDecl Alias "sqlite3Fts5IndexSetAverages" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As Const UByte Ptr, ByVal arg2 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7797
     ' C unused-parameter annotation
     fts5DataWrite(arg0, Cast(c2fb_c_int, 1ULL), arg1, arg2)
     Return fts5IndexReturn(arg0)
 End Function
 Function sqlite3Fts5IndexReads CDecl Alias "sqlite3Fts5IndexReads" (ByVal arg0 As c2fb_Fts5Index Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7807
     Return arg0->nRead
 End Function
 Function sqlite3Fts5IndexSetCookie CDecl Alias "sqlite3Fts5IndexSetCookie" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7818
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_Fts5Config Ptr
@@ -10696,7 +10696,7 @@ Function sqlite3Fts5IndexSetCookie CDecl Alias "sqlite3Fts5IndexSetCookie" (ByVa
     Return local0
 End Function
 Function sqlite3Fts5IndexLoadConfig CDecl Alias "sqlite3Fts5IndexLoadConfig" (ByVal arg0 As c2fb_Fts5Index Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7838
     Dim local0 As c2fb_Fts5Structure Ptr
     Dim c2fb_temp_0 As c2fb_Fts5Structure Ptr
@@ -10708,7 +10708,7 @@ Function sqlite3Fts5IndexLoadConfig CDecl Alias "sqlite3Fts5IndexLoadConfig" (By
     Return fts5IndexReturn(arg0)
 End Function
 Function sqlite3Fts5IndexGetOrigin CDecl Alias "sqlite3Fts5IndexGetOrigin" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_int64 Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7852
     Dim local0 As c2fb_Fts5Structure Ptr
     Dim c2fb_temp_0 As c2fb_Fts5Structure Ptr
@@ -10727,7 +10727,7 @@ Function sqlite3Fts5IndexGetOrigin CDecl Alias "sqlite3Fts5IndexGetOrigin" (ByVa
     Return fts5IndexReturn(arg0)
 End Function
 Private Function fts5IndexTombstoneAddToPage CDecl Alias "fts5IndexTombstoneAddToPage" (ByVal arg0 As c2fb_Fts5Data Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_uint64) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7873
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -10794,7 +10794,7 @@ Private Function fts5IndexTombstoneAddToPage CDecl Alias "fts5IndexTombstoneAddT
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Function fts5IndexTombstoneRehash CDecl Alias "fts5IndexTombstoneRehash" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5StructureSegment Ptr, ByVal arg2 As c2fb_Fts5Data Ptr, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_c_int, ByVal arg5 As c2fb_c_int, ByVal arg6 As c2fb_Fts5Data Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7927
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -10903,7 +10903,7 @@ Private Function fts5IndexTombstoneRehash CDecl Alias "fts5IndexTombstoneRehash"
     Return local1
 End Function
 Private Sub fts5IndexTombstoneRebuild CDecl Alias "fts5IndexTombstoneRebuild" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5StructureSegment Ptr, ByVal arg2 As c2fb_Fts5Data Ptr, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_c_int, ByVal arg5 As c2fb_c_int Ptr, ByVal arg6 As c2fb_Fts5Data Ptr Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 8006
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -11047,7 +11047,7 @@ Private Sub fts5IndexTombstoneRebuild CDecl Alias "fts5IndexTombstoneRebuild" (B
     c2fb_flow_0:
 End Sub
 Private Sub fts5IndexTombstoneAdd CDecl Alias "fts5IndexTombstoneAdd" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5StructureSegment Ptr, ByVal arg2 As c2fb_uint64)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 8108
     Dim local0 As c2fb_Fts5Data Ptr
     Dim local1 As c2fb_c_int
@@ -11129,7 +11129,7 @@ Private Sub fts5IndexTombstoneAdd CDecl Alias "fts5IndexTombstoneAdd" (ByVal arg
     fts5IndexFreeArray(local4, local3)
 End Sub
 Function sqlite3Fts5IndexContentlessDelete CDecl Alias "sqlite3Fts5IndexContentlessDelete" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_int64, ByVal arg2 As c2fb_int64) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 8166
     Dim local0 As c2fb_Fts5Structure Ptr
     Dim c2fb_temp_0 As c2fb_Fts5Structure Ptr
@@ -11184,7 +11184,7 @@ Function sqlite3Fts5IndexContentlessDelete CDecl Alias "sqlite3Fts5IndexContentl
     Return fts5IndexReturn(arg0)
 End Function
 Function sqlite3Fts5IndexEntryCksum CDecl Alias "sqlite3Fts5IndexEntryCksum" (ByVal arg0 As c2fb_int64, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_c_int, ByVal arg4 As Const ZString Ptr, ByVal arg5 As c2fb_c_int) As c2fb_uint64
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 8199
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_uint64
@@ -11218,7 +11218,7 @@ Function sqlite3Fts5IndexEntryCksum CDecl Alias "sqlite3Fts5IndexEntryCksum" (By
     Return local1
 End Function
 Private Sub fts5IndexIntegrityCheckEmpty CDecl Alias "fts5IndexIntegrityCheckEmpty" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5StructureSegment Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 8430
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -11243,7 +11243,7 @@ Private Sub fts5IndexIntegrityCheckEmpty CDecl Alias "fts5IndexIntegrityCheckEmp
     c2fb_flow_0:
 End Sub
 Private Sub fts5IntegrityCheckPgidx CDecl Alias "fts5IntegrityCheckPgidx" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_int64, ByVal arg2 As c2fb_Fts5Data Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 8454
     Dim local0 As c2fb_int64
     Dim local1 As c2fb_c_int
@@ -11370,7 +11370,7 @@ End Sub
 #endif
 
 Private Sub fts5IndexIntegrityCheckSegment CDecl Alias "fts5IndexIntegrityCheckSegment" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5StructureSegment Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 8504
     Dim local0 As c2fb_Fts5Config Ptr
     Dim local1 As c2fb_c_int
@@ -11569,7 +11569,7 @@ Private Sub fts5IndexIntegrityCheckSegment CDecl Alias "fts5IndexIntegrityCheckS
     End If
 End Sub
 Function sqlite3Fts5IndexIntegrityCheck CDecl Alias "sqlite3Fts5IndexIntegrityCheck" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_uint64, ByVal arg2 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 8669
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_uint64
@@ -11713,7 +11713,7 @@ End Function
 #endif
 #endif
 Function sqlite3Fts5IndexReset CDecl Alias "sqlite3Fts5IndexReset" (ByVal arg0 As c2fb_Fts5Index Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 9584
     ' C unused-parameter annotation
     If (-Cast(c2fb_c_int, ((fts5IndexDataVersion(arg0) <> arg0->iStructVersion)))) Then
@@ -11728,7 +11728,7 @@ End Function
 '/
 
 Private Function fts5AppendTokendataIter CDecl Alias "fts5AppendTokendataIter" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_Fts5TokenDataIter Ptr, ByVal arg2 As c2fb_Fts5Iter Ptr) As c2fb_Fts5TokenDataIter Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7076
     Dim local0 As c2fb_Fts5TokenDataIter Ptr
     Dim local1 As c2fb_int64
@@ -11787,7 +11787,7 @@ Private Function fts5AppendTokendataIter CDecl Alias "fts5AppendTokendataIter" (
 End Function
 
 Private Function fts5SetupPrefixIterTokendata CDecl Alias "fts5SetupPrefixIterTokendata" (ByVal arg0 As c2fb_Fts5Iter Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7590
     Dim local0 As c2fb_Fts5Index Ptr
     Dim local1 As c2fb_Fts5Buffer
@@ -11839,7 +11839,7 @@ Private Function fts5SetupPrefixIterTokendata CDecl Alias "fts5SetupPrefixIterTo
 End Function
 
 Private Function fts5SetupTokendataIter CDecl Alias "fts5SetupTokendataIter" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As Const UByte Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_Fts5Colset Ptr) As c2fb_Fts5Iter Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7280
     Dim local0 As c2fb_Fts5Iter Ptr
     Dim local1 As c2fb_Fts5TokenDataIter Ptr
@@ -12084,7 +12084,7 @@ Private Function fts5SetupTokendataIter CDecl Alias "fts5SetupTokendataIter" (By
 End Function
 
 Private Sub fts5SetupPrefixIter CDecl Alias "fts5SetupPrefixIter" (ByVal arg0 As c2fb_Fts5Index Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_c_int, ByVal arg3 As UByte Ptr, ByVal arg4 As c2fb_c_int, ByVal arg5 As c2fb_Fts5Colset Ptr, ByVal arg6 As c2fb_Fts5Iter Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 6713
     Dim local0 As c2fb_Fts5Structure Ptr
     Dim local1 As c2fb_PrefixSetupCtx
@@ -12280,7 +12280,7 @@ Private Sub fts5SetupPrefixIter CDecl Alias "fts5SetupPrefixIter" (ByVal arg0 As
 End Sub
 
 Function sqlite3Fts5IndexIterWriteTokendata CDecl Alias "sqlite3Fts5IndexIterWriteTokendata" (ByVal arg0 As c2fb_Fts5IndexIter Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_int64, ByVal arg4 As c2fb_c_int, ByVal arg5 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 7720
     Dim local0 As c2fb_Fts5Iter Ptr
     Dim local1 As c2fb_Fts5TokenDataIter Ptr
@@ -12341,7 +12341,7 @@ End Function
     These callbacks are available in test/debug profiles only.
 '/
 Private Sub fts5DecodeRowid CDecl Alias "fts5DecodeRowid" (ByVal arg0 As c2fb_int64, ByVal arg1 As c2fb_c_int Ptr, ByVal arg2 As c2fb_c_int Ptr, ByVal arg3 As c2fb_c_int Ptr, ByVal arg4 As c2fb_c_int Ptr, ByVal arg5 As c2fb_c_int Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 8777
     Dim c2fb_temp_0 As c2fb_c_int Ptr
     Dim c2fb_temp_1 As c2fb_c_int
@@ -12384,7 +12384,7 @@ Private Sub fts5DecodeRowid CDecl Alias "fts5DecodeRowid" (ByVal arg0 As c2fb_in
 End Sub
 
 Private Sub fts5DebugRowid CDecl Alias "fts5DebugRowid" (ByVal arg0 As c2fb_c_int Ptr, ByVal arg1 As c2fb_Fts5Buffer Ptr, ByVal arg2 As c2fb_int64)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 8802
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -12410,7 +12410,7 @@ Private Sub fts5DebugRowid CDecl Alias "fts5DebugRowid" (ByVal arg0 As c2fb_c_in
 End Sub
 
 Private Sub fts5DebugStructure CDecl Alias "fts5DebugStructure" (ByVal arg0 As c2fb_c_int Ptr, ByVal arg1 As c2fb_Fts5Buffer Ptr, ByVal arg2 As c2fb_Fts5Structure Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 8824
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -12451,7 +12451,7 @@ Private Sub fts5DebugStructure CDecl Alias "fts5DebugStructure" (ByVal arg0 As c
 End Sub
 
 Private Sub fts5DecodeStructure CDecl Alias "fts5DecodeStructure" (ByVal arg0 As c2fb_c_int Ptr, ByVal arg1 As c2fb_Fts5Buffer Ptr, ByVal arg2 As Const UByte Ptr, ByVal arg3 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 8861
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_Fts5Structure Ptr
@@ -12474,7 +12474,7 @@ Private Sub fts5DecodeStructure CDecl Alias "fts5DecodeStructure" (ByVal arg0 As
 End Sub
 
 Private Sub fts5DecodeAverages CDecl Alias "fts5DecodeAverages" (ByVal arg0 As c2fb_c_int Ptr, ByVal arg1 As c2fb_Fts5Buffer Ptr, ByVal arg2 As Const UByte Ptr, ByVal arg3 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 8888
     Dim local0 As c2fb_c_int
     Dim local1 As Const ZString Ptr
@@ -12497,7 +12497,7 @@ Private Sub fts5DecodeAverages CDecl Alias "fts5DecodeAverages" (ByVal arg0 As c
 End Sub
 
 Private Function fts5DecodePoslist CDecl Alias "fts5DecodePoslist" (ByVal arg0 As c2fb_c_int Ptr, ByVal arg1 As c2fb_Fts5Buffer Ptr, ByVal arg2 As Const UByte Ptr, ByVal arg3 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 8913
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -12516,7 +12516,7 @@ Private Function fts5DecodePoslist CDecl Alias "fts5DecodePoslist" (ByVal arg0 A
 End Function
 
 Private Function fts5DecodeDoclist CDecl Alias "fts5DecodeDoclist" (ByVal arg0 As c2fb_c_int Ptr, ByVal arg1 As c2fb_Fts5Buffer Ptr, ByVal arg2 As Const UByte Ptr, ByVal arg3 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 8933
     Dim local0 As c2fb_int64
     Dim local1 As c2fb_c_int
@@ -12559,7 +12559,7 @@ Private Function fts5DecodeDoclist CDecl Alias "fts5DecodeDoclist" (ByVal arg0 A
 End Function
 
 Private Sub fts5DecodeRowidList CDecl Alias "fts5DecodeRowidList" (ByVal arg0 As c2fb_c_int Ptr, ByVal arg1 As c2fb_Fts5Buffer Ptr, ByVal arg2 As Const UByte Ptr, ByVal arg3 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 8973
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_int64
@@ -12601,7 +12601,7 @@ Private Sub fts5DecodeRowidList CDecl Alias "fts5DecodeRowidList" (ByVal arg0 As
 End Sub
 
 Private Sub fts5BufferAppendTerm CDecl Alias "fts5BufferAppendTerm" (ByVal arg0 As c2fb_c_int Ptr, ByVal arg1 As c2fb_Fts5Buffer Ptr, ByVal arg2 As c2fb_Fts5Buffer Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 9003
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -12665,7 +12665,7 @@ Private Sub fts5BufferAppendTerm CDecl Alias "fts5BufferAppendTerm" (ByVal arg0 
 End Sub
 
 Private Sub fts5DecodeFunction CDecl Alias "fts5DecodeFunction" (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 9024
     Dim local0 As c2fb_int64
     Dim local1 As c2fb_c_int
@@ -13057,7 +13057,7 @@ Private Sub fts5DecodeFunction CDecl Alias "fts5DecodeFunction" (ByVal arg0 As c
 End Sub
 
 Private Sub fts5RowidFunction CDecl Alias "fts5RowidFunction" (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 9259
     Dim local0 As Const ZString Ptr
     Dim c2fb_temp_0 As Const ZString Ptr
@@ -13096,7 +13096,7 @@ Private Sub fts5RowidFunction CDecl Alias "fts5RowidFunction" (ByVal arg0 As c2f
 End Sub
 
 Private Function fts5structConnectMethod CDecl Alias "fts5structConnectMethod" (ByVal arg0 As c2fb_sqlite3 Ptr, ByVal arg1 As Any Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As Const ZString Ptr Ptr, ByVal arg4 As c2fb_sqlite3_vtab Ptr Ptr, ByVal arg5 As ZString Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 9310
     Dim local0 As c2fb_source_record_6 Ptr
     Dim local1 As c2fb_c_int
@@ -13120,7 +13120,7 @@ Private Function fts5structConnectMethod CDecl Alias "fts5structConnectMethod" (
 End Function
 
 Private Function fts5structBestIndexMethod CDecl Alias "fts5structBestIndexMethod" (ByVal arg0 As c2fb_sqlite3_vtab Ptr, ByVal arg1 As c2fb_sqlite3_index_info Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 9338
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -13186,7 +13186,7 @@ Private Function fts5structBestIndexMethod CDecl Alias "fts5structBestIndexMetho
 End Function
 
 Private Function fts5structDisconnectMethod CDecl Alias "fts5structDisconnectMethod" (ByVal arg0 As c2fb_sqlite3_vtab Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 9363
     Dim local0 As c2fb_source_record_6 Ptr
 
@@ -13196,7 +13196,7 @@ Private Function fts5structDisconnectMethod CDecl Alias "fts5structDisconnectMet
 End Function
 
 Private Function fts5structOpenMethod CDecl Alias "fts5structOpenMethod" (ByVal arg0 As c2fb_sqlite3_vtab Ptr, ByVal arg1 As c2fb_sqlite3_vtab_cursor Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 9372
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_source_record_7 Ptr
@@ -13215,7 +13215,7 @@ Private Function fts5structOpenMethod CDecl Alias "fts5structOpenMethod" (ByVal 
 End Function
 
 Private Function fts5structCloseMethod CDecl Alias "fts5structCloseMethod" (ByVal arg0 As c2fb_sqlite3_vtab_cursor Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 9385
     Dim local0 As c2fb_source_record_7 Ptr
 
@@ -13226,7 +13226,7 @@ Private Function fts5structCloseMethod CDecl Alias "fts5structCloseMethod" (ByVa
 End Function
 
 Private Function fts5structNextMethod CDecl Alias "fts5structNextMethod" (ByVal arg0 As c2fb_sqlite3_vtab_cursor Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 9396
     Dim local0 As c2fb_source_record_7 Ptr
     Dim local1 As c2fb_Fts5Structure Ptr
@@ -13270,7 +13270,7 @@ Private Function fts5structNextMethod CDecl Alias "fts5structNextMethod" (ByVal 
 End Function
 
 Private Function fts5structEofMethod CDecl Alias "fts5structEofMethod" (ByVal arg0 As c2fb_sqlite3_vtab_cursor Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 9418
     Dim local0 As c2fb_source_record_7 Ptr
 
@@ -13279,7 +13279,7 @@ Private Function fts5structEofMethod CDecl Alias "fts5structEofMethod" (ByVal ar
 End Function
 
 Private Function fts5structRowidMethod CDecl Alias "fts5structRowidMethod" (ByVal arg0 As c2fb_sqlite3_vtab_cursor Ptr, ByVal arg1 As c2fb_int64 Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 9423
     Dim local0 As c2fb_source_record_7 Ptr
     Dim c2fb_temp_0 As c2fb_int64 Ptr
@@ -13293,7 +13293,7 @@ Private Function fts5structRowidMethod CDecl Alias "fts5structRowidMethod" (ByVa
 End Function
 
 Private Function fts5structColumnMethod CDecl Alias "fts5structColumnMethod" (ByVal arg0 As c2fb_sqlite3_vtab_cursor Ptr, ByVal arg1 As c2fb_sqlite3_context Ptr, ByVal arg2 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 9436
     Dim local0 As c2fb_source_record_7 Ptr
     Dim local1 As c2fb_Fts5Structure Ptr
@@ -13331,7 +13331,7 @@ Private Function fts5structColumnMethod CDecl Alias "fts5structColumnMethod" (By
 End Function
 
 Private Function fts5structFilterMethod CDecl Alias "fts5structFilterMethod" (ByVal arg0 As c2fb_sqlite3_vtab_cursor Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As Const ZString Ptr, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_sqlite3_value Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_index.c
+' c2fb source-path: ext/fts5/fts5_index.c
 ' c2fb source-line: 9489
     Dim local0 As c2fb_source_record_7 Ptr
     Dim local1 As c2fb_c_int

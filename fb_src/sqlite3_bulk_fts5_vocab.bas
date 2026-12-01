@@ -138,7 +138,7 @@ Declare Function c2fb_external_sqlite3Fts5GetVarint32 CDecl Alias "sqlite3Fts5Ge
 Declare Function c2fb_external_sqlite3Fts5TableFromCsrid CDecl Alias "sqlite3Fts5TableFromCsrid" (ByVal arg0 As c2fb_Fts5Global Ptr, ByVal arg1 As c2fb_int64) As c2fb_Fts5Table Ptr
 Declare Function c2fb_external_sqlite3Fts5FlushToDisk CDecl Alias "sqlite3Fts5FlushToDisk" (ByVal arg0 As c2fb_Fts5Table Ptr) As c2fb_c_int
 Private Function fts5VocabTableType CDecl Alias "fts5VocabTableType" (ByVal arg0 As Const ZString Ptr, ByVal arg1 As ZString Ptr Ptr, ByVal arg2 As c2fb_c_int Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_vocab.c
+' c2fb source-path: ext/fts5/fts5_vocab.c
 ' c2fb source-line: 107
     Dim local0 As c2fb_c_int
     Dim local1 As ZString Ptr
@@ -184,7 +184,7 @@ Private Function fts5VocabTableType CDecl Alias "fts5VocabTableType" (ByVal arg0
     Return local0
 End Function
 Private Function fts5VocabDisconnectMethod CDecl Alias "fts5VocabDisconnectMethod" (ByVal arg0 As c2fb_sqlite3_vtab Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_vocab.c
+' c2fb source-path: ext/fts5/fts5_vocab.c
 ' c2fb source-line: 136
     Dim local0 As c2fb_Fts5VocabTable Ptr
 
@@ -193,7 +193,7 @@ Private Function fts5VocabDisconnectMethod CDecl Alias "fts5VocabDisconnectMetho
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Function fts5VocabDestroyMethod CDecl Alias "fts5VocabDestroyMethod" (ByVal arg0 As c2fb_sqlite3_vtab Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_vocab.c
+' c2fb source-path: ext/fts5/fts5_vocab.c
 ' c2fb source-line: 145
     Dim local0 As c2fb_Fts5VocabTable Ptr
 
@@ -202,7 +202,7 @@ Private Function fts5VocabDestroyMethod CDecl Alias "fts5VocabDestroyMethod" (By
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Function fts5VocabInitVtab CDecl Alias "fts5VocabInitVtab" (ByVal arg0 As c2fb_sqlite3 Ptr, ByVal arg1 As Any Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As Const ZString Ptr Ptr, ByVal arg4 As c2fb_sqlite3_vtab Ptr Ptr, ByVal arg5 As ZString Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_vocab.c
+' c2fb source-path: ext/fts5/fts5_vocab.c
 ' c2fb source-line: 172
     Dim local0(0 To 2) As Const ZString Ptr
     Dim local1 As c2fb_Fts5VocabTable Ptr
@@ -303,22 +303,22 @@ Private Function fts5VocabInitVtab CDecl Alias "fts5VocabInitVtab" (ByVal arg0 A
     Return local2
 End Function
 Private Function fts5VocabConnectMethod CDecl Alias "fts5VocabConnectMethod" (ByVal arg0 As c2fb_sqlite3 Ptr, ByVal arg1 As Any Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As Const ZString Ptr Ptr, ByVal arg4 As c2fb_sqlite3_vtab Ptr Ptr, ByVal arg5 As ZString Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_vocab.c
+' c2fb source-path: ext/fts5/fts5_vocab.c
 ' c2fb source-line: 234
     Return fts5VocabInitVtab(arg0, arg1, arg2, arg3, arg4, arg5)
 End Function
 Private Function fts5VocabCreateMethod CDecl Alias "fts5VocabCreateMethod" (ByVal arg0 As c2fb_sqlite3 Ptr, ByVal arg1 As Any Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As Const ZString Ptr Ptr, ByVal arg4 As c2fb_sqlite3_vtab Ptr Ptr, ByVal arg5 As ZString Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_vocab.c
+' c2fb source-path: ext/fts5/fts5_vocab.c
 ' c2fb source-line: 244
     Return fts5VocabInitVtab(arg0, arg1, arg2, arg3, arg4, arg5)
 End Function
 Private Function fts5VocabIsBinary CDecl Alias "fts5VocabIsBinary" (ByVal arg0 As c2fb_sqlite3_index_info Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_vocab.c
+' c2fb source-path: ext/fts5/fts5_vocab.c
 ' c2fb source-line: 259
     Return (-Cast(c2fb_c_int, ((Cast(c2fb_c_int, &O0ULL) = c2fb_external_sqlite3_stricmp(StrPtr(!"binary"), CPtr(Const ZString Ptr, c2fb_external_sqlite3_vtab_collation(arg0, arg1)))))))
 End Function
 Private Function fts5VocabBestIndexMethod CDecl Alias "fts5VocabBestIndexMethod" (ByVal arg0 As c2fb_sqlite3_vtab Ptr, ByVal arg1 As c2fb_sqlite3_index_info Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_vocab.c
+' c2fb source-path: ext/fts5/fts5_vocab.c
 ' c2fb source-line: 275
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -463,7 +463,7 @@ Private Function fts5VocabBestIndexMethod CDecl Alias "fts5VocabBestIndexMethod"
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Function fts5VocabOpenMethod CDecl Alias "fts5VocabOpenMethod" (ByVal arg0 As c2fb_sqlite3_vtab Ptr, ByVal arg1 As c2fb_sqlite3_vtab_cursor Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_vocab.c
+' c2fb source-path: ext/fts5/fts5_vocab.c
 ' c2fb source-line: 339
     Dim local0 As c2fb_Fts5VocabTable Ptr
     Dim local1 As c2fb_Fts5Table Ptr
@@ -587,7 +587,7 @@ Private Function fts5VocabOpenMethod CDecl Alias "fts5VocabOpenMethod" (ByVal ar
     Return local3
 End Function
 Private Sub fts5VocabResetCursor CDecl Alias "fts5VocabResetCursor" (ByVal arg0 As c2fb_Fts5VocabCursor Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_vocab.c
+' c2fb source-path: ext/fts5/fts5_vocab.c
 ' c2fb source-line: 411
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_i64 Ptr
@@ -659,7 +659,7 @@ Private Sub fts5VocabResetCursor CDecl Alias "fts5VocabResetCursor" (ByVal arg0 
     c2fb_temp_21 = CPtr(Any Ptr, c2fb_crt_memset(CPtr(Any Ptr, arg0->aDoc), Cast(c2fb_c_int, &O0ULL), Cast(c2fb_uint64, (Cast(c2fb_uint64, Cast(c2fb_size_t, SizeOf(c2fb_int64))) * Cast(c2fb_uint64, local0)))))
 End Sub
 Private Function fts5VocabCloseMethod CDecl Alias "fts5VocabCloseMethod" (ByVal arg0 As c2fb_sqlite3_vtab_cursor Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_vocab.c
+' c2fb source-path: ext/fts5/fts5_vocab.c
 ' c2fb source-line: 434
     Dim local0 As c2fb_Fts5VocabCursor Ptr
 
@@ -671,7 +671,7 @@ Private Function fts5VocabCloseMethod CDecl Alias "fts5VocabCloseMethod" (ByVal 
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Function fts5VocabInstanceNewTerm CDecl Alias "fts5VocabInstanceNewTerm" (ByVal arg0 As c2fb_Fts5VocabCursor Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_vocab.c
+' c2fb source-path: ext/fts5/fts5_vocab.c
 ' c2fb source-line: 443
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As Long Ptr
@@ -710,7 +710,7 @@ Private Function fts5VocabInstanceNewTerm CDecl Alias "fts5VocabInstanceNewTerm"
     Return local0
 End Function
 Private Function fts5VocabInstanceNext CDecl Alias "fts5VocabInstanceNext" (ByVal arg0 As c2fb_Fts5VocabCursor Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_vocab.c
+' c2fb source-path: ext/fts5/fts5_vocab.c
 ' c2fb source-line: 465
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -764,7 +764,7 @@ Private Function fts5VocabInstanceNext CDecl Alias "fts5VocabInstanceNext" (ByVa
     Return local1
 End Function
 Private Function fts5VocabNextMethod CDecl Alias "fts5VocabNextMethod" (ByVal arg0 As c2fb_sqlite3_vtab_cursor Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_vocab.c
+' c2fb source-path: ext/fts5/fts5_vocab.c
 ' c2fb source-line: 497
     Dim local0 As c2fb_Fts5VocabCursor Ptr
     Dim local1 As c2fb_Fts5VocabTable Ptr
@@ -1028,7 +1028,7 @@ Private Function fts5VocabNextMethod CDecl Alias "fts5VocabNextMethod" (ByVal ar
     Return local3
 End Function
 Private Function fts5VocabValueText CDecl Alias "fts5VocabValueText" (ByVal arg0 As c2fb_sqlite3_value Ptr, ByVal arg1 As c2fb_c_int Ptr) As Const ZString Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_vocab.c
+' c2fb source-path: ext/fts5/fts5_vocab.c
 ' c2fb source-line: 639
     Dim local0 As Const ZString Ptr
     Dim local1 As c2fb_c_int
@@ -1051,7 +1051,7 @@ Private Function fts5VocabValueText CDecl Alias "fts5VocabValueText" (ByVal arg0
     Return local0
 End Function
 Private Function fts5VocabFilterMethod CDecl Alias "fts5VocabFilterMethod" (ByVal arg0 As c2fb_sqlite3_vtab_cursor Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As Const ZString Ptr, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_sqlite3_value Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_vocab.c
+' c2fb source-path: ext/fts5/fts5_vocab.c
 ' c2fb source-line: 655
     Dim local0 As c2fb_Fts5VocabTable Ptr
     Dim local1 As c2fb_Fts5VocabCursor Ptr
@@ -1186,7 +1186,7 @@ Private Function fts5VocabFilterMethod CDecl Alias "fts5VocabFilterMethod" (ByVa
     Return local3
 End Function
 Private Function fts5VocabEofMethod CDecl Alias "fts5VocabEofMethod" (ByVal arg0 As c2fb_sqlite3_vtab_cursor Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_vocab.c
+' c2fb source-path: ext/fts5/fts5_vocab.c
 ' c2fb source-line: 736
     Dim local0 As c2fb_Fts5VocabCursor Ptr
 
@@ -1194,7 +1194,7 @@ Private Function fts5VocabEofMethod CDecl Alias "fts5VocabEofMethod" (ByVal arg0
     Return local0->bEof
 End Function
 Private Function fts5VocabColumnMethod CDecl Alias "fts5VocabColumnMethod" (ByVal arg0 As c2fb_sqlite3_vtab_cursor Ptr, ByVal arg1 As c2fb_sqlite3_context Ptr, ByVal arg2 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_vocab.c
+' c2fb source-path: ext/fts5/fts5_vocab.c
 ' c2fb source-line: 741
     Dim local0 As c2fb_Fts5VocabCursor Ptr
     Dim local1 As c2fb_c_int
@@ -1283,7 +1283,7 @@ Private Function fts5VocabColumnMethod CDecl Alias "fts5VocabColumnMethod" (ByVa
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Function fts5VocabRowidMethod CDecl Alias "fts5VocabRowidMethod" (ByVal arg0 As c2fb_sqlite3_vtab_cursor Ptr, ByVal arg1 As c2fb_int64 Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_vocab.c
+' c2fb source-path: ext/fts5/fts5_vocab.c
 ' c2fb source-line: 813
     Dim local0 As c2fb_Fts5VocabCursor Ptr
     Dim c2fb_temp_0 As c2fb_int64 Ptr

@@ -981,7 +981,7 @@ End Type
 
 ' c2fb skipped unsupported module-static initializer: static const Fts5ExtensionApi sFts5Api = {   4,   fts5ApiUserData,   fts5ApiColumnCount,   fts5ApiRowCount,   fts5ApiColumnTotalSize,   fts5ApiTokenize,   fts5ApiPhraseCount,   fts5ApiPhraseSize,   fts5ApiInstCount,   fts5ApiInst,   fts5ApiRowid,   fts5ApiColumnText,   fts5ApiColumnSize,   fts5ApiQueryPhrase,   fts5ApiSetAuxdata,   fts5ApiGetAuxdata,   fts5ApiPhraseFirst,   fts5ApiPhraseNext,   fts5ApiPhraseFirstColumn,   fts5ApiPhraseNextColumn,   fts5ApiQueryToken,   fts5ApiInstToken,   fts5ApiColumnLocale,   fts5ApiTokenize_v2 }
 ' c2fb source patterns:
-' c2fb emit source matched: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_main.c
+' c2fb emit source matched: ext/fts5/fts5_main.c
 ' c2fb emit source matched: *
 ' c2fb forward declaration requests:
 ' c2fb add-forward-decl matched: *

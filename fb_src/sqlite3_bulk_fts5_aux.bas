@@ -127,7 +127,7 @@ Declare Sub c2fb_external_sqlite3_result_error CDecl Alias "sqlite3_result_error
 Declare Sub c2fb_external_sqlite3_result_error_code CDecl Alias "sqlite3_result_error_code" (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_c_int)
 Declare Sub c2fb_external_sqlite3_result_text CDecl Alias "sqlite3_result_text" (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_sqlite3_destructor_type)
 Private Function fts5CInstIterNext CDecl Alias "fts5CInstIterNext" (ByVal arg0 As c2fb_CInstIter Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_aux.c
+' c2fb source-path: ext/fts5/fts5_aux.c
 ' c2fb source-line: 54
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As Long Ptr
@@ -198,7 +198,7 @@ Private Function fts5CInstIterNext CDecl Alias "fts5CInstIterNext" (ByVal arg0 A
     Return local0
 End Function
 Private Function fts5CInstIterInit CDecl Alias "fts5CInstIterInit" (ByVal arg0 As Const c2fb_Fts5ExtensionApi Ptr, ByVal arg1 As c2fb_Fts5Context Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_CInstIter Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_aux.c
+' c2fb source-path: ext/fts5/fts5_aux.c
 ' c2fb source-line: 85
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As Any Ptr
@@ -234,7 +234,7 @@ Private Function fts5CInstIterInit CDecl Alias "fts5CInstIterInit" (ByVal arg0 A
     Return local0
 End Function
 Private Sub fts5HighlightAppend CDecl Alias "fts5HighlightAppend" (ByVal arg0 As c2fb_c_int Ptr, ByVal arg1 As c2fb_HighlightContext Ptr, ByVal arg2 As Const ZString Ptr, ByVal arg3 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_aux.c
+' c2fb source-path: ext/fts5/fts5_aux.c
 ' c2fb source-line: 138
     Dim c2fb_temp_0 As c2fb_c_int
     Dim c2fb_temp_1 As ZString Ptr Ptr
@@ -258,7 +258,7 @@ Private Sub fts5HighlightAppend CDecl Alias "fts5HighlightAppend" (ByVal arg0 As
     End If
 End Sub
 Private Function fts5HighlightCb CDecl Alias "fts5HighlightCb" (ByVal arg0 As Any Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As Const ZString Ptr, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_c_int, ByVal arg5 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_aux.c
+' c2fb source-path: ext/fts5/fts5_aux.c
 ' c2fb source-line: 153
     Dim local0 As c2fb_HighlightContext Ptr
     Dim local1 As c2fb_c_int
@@ -371,12 +371,12 @@ Private Function fts5HighlightCb CDecl Alias "fts5HighlightCb" (ByVal arg0 As An
     Return local1
 End Function
 Private Function fts5ValueClampedInt CDecl Alias "fts5ValueClampedInt" (ByVal arg0 As c2fb_sqlite3_value Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_aux.c
+' c2fb source-path: ext/fts5/fts5_aux.c
 ' c2fb source-line: 236
     Return Cast(c2fb_c_int, (IIf(((-Cast(c2fb_c_int, ((((IIf(((-Cast(c2fb_c_int, (((c2fb_external_sqlite3_value_int64(arg0)) > Cast(c2fb_int64, (Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))))))))), (c2fb_external_sqlite3_value_int64(arg0)), Cast(c2fb_int64, (Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))))))) < Cast(c2fb_int64, (Cast(c2fb_c_int, &H7FFFFFFFULL)))))))), ((IIf(((-Cast(c2fb_c_int, (((c2fb_external_sqlite3_value_int64(arg0)) > Cast(c2fb_int64, (Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))))))))), (c2fb_external_sqlite3_value_int64(arg0)), Cast(c2fb_int64, (Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))))))), Cast(c2fb_int64, (Cast(c2fb_c_int, &H7FFFFFFFULL))))))
 End Function
 Private Sub fts5HighlightFunction CDecl Alias "fts5HighlightFunction" (ByVal arg0 As Const c2fb_Fts5ExtensionApi Ptr, ByVal arg1 As c2fb_Fts5Context Ptr, ByVal arg2 As c2fb_sqlite3_context Ptr, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_aux.c
+' c2fb source-path: ext/fts5/fts5_aux.c
 ' c2fb source-line: 243
     Dim local0 As c2fb_HighlightContext
     Dim local1 As c2fb_c_int
@@ -456,7 +456,7 @@ Private Sub fts5HighlightFunction CDecl Alias "fts5HighlightFunction" (ByVal arg
     End If
 End Sub
 Private Function fts5SentenceFinderAdd CDecl Alias "fts5SentenceFinderAdd" (ByVal arg0 As c2fb_Fts5SFinder Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_aux.c
+' c2fb source-path: ext/fts5/fts5_aux.c
 ' c2fb source-line: 319
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int Ptr
@@ -497,7 +497,7 @@ Private Function fts5SentenceFinderAdd CDecl Alias "fts5SentenceFinderAdd" (ByVa
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Function fts5SentenceFinderCb CDecl Alias "fts5SentenceFinderCb" (ByVal arg0 As Any Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As Const ZString Ptr, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_c_int, ByVal arg5 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_aux.c
+' c2fb source-path: ext/fts5/fts5_aux.c
 ' c2fb source-line: 338
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_Fts5SFinder Ptr
@@ -547,7 +547,7 @@ Private Function fts5SentenceFinderCb CDecl Alias "fts5SentenceFinderCb" (ByVal 
     Return local0
 End Function
 Private Function fts5SnippetScore CDecl Alias "fts5SnippetScore" (ByVal arg0 As Const c2fb_Fts5ExtensionApi Ptr, ByVal arg1 As c2fb_Fts5Context Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As UByte Ptr, ByVal arg4 As c2fb_c_int, ByVal arg5 As c2fb_c_int, ByVal arg6 As c2fb_c_int, ByVal arg7 As c2fb_c_int Ptr, ByVal arg8 As c2fb_c_int Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_aux.c
+' c2fb source-path: ext/fts5/fts5_aux.c
 ' c2fb source-line: 371
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -631,7 +631,7 @@ Private Function fts5SnippetScore CDecl Alias "fts5SnippetScore" (ByVal arg0 As 
     Return local0
 End Function
 Private Function fts5ValueToText CDecl Alias "fts5ValueToText" (ByVal arg0 As c2fb_sqlite3_value Ptr) As Const ZString Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_aux.c
+' c2fb source-path: ext/fts5/fts5_aux.c
 ' c2fb source-line: 420
     Dim local0 As Const ZString Ptr
 
@@ -639,7 +639,7 @@ Private Function fts5ValueToText CDecl Alias "fts5ValueToText" (ByVal arg0 As c2
     Return IIf(local0, local0, StrPtr(!""))
 End Function
 Private Sub fts5SnippetFunction CDecl Alias "fts5SnippetFunction" (ByVal arg0 As Const c2fb_Fts5ExtensionApi Ptr, ByVal arg1 As c2fb_Fts5Context Ptr, ByVal arg2 As c2fb_sqlite3_context Ptr, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_aux.c
+' c2fb source-path: ext/fts5/fts5_aux.c
 ' c2fb source-line: 428
     Dim local0 As c2fb_HighlightContext
     Dim local1 As c2fb_c_int
@@ -952,7 +952,7 @@ Private Sub fts5SnippetFunction CDecl Alias "fts5SnippetFunction" (ByVal arg0 As
     c2fb_external_sqlite3_free(CPtr(Any Ptr, local13.aFirst))
 End Sub
 Private Function fts5CountCb CDecl Alias "fts5CountCb" (ByVal arg0 As Const c2fb_Fts5ExtensionApi Ptr, ByVal arg1 As c2fb_Fts5Context Ptr, ByVal arg2 As Any Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_aux.c
+' c2fb source-path: ext/fts5/fts5_aux.c
 ' c2fb source-line: 614
     Dim local0 As c2fb_int64 Ptr
     Dim c2fb_temp_0 As c2fb_int64 Ptr
@@ -966,7 +966,7 @@ Private Function fts5CountCb CDecl Alias "fts5CountCb" (ByVal arg0 As Const c2fb
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Function fts5Bm25GetData CDecl Alias "fts5Bm25GetData" (ByVal arg0 As Const c2fb_Fts5ExtensionApi Ptr, ByVal arg1 As c2fb_Fts5Context Ptr, ByVal arg2 As c2fb_Fts5Bm25Data Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_aux.c
+' c2fb source-path: ext/fts5/fts5_aux.c
 ' c2fb source-line: 630
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_Fts5Bm25Data Ptr
@@ -1088,7 +1088,7 @@ Private Function fts5Bm25GetData CDecl Alias "fts5Bm25GetData" (ByVal arg0 As Co
     Return local0
 End Function
 Private Sub fts5Bm25Function CDecl Alias "fts5Bm25Function" (ByVal arg0 As Const c2fb_Fts5ExtensionApi Ptr, ByVal arg1 As c2fb_Fts5Context Ptr, ByVal arg2 As c2fb_sqlite3_context Ptr, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_aux.c
+' c2fb source-path: ext/fts5/fts5_aux.c
 ' c2fb source-line: 703
     Dim local0 As Double
     Dim local1 As Double
@@ -1180,7 +1180,7 @@ Private Sub fts5Bm25Function CDecl Alias "fts5Bm25Function" (ByVal arg0 As Const
     End If
 End Sub
 Private Sub fts5GetLocaleFunction CDecl Alias "fts5GetLocaleFunction" (ByVal arg0 As Const c2fb_Fts5ExtensionApi Ptr, ByVal arg1 As c2fb_Fts5Context Ptr, ByVal arg2 As c2fb_sqlite3_context Ptr, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_aux.c
+' c2fb source-path: ext/fts5/fts5_aux.c
 ' c2fb source-line: 762
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int

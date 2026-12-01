@@ -3223,7 +3223,7 @@ Regenerate declarations and constants with `make -C fb_src regen-api-declaration
 
 FreeBASIC is also part of the work: port code will be used to exercise the
 compiler, and reproducible compiler defects can be fixed in the compiler
-checkout at `/home/jkfirth/fbc/src`. Before changing the compiler, reduce the
+checkout under its `src/` directory. Before changing the compiler, reduce the
 issue to a small FreeBASIC program and confirm at least one compiler defect:
 valid FreeBASIC is rejected; backends disagree semantically; generated code
 violates documented FreeBASIC behavior; an internal invariant is broken;
@@ -9613,7 +9613,7 @@ accepts an optional `FBC_SOURCE_DIR`. The first run's C2FB regression checks
 reached the compiler tests but failed to link against the installed FBC runtime,
 which predates `fb_LongDoubleToNative`. The existing reduced
 `longdouble_abi.bas` reproducer compiles and runs with
-`/home/jkfirth/fbc/bin/fbc -prefix /home/jkfirth/fbc`, prints `1.250000`, and
+`./bin/fbc -prefix "$PWD"` from the FreeBASIC checkout, prints `1.250000`, and
 confirms the source-tree compiler/runtime pair provides the helper without an
 FBC source change. A complete rerun of `make -C fb_tools/c2fb test` against this
 matching compiler/runtime pair is still in progress.

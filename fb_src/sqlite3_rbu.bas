@@ -308,7 +308,7 @@ Dim Shared rbuVfsIoMethodsV2 As c2fb_sqlite3_io_methods
 Dim Shared rbuVfsIoMethodsV1 As c2fb_sqlite3_io_methods
 Dim Shared rbuVfsMethodsInitialized As c2fb_c_int = 0
 Private Function rbuDeltaGetInt CDecl (ByVal arg0 As Const ZString Ptr Ptr, ByVal arg1 As c2fb_c_int Ptr) As c2fb_c_uint
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 509
     Static local0(0 To 255) As Byte = {Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, &O0ULL)), Cast(Byte, Cast(c2fb_c_int, 1ULL)), Cast(Byte, Cast(c2fb_c_int, 2ULL)), Cast(Byte, Cast(c2fb_c_int, 3ULL)), Cast(Byte, Cast(c2fb_c_int, 4ULL)), Cast(Byte, Cast(c2fb_c_int, 5ULL)), Cast(Byte, Cast(c2fb_c_int, 6ULL)), Cast(Byte, Cast(c2fb_c_int, 7ULL)), Cast(Byte, Cast(c2fb_c_int, 8ULL)), Cast(Byte, Cast(c2fb_c_int, 9ULL)), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, 10ULL)), Cast(Byte, Cast(c2fb_c_int, 11ULL)), Cast(Byte, Cast(c2fb_c_int, 12ULL)), Cast(Byte, Cast(c2fb_c_int, 13ULL)), Cast(Byte, Cast(c2fb_c_int, 14ULL)), Cast(Byte, Cast(c2fb_c_int, 15ULL)), Cast(Byte, Cast(c2fb_c_int, 16ULL)), Cast(Byte, Cast(c2fb_c_int, 17ULL)), Cast(Byte, Cast(c2fb_c_int, 18ULL)), Cast(Byte, Cast(c2fb_c_int, 19ULL)), Cast(Byte, Cast(c2fb_c_int, 20ULL)), Cast(Byte, Cast(c2fb_c_int, 21ULL)), Cast(Byte, Cast(c2fb_c_int, 22ULL)), Cast(Byte, Cast(c2fb_c_int, 23ULL)), Cast(Byte, Cast(c2fb_c_int, 24ULL)), Cast(Byte, Cast(c2fb_c_int, 25ULL)), Cast(Byte, Cast(c2fb_c_int, 26ULL)), Cast(Byte, Cast(c2fb_c_int, 27ULL)), Cast(Byte, Cast(c2fb_c_int, 28ULL)), Cast(Byte, Cast(c2fb_c_int, 29ULL)), Cast(Byte, Cast(c2fb_c_int, 30ULL)), Cast(Byte, Cast(c2fb_c_int, 31ULL)), Cast(Byte, Cast(c2fb_c_int, 32ULL)), Cast(Byte, Cast(c2fb_c_int, 33ULL)), Cast(Byte, Cast(c2fb_c_int, 34ULL)), Cast(Byte, Cast(c2fb_c_int, 35ULL)), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, 36ULL)), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, 37ULL)), Cast(Byte, Cast(c2fb_c_int, 38ULL)), Cast(Byte, Cast(c2fb_c_int, 39ULL)), Cast(Byte, Cast(c2fb_c_int, 40ULL)), Cast(Byte, Cast(c2fb_c_int, 41ULL)), Cast(Byte, Cast(c2fb_c_int, 42ULL)), Cast(Byte, Cast(c2fb_c_int, 43ULL)), Cast(Byte, Cast(c2fb_c_int, 44ULL)), Cast(Byte, Cast(c2fb_c_int, 45ULL)), Cast(Byte, Cast(c2fb_c_int, 46ULL)), Cast(Byte, Cast(c2fb_c_int, 47ULL)), Cast(Byte, Cast(c2fb_c_int, 48ULL)), Cast(Byte, Cast(c2fb_c_int, 49ULL)), Cast(Byte, Cast(c2fb_c_int, 50ULL)), Cast(Byte, Cast(c2fb_c_int, 51ULL)), Cast(Byte, Cast(c2fb_c_int, 52ULL)), Cast(Byte, Cast(c2fb_c_int, 53ULL)), Cast(Byte, Cast(c2fb_c_int, 54ULL)), Cast(Byte, Cast(c2fb_c_int, 55ULL)), Cast(Byte, Cast(c2fb_c_int, 56ULL)), Cast(Byte, Cast(c2fb_c_int, 57ULL)), Cast(Byte, Cast(c2fb_c_int, 58ULL)), Cast(Byte, Cast(c2fb_c_int, 59ULL)), Cast(Byte, Cast(c2fb_c_int, 60ULL)), Cast(Byte, Cast(c2fb_c_int, 61ULL)), Cast(Byte, Cast(c2fb_c_int, 62ULL)), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, 63ULL)), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))), Cast(Byte, Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL))))}
     Dim local1 As c2fb_c_uint
@@ -353,7 +353,7 @@ Private Function rbuDeltaGetInt CDecl (ByVal arg0 As Const ZString Ptr Ptr, ByVa
     Return local1
 End Function
 Private Function rbuDeltaApply CDecl (ByVal arg0 As Const ZString Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As Const ZString Ptr, ByVal arg3 As c2fb_c_int, ByVal arg4 As ZString Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 600
     Dim local0 As c2fb_uint64
     Dim local1 As c2fb_uint64
@@ -472,7 +472,7 @@ Private Function rbuDeltaApply CDecl (ByVal arg0 As Const ZString Ptr, ByVal arg
     Return Cast(c2fb_c_int, (-Cast(c2fb_c_int, 1ULL)))
 End Function
 Private Function rbuDeltaOutputSize CDecl (ByVal arg0 As Const ZString Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 687
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -486,7 +486,7 @@ Private Function rbuDeltaOutputSize CDecl (ByVal arg0 As Const ZString Ptr, ByVa
     Return local0
 End Function
 Private Sub rbuFossilDeltaFunc CDecl (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 709
     Dim local0 As Const ZString Ptr
     Dim local1 As c2fb_c_int
@@ -514,7 +514,7 @@ Private Sub rbuFossilDeltaFunc CDecl (ByVal arg0 As c2fb_sqlite3_context Ptr, By
     ' C automatic storage declaration
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((arg1 = Cast(c2fb_c_int, 2ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"argc==2"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 723ULL))
+        c2fbRbuAssert(StrPtr(!"argc==2"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 723ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
@@ -549,7 +549,7 @@ Private Sub rbuFossilDeltaFunc CDecl (ByVal arg0 As c2fb_sqlite3_context Ptr, By
     End If
 End Sub
 Private Function prepareAndCollectError CDecl (ByVal arg0 As c2fb_sqlite3 Ptr, ByVal arg1 As c2fb_sqlite3_stmt Ptr Ptr, ByVal arg2 As ZString Ptr Ptr, ByVal arg3 As Const ZString Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 763
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As ZString Ptr Ptr
@@ -569,7 +569,7 @@ Private Function prepareAndCollectError CDecl (ByVal arg0 As c2fb_sqlite3 Ptr, B
     Return local0
 End Function
 Private Function resetAndCollectError CDecl (ByVal arg0 As c2fb_sqlite3_stmt Ptr, ByVal arg1 As ZString Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 785
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As ZString Ptr Ptr
@@ -584,7 +584,7 @@ Private Function resetAndCollectError CDecl (ByVal arg0 As c2fb_sqlite3_stmt Ptr
     Return local0
 End Function
 Private Function prepareFreeAndCollectError CDecl (ByVal arg0 As c2fb_sqlite3 Ptr, ByVal arg1 As c2fb_sqlite3_stmt Ptr Ptr, ByVal arg2 As ZString Ptr Ptr, ByVal arg3 As ZString Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 808
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -597,7 +597,7 @@ Private Function prepareFreeAndCollectError CDecl (ByVal arg0 As c2fb_sqlite3 Pt
     ' C automatic storage declaration
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, (((*arg2) = Cast(c2fb_c_int, &O0ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"*pzErrmsg==0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 815ULL))
+        c2fbRbuAssert(StrPtr(!"*pzErrmsg==0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 815ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
@@ -615,7 +615,7 @@ Private Function prepareFreeAndCollectError CDecl (ByVal arg0 As c2fb_sqlite3 Pt
     Return local0
 End Function
 Private Sub rbuObjIterFreeCols CDecl (ByVal arg0 As c2fb_RbuObjIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 830
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -675,7 +675,7 @@ Private Sub rbuObjIterFreeCols CDecl (ByVal arg0 As c2fb_RbuObjIter Ptr)
     c2fb_temp_15 = Cast(c2fb_c_int, (*c2fb_temp_14))
 End Sub
 Private Sub rbuObjIterClearStatements CDecl (ByVal arg0 As c2fb_RbuObjIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 850
     Dim local0 As c2fb_RbuUpdateStmt Ptr
     Dim c2fb_temp_0 As c2fb_RbuUpdateStmt Ptr
@@ -755,7 +755,7 @@ Private Sub rbuObjIterClearStatements CDecl (ByVal arg0 As c2fb_RbuObjIter Ptr)
     (*c2fb_temp_18) = c2fb_temp_19
 End Sub
 Private Sub rbuObjIterFinalize CDecl (ByVal arg0 As c2fb_RbuObjIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 882
     Dim c2fb_temp_0 As Any Ptr
 
@@ -766,7 +766,7 @@ Private Sub rbuObjIterFinalize CDecl (ByVal arg0 As c2fb_RbuObjIter Ptr)
     c2fb_temp_0 = CPtr(Any Ptr, c2fb_crt_memset(CPtr(Any Ptr, arg0), Cast(c2fb_c_int, &O0ULL), Cast(c2fb_size_t, SizeOf(c2fb_RbuObjIter))))
 End Sub
 Private Function rbuObjIterNext CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuObjIter Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 898
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -884,7 +884,7 @@ Private Function rbuObjIterNext CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal 
     Return local0
 End Function
 Private Sub rbuTargetNameFunc CDecl (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 979
     Dim local0 As c2fb_sqlite3rbu Ptr
     Dim local1 As Const ZString Ptr
@@ -901,7 +901,7 @@ Private Sub rbuTargetNameFunc CDecl (ByVal arg0 As c2fb_sqlite3_context Ptr, ByV
     ' C automatic storage declaration
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((arg1 = Cast(c2fb_c_int, 1ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((arg1 = Cast(c2fb_c_int, 2ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"argc==1 || argc==2"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 986ULL))
+        c2fbRbuAssert(StrPtr(!"argc==1 || argc==2"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 986ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
@@ -911,7 +911,7 @@ Private Sub rbuTargetNameFunc CDecl (ByVal arg0 As c2fb_sqlite3_context Ptr, ByV
         If ((-Cast(c2fb_c_int, (((local0)->zTarget = Cast(c2fb_c_int, &O0ULL)))))) Then
             c2fb_temp_3 = 1
             If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((arg1 = Cast(c2fb_c_int, 2ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((arg1 = Cast(c2fb_c_int, 1ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-                c2fbRbuAssert(StrPtr(!"argc==2 || argc==1"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 991ULL))
+                c2fbRbuAssert(StrPtr(!"argc==2 || argc==1"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 991ULL))
                 c2fb_temp_3 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
             End If
             c2fb_temp_4 = (c2fb_temp_3)
@@ -938,7 +938,7 @@ Private Sub rbuTargetNameFunc CDecl (ByVal arg0 As c2fb_sqlite3_context Ptr, ByV
     End If
 End Sub
 Private Function rbuObjIterFirst CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuObjIter Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 1015
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As Any Ptr
@@ -968,7 +968,7 @@ Private Function rbuObjIterFirst CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal
     Return rbuObjIterNext(arg0, arg1)
 End Function
 Private Function rbuMPrintf CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As Const ZString Ptr, ...) As ZString Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 1050
     Dim local0 As ZString Ptr
     Dim local1 As Cva_List
@@ -998,7 +998,7 @@ Private Function rbuMPrintf CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1
     Return local0
 End Function
 Private Function rbuMPrintfExec CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_sqlite3 Ptr, ByVal arg2 As Const ZString Ptr, ...) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 1075
     Dim local0 As Cva_List
     Dim local1 As ZString Ptr
@@ -1031,7 +1031,7 @@ Private Function rbuMPrintfExec CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal 
     Return arg0->rc
 End Function
 Private Function rbuMalloc CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_int64) As Any Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 1102
     Dim local0 As Any Ptr
     Dim c2fb_temp_0 As c2fb_c_int
@@ -1045,7 +1045,7 @@ Private Function rbuMalloc CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 
     If (-Cast(c2fb_c_int, ((arg0->rc = Cast(c2fb_c_int, &O0ULL))))) Then
         c2fb_temp_0 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((arg1 > Cast(c2fb_int64, Cast(c2fb_c_int, &O0ULL))))))) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"nByte>0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 1105ULL))
+            c2fbRbuAssert(StrPtr(!"nByte>0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 1105ULL))
             c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_1 = (c2fb_temp_0)
@@ -1063,7 +1063,7 @@ Private Function rbuMalloc CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 
     Return local0
 End Function
 Private Sub rbuAllocateIterArrays CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuObjIter Ptr, ByVal arg2 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 1122
     Dim local0 As c2fb_int64
     Dim local1 As ZString Ptr Ptr
@@ -1111,7 +1111,7 @@ Private Sub rbuAllocateIterArrays CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVa
     End If
 End Sub
 Private Function rbuStrndup CDecl (ByVal arg0 As Const ZString Ptr, ByVal arg1 As c2fb_c_int Ptr) As ZString Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 1147
     Dim local0 As ZString Ptr
     Dim local1 As c2fb_size_t
@@ -1138,7 +1138,7 @@ Private Function rbuStrndup CDecl (ByVal arg0 As Const ZString Ptr, ByVal arg1 A
     Return local0
 End Function
 Private Sub rbuFinalize CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_sqlite3_stmt Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 1172
     Dim local0 As c2fb_sqlite3 Ptr
     Dim local1 As c2fb_c_int
@@ -1160,7 +1160,7 @@ Private Sub rbuFinalize CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As 
     End If
 End Sub
 Private Sub rbuTableType CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As c2fb_c_int Ptr, ByVal arg3 As c2fb_c_int Ptr, ByVal arg4 As c2fb_c_int Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 1220
     Dim local0(0 To 3) As c2fb_sqlite3_stmt Ptr
     Dim c2fb_temp_0 As c2fb_c_int Ptr
@@ -1210,7 +1210,7 @@ Private Sub rbuTableType CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As
     (*c2fb_temp_2) = c2fb_temp_3
     c2fb_temp_4 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((arg0->rc = Cast(c2fb_c_int, &O0ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"p->rc==SQLITE_OK"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 1238ULL))
+        c2fbRbuAssert(StrPtr(!"p->rc==SQLITE_OK"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 1238ULL))
         c2fb_temp_4 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_5 = (c2fb_temp_4)
@@ -1296,7 +1296,7 @@ Private Sub rbuTableType CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As
     c2fb_flow_4:
 End Sub
 Private Sub rbuObjIterCacheIndexedCols CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuObjIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 1306
     Dim local0 As c2fb_sqlite3_stmt Ptr
     Dim local1 As c2fb_c_int
@@ -1387,7 +1387,7 @@ Private Sub rbuObjIterCacheIndexedCols CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr,
     End If
 End Sub
 Private Function rbuObjIterCacheTableInfo CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuObjIter Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 1360
     Dim local0 As c2fb_sqlite3_stmt Ptr
     Dim local1 As c2fb_c_int
@@ -1474,7 +1474,7 @@ Private Function rbuObjIterCacheTableInfo CDecl (ByVal arg0 As c2fb_sqlite3rbu P
         local5 = Cast(c2fb_c_int, &O0ULL)
         c2fb_temp_0 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((arg1->eType = Cast(c2fb_c_int, &O0ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"pIter->eType==0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 1370ULL))
+            c2fbRbuAssert(StrPtr(!"pIter->eType==0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 1370ULL))
             c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_1 = (c2fb_temp_0)
@@ -1499,7 +1499,7 @@ Private Function rbuObjIterCacheTableInfo CDecl (ByVal arg0 As c2fb_sqlite3rbu P
         End If
         c2fb_temp_8 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((arg1->eType = Cast(c2fb_c_int, 1ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((arg1->eType = Cast(c2fb_c_int, 2ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((arg1->eType = Cast(c2fb_c_int, 3ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((arg1->eType = Cast(c2fb_c_int, 4ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((arg1->eType = Cast(c2fb_c_int, 5ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"pIter->eType==RBU_PK_NONE || pIter->eType==RBU_PK_IPK || pIter->eType==RBU_PK_EXTERNAL || pIter->eType==RBU_PK_WITHOUT_ROWID || pIter->eType==RBU_PK_VTAB"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 1379ULL))
+            c2fbRbuAssert(StrPtr(!"pIter->eType==RBU_PK_NONE || pIter->eType==RBU_PK_IPK || pIter->eType==RBU_PK_EXTERNAL || pIter->eType==RBU_PK_WITHOUT_ROWID || pIter->eType==RBU_PK_VTAB"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 1379ULL))
             c2fb_temp_8 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_9 = (c2fb_temp_8)
@@ -1624,7 +1624,7 @@ Private Function rbuObjIterCacheTableInfo CDecl (ByVal arg0 As c2fb_sqlite3rbu P
                 (*c2fb_temp_47) = c2fb_temp_48
                 c2fb_temp_49 = 1
                 If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((local10 >= Cast(c2fb_c_int, &O0ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-                    c2fbRbuAssert(StrPtr(!"iPk>=0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 1461ULL))
+                    c2fbRbuAssert(StrPtr(!"iPk>=0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 1461ULL))
                     c2fb_temp_49 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
                 End If
                 c2fb_temp_50 = (c2fb_temp_49)
@@ -1646,13 +1646,13 @@ Private Function rbuObjIterCacheTableInfo CDecl (ByVal arg0 As c2fb_sqlite3rbu P
         rbuObjIterCacheIndexedCols(arg0, arg1)
         c2fb_temp_56 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((arg1->eType <> Cast(c2fb_c_int, 5ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((arg1->abIndexed = Cast(c2fb_c_int, &O0ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"pIter->eType!=RBU_PK_VTAB || pIter->abIndexed==0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 1470ULL))
+            c2fbRbuAssert(StrPtr(!"pIter->eType!=RBU_PK_VTAB || pIter->abIndexed==0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 1470ULL))
             c2fb_temp_56 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_57 = (c2fb_temp_56)
         c2fb_temp_58 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((arg1->eType <> Cast(c2fb_c_int, 5ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((arg1->nIndex = Cast(c2fb_c_int, &O0ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"pIter->eType!=RBU_PK_VTAB || pIter->nIndex==0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 1471ULL))
+            c2fbRbuAssert(StrPtr(!"pIter->eType!=RBU_PK_VTAB || pIter->nIndex==0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 1471ULL))
             c2fb_temp_58 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_59 = (c2fb_temp_58)
@@ -1660,7 +1660,7 @@ Private Function rbuObjIterCacheTableInfo CDecl (ByVal arg0 As c2fb_sqlite3rbu P
     Return arg0->rc
 End Function
 Private Function rbuObjIterGetCollist CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuObjIter Ptr) As ZString Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 1482
     Dim local0 As ZString Ptr
     Dim local1 As Const ZString Ptr
@@ -1690,7 +1690,7 @@ Private Function rbuObjIterGetCollist CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, 
     Return local0
 End Function
 Private Function rbuObjIterGetPkList CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuObjIter Ptr, ByVal arg2 As Const ZString Ptr, ByVal arg3 As Const ZString Ptr, ByVal arg4 As Const ZString Ptr) As ZString Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 1503
     Dim local0 As c2fb_c_int
     Dim local1 As ZString Ptr
@@ -1735,7 +1735,7 @@ Private Function rbuObjIterGetPkList CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, B
     Return local1
 End Function
 Private Function rbuVacuumTableStart CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuObjIter Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As Const ZString Ptr) As ZString Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 1548
     Dim local0 As c2fb_sqlite3_stmt Ptr
     Dim local1 As ZString Ptr
@@ -1787,7 +1787,7 @@ Private Function rbuVacuumTableStart CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, B
     Return local1
 End Function
 Private Function rbuVacuumIndexStart CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuObjIter Ptr) As ZString Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 1615
     Dim local0 As ZString Ptr
     Dim local1 As ZString Ptr
@@ -1867,7 +1867,7 @@ Private Function rbuVacuumIndexStart CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, B
                 c2fb_flow_2:
                 c2fb_temp_5 = 1
                 If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((local12 < arg1->nTblCol))))) = 0))) = 0)))) <> 0) = 0) Then
-                    c2fbRbuAssert(StrPtr(!"i<pIter->nTblCol"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 1645ULL))
+                    c2fbRbuAssert(StrPtr(!"i<pIter->nTblCol"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 1645ULL))
                     c2fb_temp_5 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
                 End If
                 c2fb_temp_6 = (c2fb_temp_5)
@@ -1947,7 +1947,7 @@ Private Function rbuVacuumIndexStart CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, B
     Return local4
 End Function
 Private Function rbuObjIterGetIndexCols CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuObjIter Ptr, ByVal arg2 As ZString Ptr Ptr, ByVal arg3 As ZString Ptr Ptr, ByVal arg4 As ZString Ptr Ptr, ByVal arg5 As c2fb_c_int Ptr) As ZString Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 1730
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -2020,7 +2020,7 @@ Private Function rbuObjIterGetIndexCols CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr
     If (-Cast(c2fb_c_int, ((local0 = Cast(c2fb_c_int, &O0ULL))))) Then
         c2fb_temp_0 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((arg0->zErrmsg = Cast(c2fb_c_int, &O0ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"p->zErrmsg==0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 1750ULL))
+            c2fbRbuAssert(StrPtr(!"p->zErrmsg==0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 1750ULL))
             c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_1 = (c2fb_temp_0)
@@ -2054,7 +2054,7 @@ Private Function rbuObjIterGetIndexCols CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr
                     c2fb_flow_2:
                     c2fb_temp_7 = 1
                     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((local16 < arg1->nTblCol))))) = 0))) = 0)))) <> 0) = 0) Then
-                        c2fbRbuAssert(StrPtr(!"i<pIter->nTblCol"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 1776ULL))
+                        c2fbRbuAssert(StrPtr(!"i<pIter->nTblCol"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 1776ULL))
                         c2fb_temp_7 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
                     End If
                     c2fb_temp_8 = (c2fb_temp_7)
@@ -2141,7 +2141,7 @@ Private Function rbuObjIterGetIndexCols CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr
     Return local2
 End Function
 Private Function rbuObjIterGetOldlist CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuObjIter Ptr, ByVal arg2 As Const ZString Ptr) As ZString Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 1842
     Dim local0 As ZString Ptr
     Dim local1 As Const ZString Ptr
@@ -2193,7 +2193,7 @@ Private Function rbuObjIterGetOldlist CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, 
     Return local0
 End Function
 Private Function rbuObjIterGetWhere CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuObjIter Ptr) As ZString Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 1883
     Dim local0 As ZString Ptr
     Dim c2fb_temp_0 As ZString Ptr
@@ -2259,7 +2259,7 @@ Private Function rbuObjIterGetWhere CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, By
     Return local0
 End Function
 Private Sub rbuBadControlError CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 1924
     Dim c2fb_temp_0 As Long Ptr
     Dim c2fb_temp_1 As c2fb_c_int
@@ -2275,7 +2275,7 @@ Private Sub rbuBadControlError CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
     (*c2fb_temp_2) = c2fb_temp_3
 End Sub
 Private Function rbuObjIterGetSetlist CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuObjIter Ptr, ByVal arg2 As Const ZString Ptr) As ZString Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 1947
     Dim local0 As ZString Ptr
     Dim local1 As c2fb_c_int
@@ -2331,7 +2331,7 @@ Private Function rbuObjIterGetSetlist CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, 
     Return local0
 End Function
 Private Function rbuObjIterGetBindlist CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_c_int) As ZString Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 2001
     Dim local0 As ZString Ptr
     Dim local1 As c2fb_int64
@@ -2368,7 +2368,7 @@ Private Function rbuObjIterGetBindlist CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr,
     Return local0
 End Function
 Private Function rbuWithoutRowidPK CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuObjIter Ptr) As ZString Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 2028
     Dim local0 As ZString Ptr
     Dim c2fb_temp_0 As c2fb_c_int
@@ -2391,7 +2391,7 @@ Private Function rbuWithoutRowidPK CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByV
     local0 = Cast(c2fb_c_int, &O0ULL)
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((arg1->zIdx = Cast(c2fb_c_int, &O0ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"pIter->zIdx==0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2030ULL))
+        c2fbRbuAssert(StrPtr(!"pIter->zIdx==0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2030ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
@@ -2438,7 +2438,7 @@ Private Function rbuWithoutRowidPK CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByV
     Return local0
 End Function
 Private Sub rbuCreateImposterTable2 CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuObjIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 2087
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_sqlite3_stmt Ptr
@@ -2512,7 +2512,7 @@ Private Sub rbuCreateImposterTable2 CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, By
     End If
 End Sub
 Private Sub rbuCreateImposterTable CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuObjIter Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 2161
     Dim local0 As c2fb_c_int
     Dim local1 As Const ZString Ptr
@@ -2573,7 +2573,7 @@ Private Sub rbuCreateImposterTable CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByV
     End If
 End Sub
 Private Sub rbuObjIterPrepareTmpInsert CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuObjIter Ptr, ByVal arg2 As Const ZString Ptr, ByVal arg3 As Const ZString Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 2217
     Dim local0 As c2fb_c_int
     Dim local1 As ZString Ptr
@@ -2587,7 +2587,7 @@ Private Sub rbuObjIterPrepareTmpInsert CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr,
     If local1 Then
         c2fb_temp_0 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((CPtr(c2fb_sqlite3_stmt Ptr, arg1->pTmpInsert) = Cast(c2fb_c_int, &O0ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"pIter->pTmpInsert==0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2226ULL))
+            c2fbRbuAssert(StrPtr(!"pIter->pTmpInsert==0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2226ULL))
             c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_1 = (c2fb_temp_0)
@@ -2598,7 +2598,7 @@ Private Sub rbuObjIterPrepareTmpInsert CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr,
     End If
 End Sub
 Private Sub rbuTmpInsertFunc CDecl (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 2235
     Dim local0 As c2fb_sqlite3rbu Ptr
     Dim local1 As c2fb_c_int
@@ -2617,7 +2617,7 @@ Private Sub rbuTmpInsertFunc CDecl (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVa
     ' C automatic storage declaration
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((c2fb_external_sqlite3_value_int(arg2[Cast(c2fb_c_int, &O0ULL)]) <> Cast(c2fb_c_int, &O0ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((local0->objiter.eType = Cast(c2fb_c_int, 3ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((local0->objiter.eType = Cast(c2fb_c_int, 1ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"sqlite3_value_int(apVal[0])!=0 || p->objiter.eType==RBU_PK_EXTERNAL || p->objiter.eType==RBU_PK_NONE"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2244ULL))
+        c2fbRbuAssert(StrPtr(!"sqlite3_value_int(apVal[0])!=0 || p->objiter.eType==RBU_PK_EXTERNAL || p->objiter.eType==RBU_PK_NONE"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2244ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
@@ -2647,7 +2647,7 @@ Private Sub rbuTmpInsertFunc CDecl (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVa
     End If
 End Sub
 Private Function rbuObjIterGetIndexWhere CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuObjIter Ptr) As ZString Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 2265
     Dim local0 As c2fb_sqlite3_stmt Ptr
     Dim local1 As c2fb_c_int
@@ -2713,7 +2713,7 @@ Private Function rbuObjIterGetIndexWhere CDecl (ByVal arg0 As c2fb_sqlite3rbu Pt
     local2 = Cast(c2fb_c_int, &O0ULL)
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((arg1->zIdxSql = Cast(c2fb_c_int, &O0ULL))))) <> 0) AndAlso ((-Cast(c2fb_c_int, ((arg1->nIdxCol = Cast(c2fb_c_int, &O0ULL))))) <> 0) AndAlso ((-Cast(c2fb_c_int, ((CPtr(c2fb_RbuSpan Ptr, arg1->aIdxCol) = Cast(c2fb_c_int, &O0ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"pIter->zIdxSql==0 && pIter->nIdxCol==0 && pIter->aIdxCol==0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2270ULL))
+        c2fbRbuAssert(StrPtr(!"pIter->zIdxSql==0 && pIter->nIdxCol==0 && pIter->aIdxCol==0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2270ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
@@ -2761,7 +2761,7 @@ Private Function rbuObjIterGetIndexWhere CDecl (ByVal arg0 As c2fb_sqlite3rbu Pt
                         If (-Cast(c2fb_c_int, ((local5 = Cast(c2fb_c_int, &O0ULL))))) Then
                             c2fb_temp_13 = 1
                             If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((local7 = Cast(c2fb_c_int, &O0ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-                                c2fbRbuAssert(StrPtr(!"iIdxCol==0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2308ULL))
+                                c2fbRbuAssert(StrPtr(!"iIdxCol==0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2308ULL))
                                 c2fb_temp_13 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
                             End If
                             c2fb_temp_14 = (c2fb_temp_13)
@@ -2895,7 +2895,7 @@ Private Function rbuObjIterGetIndexWhere CDecl (ByVal arg0 As c2fb_sqlite3rbu Pt
     Return local2
 End Function
 Private Function rbuObjIterPrepareAll CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuObjIter Ptr, ByVal arg2 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 2365
     Dim c2fb_temp_0 As c2fb_c_int
     Dim c2fb_temp_1 As c2fb_c_int
@@ -2964,7 +2964,7 @@ Private Function rbuObjIterPrepareAll CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, 
 
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((arg1->bCleanup = Cast(c2fb_c_int, &O0ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"pIter->bCleanup==0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2370ULL))
+        c2fbRbuAssert(StrPtr(!"pIter->bCleanup==0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2370ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
@@ -2994,7 +2994,7 @@ Private Function rbuObjIterPrepareAll CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, 
             local11 = Cast(c2fb_c_int, &O0ULL)
             c2fb_temp_5 = 1
             If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((arg1->eType <> Cast(c2fb_c_int, 5ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-                c2fbRbuAssert(StrPtr(!"pIter->eType!=RBU_PK_VTAB"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2392ULL))
+                c2fbRbuAssert(StrPtr(!"pIter->eType!=RBU_PK_VTAB"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2392ULL))
                 c2fb_temp_5 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
             End If
             c2fb_temp_6 = (c2fb_temp_5)
@@ -3152,7 +3152,7 @@ Private Function rbuObjIterPrepareAll CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, 
     Return arg0->rc
 End Function
 Private Function rbuGetUpdateStmt CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuObjIter Ptr, ByVal arg2 As Const ZString Ptr, ByVal arg3 As c2fb_sqlite3_stmt Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 2632
     Dim local0 As c2fb_RbuUpdateStmt Ptr Ptr
     Dim local1 As c2fb_RbuUpdateStmt Ptr
@@ -3237,7 +3237,7 @@ Private Function rbuGetUpdateStmt CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVa
     c2fb_flow_0:
     c2fb_temp_14 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((local1 = Cast(c2fb_c_int, &O0ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((CPtr(c2fb_RbuUpdateStmt Ptr, local1->pNext) = Cast(c2fb_c_int, &O0ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"pUp==0 || pUp->pNext==0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2660ULL))
+        c2fbRbuAssert(StrPtr(!"pUp==0 || pUp->pNext==0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2660ULL))
         c2fb_temp_14 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_15 = (c2fb_temp_14)
@@ -3282,7 +3282,7 @@ Private Function rbuGetUpdateStmt CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVa
             local6 = StrPtr(!"")
             c2fb_temp_29 = 1
             If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((arg0->rc = Cast(c2fb_c_int, &O0ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-                c2fbRbuAssert(StrPtr(!"p->rc==SQLITE_OK"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2682ULL))
+                c2fbRbuAssert(StrPtr(!"p->rc==SQLITE_OK"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2682ULL))
                 c2fb_temp_29 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
             End If
             c2fb_temp_30 = (c2fb_temp_29)
@@ -3307,7 +3307,7 @@ Private Function rbuGetUpdateStmt CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVa
     Return arg0->rc
 End Function
 Private Function rbuOpenDbhandle CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As c2fb_c_int) As c2fb_sqlite3 Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 2700
     Dim local0 As c2fb_sqlite3 Ptr
     Dim local1 As c2fb_c_int
@@ -3336,7 +3336,7 @@ Private Function rbuOpenDbhandle CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal
     Return local0
 End Function
 Private Sub rbuFreeState CDecl (ByVal arg0 As c2fb_RbuState Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 2721
     If arg0 Then
         c2fb_external_sqlite3_free(CPtr(Any Ptr, arg0->zTbl))
@@ -3346,7 +3346,7 @@ Private Sub rbuFreeState CDecl (ByVal arg0 As c2fb_RbuState Ptr)
     End If
 End Sub
 Private Function rbuLoadState CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr) As c2fb_RbuState Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 2739
     Dim local0 As c2fb_RbuState Ptr
     Dim local1 As c2fb_sqlite3_stmt Ptr
@@ -3474,7 +3474,7 @@ Private Function rbuLoadState CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr) As c2fb_
     Return local0
 End Function
 Private Sub rbuOpenDatabase CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_sqlite3 Ptr, ByVal arg2 As c2fb_c_int Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 2823
     Dim c2fb_temp_0 As c2fb_c_int
     Dim c2fb_temp_1 As c2fb_c_int
@@ -3548,19 +3548,19 @@ Private Sub rbuOpenDatabase CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1
 
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, (((arg0->rc <> 0) OrElse (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((CPtr(c2fb_sqlite3 Ptr, arg0->dbMain) = Cast(c2fb_c_int, &O0ULL))))) <> 0) AndAlso ((-Cast(c2fb_c_int, ((CPtr(c2fb_sqlite3 Ptr, arg0->dbRbu) = Cast(c2fb_c_int, &O0ULL))))) <> 0)))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"p->rc || (p->dbMain==0 && p->dbRbu==0)"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2824ULL))
+        c2fbRbuAssert(StrPtr(!"p->rc || (p->dbMain==0 && p->dbRbu==0)"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2824ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
     c2fb_temp_2 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, (((arg0->rc <> 0) OrElse (((-Cast(c2fb_c_int, (((arg0)->zTarget = Cast(c2fb_c_int, &O0ULL)))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((arg0->zTarget <> Cast(c2fb_c_int, &O0ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"p->rc || rbuIsVacuum(p) || p->zTarget!=0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2825ULL))
+        c2fbRbuAssert(StrPtr(!"p->rc || rbuIsVacuum(p) || p->zTarget!=0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2825ULL))
         c2fb_temp_2 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_3 = (c2fb_temp_2)
     c2fb_temp_4 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((arg1 = Cast(c2fb_c_int, &O0ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, (((arg0)->zTarget = Cast(c2fb_c_int, &O0ULL)))))) = Cast(c2fb_c_int, &O0ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"dbMain==0 || rbuIsVacuum(p)==0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2826ULL))
+        c2fbRbuAssert(StrPtr(!"dbMain==0 || rbuIsVacuum(p)==0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 2826ULL))
         c2fb_temp_4 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_5 = (c2fb_temp_4)
@@ -3743,14 +3743,14 @@ Private Sub rbuOpenDatabase CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1
     End If
 End Sub
 Private Sub rbuFileSuffix3 CDecl (ByVal arg0 As Const ZString Ptr, ByVal arg1 As ZString Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 3004
     ' C unused-parameter annotation
 End Sub
 ' c2fb skipped rbuShmChecksum: outside the supported subset
 ' c2fb body diagnostic [volatile-semantics-not-preserved] line 3027: rbuShmChecksum: volatile access semantics are not preserved by FreeBASIC
 Private Sub rbuSetupCheckpoint CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuState Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 3056
     Dim c2fb_temp_0 As Long Ptr
     Dim c2fb_temp_1 As c2fb_c_int
@@ -3848,7 +3848,7 @@ Private Sub rbuSetupCheckpoint CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal a
             local3 = CPtr(c2fb_sqlite3_file Ptr, CPtr(c2fb_rbu_file Ptr, CPtr(c2fb_rbu_file Ptr, arg0->pTargetFd)->pWalFd)->pReal)
             c2fb_temp_21 = 1
             If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((arg0->nPagePerSector = Cast(c2fb_c_int, &O0ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-                c2fbRbuAssert(StrPtr(!"p->nPagePerSector==0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3118ULL))
+                c2fbRbuAssert(StrPtr(!"p->nPagePerSector==0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3118ULL))
                 c2fb_temp_21 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
             End If
             c2fb_temp_22 = (c2fb_temp_21)
@@ -3873,7 +3873,7 @@ Private Sub rbuSetupCheckpoint CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal a
     End If
 End Sub
 Private Function rbuCaptureWalRead CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_int64, ByVal arg2 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 3140
     Dim local0 As c2fb_c_uint
     Dim local1 As c2fb_c_uint
@@ -3950,7 +3950,7 @@ Private Function rbuCaptureWalRead CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByV
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Function rbuCaptureDbWrite CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_int64) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 3172
     Dim c2fb_temp_0 As c2fb_u32 Ptr
     Dim c2fb_temp_1 As c2fb_c_uint
@@ -3962,7 +3962,7 @@ Private Function rbuCaptureDbWrite CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByV
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Sub rbuCheckpointFrame CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuFrame Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 3182
     Dim local0 As c2fb_sqlite3_file Ptr
     Dim local1 As c2fb_sqlite3_file Ptr
@@ -3981,7 +3981,7 @@ Private Sub rbuCheckpointFrame CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal a
     ' C automatic storage declaration
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((arg0->rc = Cast(c2fb_c_int, &O0ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"p->rc==SQLITE_OK"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3187ULL))
+        c2fbRbuAssert(StrPtr(!"p->rc==SQLITE_OK"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3187ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
@@ -4002,7 +4002,7 @@ Private Sub rbuCheckpointFrame CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal a
     c2fb_temp_7 = Cast(c2fb_c_int, (*c2fb_temp_6))
 End Sub
 Private Function rbuLockDatabase CDecl (ByVal arg0 As c2fb_sqlite3 Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 3206
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_sqlite3_file Ptr
@@ -4037,7 +4037,7 @@ Private Function rbuLockDatabase CDecl (ByVal arg0 As c2fb_sqlite3 Ptr) As c2fb_
     Return local0
 End Function
 Private Function rbuExclusiveCheckpoint CDecl (ByVal arg0 As c2fb_sqlite3 Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 3236
     Dim local0 As Const ZString Ptr
 
@@ -4045,7 +4045,7 @@ Private Function rbuExclusiveCheckpoint CDecl (ByVal arg0 As c2fb_sqlite3 Ptr) A
     Return c2fb_external_sqlite3_uri_boolean(local0, StrPtr(!"rbu_exclusive_checkpoint"), Cast(c2fb_c_int, &O0ULL))
 End Function
 Private Sub rbuMoveOalFile CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 3272
     Dim local0 As Const ZString Ptr
     Dim local1 As Const ZString Ptr
@@ -4088,13 +4088,13 @@ Private Sub rbuMoveOalFile CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
     local3 = c2fb_temp_2
     c2fb_temp_3 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((arg0->eStage = Cast(c2fb_c_int, 2ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"p->eStage==RBU_STAGE_MOVE"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3284ULL))
+        c2fbRbuAssert(StrPtr(!"p->eStage==RBU_STAGE_MOVE"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3284ULL))
         c2fb_temp_3 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_4 = (c2fb_temp_3)
     c2fb_temp_5 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((arg0->rc = Cast(c2fb_c_int, &O0ULL))))) <> 0) AndAlso ((-Cast(c2fb_c_int, ((arg0->zErrmsg = Cast(c2fb_c_int, &O0ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"p->rc==SQLITE_OK && p->zErrmsg==0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3285ULL))
+        c2fbRbuAssert(StrPtr(!"p->rc==SQLITE_OK && p->zErrmsg==0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3285ULL))
         c2fb_temp_5 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_6 = (c2fb_temp_5)
@@ -4123,7 +4123,7 @@ Private Sub rbuMoveOalFile CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
         If local4 Then
             c2fb_temp_14 = 1
             If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((arg0->rc = Cast(c2fb_c_int, &O0ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-                c2fbRbuAssert(StrPtr(!"p->rc==SQLITE_OK"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3309ULL))
+                c2fbRbuAssert(StrPtr(!"p->rc==SQLITE_OK"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3309ULL))
                 c2fb_temp_14 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
             End If
             c2fb_temp_15 = (c2fb_temp_14)
@@ -4152,7 +4152,7 @@ Private Sub rbuMoveOalFile CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
     c2fb_external_sqlite3_free(CPtr(Any Ptr, local2))
 End Sub
 Private Function rbuStepType CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As Const ZString Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 3352
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -4217,7 +4217,7 @@ Private Function rbuStepType CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg
     Return local1
 End Function
 Private Sub rbuStepOneOp CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 3408
     Dim local0 As c2fb_RbuObjIter Ptr
     Dim local1 As c2fb_sqlite3_value Ptr
@@ -4254,19 +4254,19 @@ Private Sub rbuStepOneOp CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As
     ' C automatic storage declaration
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((arg0->rc = Cast(c2fb_c_int, &O0ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"p->rc==SQLITE_OK"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3414ULL))
+        c2fbRbuAssert(StrPtr(!"p->rc==SQLITE_OK"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3414ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
     c2fb_temp_2 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((arg1 <> Cast(c2fb_c_int, 2ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((local0->zIdx = Cast(c2fb_c_int, &O0ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"eType!=RBU_DELETE || pIter->zIdx==0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3415ULL))
+        c2fbRbuAssert(StrPtr(!"eType!=RBU_DELETE || pIter->zIdx==0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3415ULL))
         c2fb_temp_2 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_3 = (c2fb_temp_2)
     c2fb_temp_4 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((arg1 = Cast(c2fb_c_int, 2ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((arg1 = Cast(c2fb_c_int, 4ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((arg1 = Cast(c2fb_c_int, 1ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((arg1 = Cast(c2fb_c_int, 5ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"eType==RBU_DELETE || eType==RBU_IDX_DELETE || eType==RBU_INSERT || eType==RBU_IDX_INSERT"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3416ULL))
+        c2fbRbuAssert(StrPtr(!"eType==RBU_DELETE || eType==RBU_IDX_DELETE || eType==RBU_INSERT || eType==RBU_IDX_INSERT"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3416ULL))
         c2fb_temp_4 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_5 = (c2fb_temp_4)
@@ -4333,7 +4333,7 @@ Private Sub rbuStepOneOp CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As
     End If
 End Sub
 Private Function rbuStep CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 3491
     Dim local0 As c2fb_RbuObjIter Ptr
     Dim local1 As Const ZString Ptr
@@ -4369,13 +4369,13 @@ Private Function rbuStep CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr) As c2fb_c_int
     If local2 Then
         c2fb_temp_0 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((local2 = Cast(c2fb_c_int, 1ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((local2 = Cast(c2fb_c_int, 2ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((local2 = Cast(c2fb_c_int, 3ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((local2 = Cast(c2fb_c_int, 4ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((local2 = Cast(c2fb_c_int, 5ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((local2 = Cast(c2fb_c_int, 6ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"eType==RBU_INSERT || eType==RBU_DELETE || eType==RBU_REPLACE || eType==RBU_IDX_DELETE || eType==RBU_IDX_INSERT || eType==RBU_UPDATE"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3497ULL))
+            c2fbRbuAssert(StrPtr(!"eType==RBU_INSERT || eType==RBU_DELETE || eType==RBU_REPLACE || eType==RBU_IDX_DELETE || eType==RBU_IDX_INSERT || eType==RBU_UPDATE"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3497ULL))
             c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_1 = (c2fb_temp_0)
         c2fb_temp_2 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((local2 <> Cast(c2fb_c_int, 6ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((local0->zIdx = Cast(c2fb_c_int, &O0ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"eType!=RBU_UPDATE || pIter->zIdx==0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3501ULL))
+            c2fbRbuAssert(StrPtr(!"eType!=RBU_UPDATE || pIter->zIdx==0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3501ULL))
             c2fb_temp_2 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_3 = (c2fb_temp_2)
@@ -4401,7 +4401,7 @@ Private Function rbuStep CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr) As c2fb_c_int
                     local4 = Cast(c2fb_c_int, &O0ULL)
                     c2fb_temp_6 = 1
                     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((local2 = Cast(c2fb_c_int, 6ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-                        c2fbRbuAssert(StrPtr(!"eType==RBU_UPDATE"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3519ULL))
+                        c2fbRbuAssert(StrPtr(!"eType==RBU_UPDATE"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3519ULL))
                         c2fb_temp_6 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
                     End If
                     c2fb_temp_7 = (c2fb_temp_6)
@@ -4453,7 +4453,7 @@ Private Function rbuStep CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr) As c2fb_c_int
     Return arg0->rc
 End Function
 Private Sub rbuIncrSchemaCookie CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 3556
     Dim local0 As c2fb_sqlite3 Ptr
     Dim local1 As c2fb_c_int
@@ -4483,7 +4483,7 @@ Private Sub rbuIncrSchemaCookie CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
     End If
 End Sub
 Private Sub rbuSaveState CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 3587
     Dim local0 As c2fb_sqlite3_stmt Ptr
     Dim local1 As c2fb_rbu_file Ptr
@@ -4503,7 +4503,7 @@ Private Sub rbuSaveState CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As
         ' C automatic storage declaration
         c2fb_temp_0 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((arg0->zErrmsg = Cast(c2fb_c_int, &O0ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"p->zErrmsg==0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3593ULL))
+            c2fbRbuAssert(StrPtr(!"p->zErrmsg==0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3593ULL))
             c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_1 = (c2fb_temp_0)
@@ -4511,7 +4511,7 @@ Private Sub rbuSaveState CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As
         local2 = c2fb_temp_2
         c2fb_temp_3 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((local0 = Cast(c2fb_c_int, &O0ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((local2 = Cast(c2fb_c_int, &O0ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"pInsert==0 || rc==SQLITE_OK"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3620ULL))
+            c2fbRbuAssert(StrPtr(!"pInsert==0 || rc==SQLITE_OK"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3620ULL))
             c2fb_temp_3 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_4 = (c2fb_temp_3)
@@ -4529,7 +4529,7 @@ Private Sub rbuSaveState CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As
     End If
 End Sub
 Private Sub rbuCopyPragma CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As Const ZString Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 3648
     Dim local0 As c2fb_sqlite3_stmt Ptr
     Dim c2fb_temp_0 As Long Ptr
@@ -4553,7 +4553,7 @@ Private Sub rbuCopyPragma CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 A
     End If
 End Sub
 Private Sub rbuCreateTargetSchema CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 3668
     Dim local0 As c2fb_sqlite3_stmt Ptr
     Dim local1 As c2fb_sqlite3_stmt Ptr
@@ -4583,7 +4583,7 @@ Private Sub rbuCreateTargetSchema CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
     local1 = Cast(c2fb_c_int, &O0ULL)
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, (((arg0)->zTarget = Cast(c2fb_c_int, &O0ULL))))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"rbuIsVacuum(p)"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3672ULL))
+        c2fbRbuAssert(StrPtr(!"rbuIsVacuum(p)"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3672ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
@@ -4658,7 +4658,7 @@ End Sub
 ' c2fb skipped sqlite3rbu_step: outside the supported subset
 ' c2fb body diagnostic [volatile-semantics-not-preserved] line 3725: sqlite3rbu_step: volatile access semantics are not preserved by FreeBASIC
 Private Function rbuStrCompare CDecl (ByVal arg0 As Const ZString Ptr, ByVal arg1 As Const ZString Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 3854
     If (-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((arg0 = Cast(c2fb_c_int, &O0ULL))))) <> 0) AndAlso ((-Cast(c2fb_c_int, ((arg1 = Cast(c2fb_c_int, &O0ULL))))) <> 0))))) Then
         Return Cast(c2fb_c_int, &O0ULL)
@@ -4669,7 +4669,7 @@ Private Function rbuStrCompare CDecl (ByVal arg0 As Const ZString Ptr, ByVal arg
     Return ((-Cast(c2fb_c_int, ((c2fb_external_sqlite3_stricmp(arg0, arg1) <> Cast(c2fb_c_int, &O0ULL))))))
 End Function
 Private Sub rbuSetupOal CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_RbuState Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 3870
     Dim c2fb_temp_0 As c2fb_c_int
     Dim c2fb_temp_1 As c2fb_c_int
@@ -4687,7 +4687,7 @@ Private Sub rbuSetupOal CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As 
 
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((arg0->rc = Cast(c2fb_c_int, &O0ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"p->rc==SQLITE_OK"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3871ULL))
+        c2fbRbuAssert(StrPtr(!"p->rc==SQLITE_OK"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3871ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
@@ -4722,7 +4722,7 @@ Private Sub rbuSetupOal CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As 
     End If
 End Sub
 Private Sub rbuDeleteOalFile CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 3903
     Dim local0 As ZString Ptr
     Dim local1 As c2fb_sqlite3_vfs Ptr
@@ -4735,7 +4735,7 @@ Private Sub rbuDeleteOalFile CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
         c2fb_external_sqlite3_file_control(CPtr(c2fb_sqlite3 Ptr, arg0->dbMain), StrPtr(!"main"), Cast(c2fb_c_int, 27ULL), CPtr(Any Ptr, CPtr(c2fb_sqlite3_vfs Ptr Ptr, @(local1))))
         c2fb_temp_0 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, (((local1 <> 0) AndAlso ((-Cast(c2fb_c_int, ((arg0->rc = Cast(c2fb_c_int, &O0ULL))))) <> 0) AndAlso ((-Cast(c2fb_c_int, ((arg0->zErrmsg = Cast(c2fb_c_int, &O0ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"pVfs && p->rc==SQLITE_OK && p->zErrmsg==0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3908ULL))
+            c2fbRbuAssert(StrPtr(!"pVfs && p->rc==SQLITE_OK && p->zErrmsg==0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3908ULL))
             c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_1 = (c2fb_temp_0)
@@ -4744,7 +4744,7 @@ Private Sub rbuDeleteOalFile CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
     End If
 End Sub
 Private Sub rbuCreateVfs CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 3920
     Dim local0 As c2fb_c_int
     Dim local1(0 To 63) As Byte
@@ -4765,7 +4765,7 @@ Private Sub rbuCreateVfs CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
     ' C automatic array storage
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((arg0->rc = Cast(c2fb_c_int, &O0ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"p->rc==SQLITE_OK"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3924ULL))
+        c2fbRbuAssert(StrPtr(!"p->rc==SQLITE_OK"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3924ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
@@ -4779,7 +4779,7 @@ Private Sub rbuCreateVfs CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
         local2 = CPtr(c2fb_sqlite3_vfs Ptr, c2fb_external_sqlite3_vfs_find(CPtr(Const ZString Ptr, CPtr(Byte Ptr, (@local1(0))))))
         c2fb_temp_5 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, ((local2) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"pVfs"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3930ULL))
+            c2fbRbuAssert(StrPtr(!"pVfs"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3930ULL))
             c2fb_temp_5 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_6 = (c2fb_temp_5)
@@ -4793,7 +4793,7 @@ Private Sub rbuCreateVfs CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
     End If
 End Sub
 Private Sub rbuDeleteVfs CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 3940
     Dim c2fb_temp_0 As Const ZString Ptr Ptr
     Dim c2fb_temp_1 As Const ZString Ptr
@@ -4806,7 +4806,7 @@ Private Sub rbuDeleteVfs CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
     End If
 End Sub
 Private Sub rbuIndexCntFunc CDecl (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 3952
     Dim local0 As c2fb_sqlite3rbu Ptr
     Dim local1 As c2fb_sqlite3_stmt Ptr
@@ -4827,7 +4827,7 @@ Private Sub rbuIndexCntFunc CDecl (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal
     local4 = (IIf(((-Cast(c2fb_c_int, (((local0)->zTarget = Cast(c2fb_c_int, &O0ULL)))))), CPtr(c2fb_sqlite3 Ptr, local0->dbRbu), CPtr(c2fb_sqlite3 Ptr, local0->dbMain)))
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((arg1 = Cast(c2fb_c_int, 1ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"nVal==1"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3963ULL))
+        c2fbRbuAssert(StrPtr(!"nVal==1"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 3963ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
@@ -4853,7 +4853,7 @@ Private Sub rbuIndexCntFunc CDecl (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal
     c2fb_external_sqlite3_free(CPtr(Any Ptr, local2))
 End Sub
 Private Sub rbuInitPhaseOneSteps CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4003
     Dim local0 As c2fb_sqlite3_stmt Ptr
     Dim local1 As c2fb_c_int
@@ -4921,7 +4921,7 @@ Private Sub rbuInitPhaseOneSteps CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
     End If
 End Sub
 Private Function openRbuHandle CDecl (ByVal arg0 As Const ZString Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As Const ZString Ptr) As c2fb_sqlite3rbu Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4044
     Dim local0 As c2fb_sqlite3rbu Ptr
     Dim local1 As c2fb_size_t
@@ -5036,7 +5036,7 @@ Private Function openRbuHandle CDecl (ByVal arg0 As Const ZString Ptr, ByVal arg
             local4 = c2fb_temp_12
             c2fb_temp_13 = 1
             If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, (((local4 <> 0) OrElse ((-Cast(c2fb_c_int, ((local0->rc <> Cast(c2fb_c_int, &O0ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-                c2fbRbuAssert(StrPtr(!"pState || p->rc!=SQLITE_OK"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4094ULL))
+                c2fbRbuAssert(StrPtr(!"pState || p->rc!=SQLITE_OK"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4094ULL))
                 c2fb_temp_13 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
             End If
             c2fb_temp_14 = (c2fb_temp_13)
@@ -5070,7 +5070,7 @@ Private Function openRbuHandle CDecl (ByVal arg0 As Const ZString Ptr, ByVal arg
         End If
         c2fb_temp_25 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((local0->rc <> Cast(c2fb_c_int, &O0ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((local0->eStage <> Cast(c2fb_c_int, &O0ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"p->rc!=SQLITE_OK || p->eStage!=0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4109ULL))
+            c2fbRbuAssert(StrPtr(!"p->rc!=SQLITE_OK || p->eStage!=0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4109ULL))
             c2fb_temp_25 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_26 = (c2fb_temp_25)
@@ -5192,7 +5192,7 @@ Private Function openRbuHandle CDecl (ByVal arg0 As Const ZString Ptr, ByVal arg
     Return local0
 End Function
 Private Function rbuMisuseError CDecl () As c2fb_sqlite3rbu Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4209
     Dim local0 As c2fb_sqlite3rbu Ptr
     Dim c2fb_temp_0 As c2fb_sqlite3rbu Ptr
@@ -5213,7 +5213,7 @@ Private Function rbuMisuseError CDecl () As c2fb_sqlite3rbu Ptr
     Return local0
 End Function
 Function sqlite3rbu_open CDecl Alias "sqlite3rbu_open" (ByVal arg0 As Const ZString Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As Const ZString Ptr) As c2fb_sqlite3rbu Ptr Export
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4222
     If (-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((arg0 = Cast(c2fb_c_int, &O0ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((arg1 = Cast(c2fb_c_int, &O0ULL))))) <> 0))))) Then
         Return CPtr(c2fb_sqlite3rbu Ptr, rbuMisuseError())
@@ -5221,7 +5221,7 @@ Function sqlite3rbu_open CDecl Alias "sqlite3rbu_open" (ByVal arg0 As Const ZStr
     Return CPtr(c2fb_sqlite3rbu Ptr, openRbuHandle(arg0, arg1, arg2))
 End Function
 Function sqlite3rbu_vacuum CDecl Alias "sqlite3rbu_vacuum" (ByVal arg0 As Const ZString Ptr, ByVal arg1 As Const ZString Ptr) As c2fb_sqlite3rbu Ptr Export
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4234
     Dim local0 As c2fb_size_t
 
@@ -5237,7 +5237,7 @@ Function sqlite3rbu_vacuum CDecl Alias "sqlite3rbu_vacuum" (ByVal arg0 As Const 
     Return CPtr(c2fb_sqlite3rbu Ptr, openRbuHandle(CPtr(Const ZString Ptr, 0), arg0, arg1))
 End Function
 Function sqlite3rbu_db CDecl Alias "sqlite3rbu_db" (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_c_int) As c2fb_sqlite3 Ptr Export
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4252
     Dim local0 As c2fb_sqlite3 Ptr
     Dim c2fb_temp_0 As c2fb_sqlite3 Ptr
@@ -5250,7 +5250,7 @@ Function sqlite3rbu_db CDecl Alias "sqlite3rbu_db" (ByVal arg0 As c2fb_sqlite3rb
     Return local0
 End Function
 Private Sub rbuEditErrmsg CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4266
     Dim local0 As c2fb_c_uint
     Dim local1 As c2fb_size_t
@@ -5287,7 +5287,7 @@ Private Sub rbuEditErrmsg CDecl (ByVal arg0 As c2fb_sqlite3rbu Ptr)
     End If
 End Sub
 Function sqlite3rbu_close CDecl Alias "sqlite3rbu_close" (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As ZString Ptr Ptr) As c2fb_c_int Export
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4284
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As Long Ptr
@@ -5345,7 +5345,7 @@ Function sqlite3rbu_close CDecl Alias "sqlite3rbu_close" (ByVal arg0 As c2fb_sql
         c2fb_external_sqlite3_close(CPtr(c2fb_sqlite3 Ptr, arg0->dbMain))
         c2fb_temp_8 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((arg0->szTemp = Cast(c2fb_int64, Cast(c2fb_c_int, &O0ULL))))))) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"p->szTemp==0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4321ULL))
+            c2fbRbuAssert(StrPtr(!"p->szTemp==0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4321ULL))
             c2fb_temp_8 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_9 = (c2fb_temp_8)
@@ -5374,12 +5374,12 @@ Function sqlite3rbu_close CDecl Alias "sqlite3rbu_close" (ByVal arg0 As c2fb_sql
     Return local0
 End Function
 Function sqlite3rbu_progress CDecl Alias "sqlite3rbu_progress" (ByVal arg0 As c2fb_sqlite3rbu Ptr) As c2fb_int64 Export
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4347
     Return arg0->nProgress
 End Function
 Sub sqlite3rbu_bp_progress CDecl Alias "sqlite3rbu_bp_progress" (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_c_int Ptr, ByVal arg2 As c2fb_c_int Ptr) Export
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4355
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int Ptr
@@ -5442,7 +5442,7 @@ Sub sqlite3rbu_bp_progress CDecl Alias "sqlite3rbu_bp_progress" (ByVal arg0 As c
         Case Else
             c2fb_temp_18 = 1
             If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, &O0ULL)) = 0))) = 0)))) <> 0) = 0) Then
-                c2fbRbuAssert(StrPtr(!"0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4383ULL))
+                c2fbRbuAssert(StrPtr(!"0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4383ULL))
                 c2fb_temp_18 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
             End If
             c2fb_temp_19 = (c2fb_temp_18)
@@ -5450,7 +5450,7 @@ Sub sqlite3rbu_bp_progress CDecl Alias "sqlite3rbu_bp_progress" (ByVal arg0 As c
     c2fb_flow_0:
 End Sub
 Function sqlite3rbu_state CDecl Alias "sqlite3rbu_state" (ByVal arg0 As c2fb_sqlite3rbu Ptr) As c2fb_c_int Export
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4390
     Dim local0(0 To 5) As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -5483,49 +5483,49 @@ Function sqlite3rbu_state CDecl Alias "sqlite3rbu_state" (ByVal arg0 As c2fb_sql
     local0(5) = Cast(c2fb_c_int, 4ULL)
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, 1ULL) = Cast(c2fb_c_int, 1ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"RBU_STAGE_OAL==1"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4396ULL))
+        c2fbRbuAssert(StrPtr(!"RBU_STAGE_OAL==1"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4396ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
     c2fb_temp_2 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, 2ULL) = Cast(c2fb_c_int, 2ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"RBU_STAGE_MOVE==2"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4397ULL))
+        c2fbRbuAssert(StrPtr(!"RBU_STAGE_MOVE==2"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4397ULL))
         c2fb_temp_2 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_3 = (c2fb_temp_2)
     c2fb_temp_4 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, 4ULL) = Cast(c2fb_c_int, 4ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"RBU_STAGE_CKPT==4"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4398ULL))
+        c2fbRbuAssert(StrPtr(!"RBU_STAGE_CKPT==4"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4398ULL))
         c2fb_temp_4 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_5 = (c2fb_temp_4)
     c2fb_temp_6 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, 5ULL) = Cast(c2fb_c_int, 5ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"RBU_STAGE_DONE==5"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4399ULL))
+        c2fbRbuAssert(StrPtr(!"RBU_STAGE_DONE==5"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4399ULL))
         c2fb_temp_6 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_7 = (c2fb_temp_6)
     c2fb_temp_8 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((local0(Cast(c2fb_c_int, 1ULL)) = Cast(c2fb_c_int, 1ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"aRes[RBU_STAGE_OAL]==SQLITE_RBU_STATE_OAL"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4400ULL))
+        c2fbRbuAssert(StrPtr(!"aRes[RBU_STAGE_OAL]==SQLITE_RBU_STATE_OAL"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4400ULL))
         c2fb_temp_8 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_9 = (c2fb_temp_8)
     c2fb_temp_10 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((local0(Cast(c2fb_c_int, 2ULL)) = Cast(c2fb_c_int, 2ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"aRes[RBU_STAGE_MOVE]==SQLITE_RBU_STATE_MOVE"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4401ULL))
+        c2fbRbuAssert(StrPtr(!"aRes[RBU_STAGE_MOVE]==SQLITE_RBU_STATE_MOVE"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4401ULL))
         c2fb_temp_10 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_11 = (c2fb_temp_10)
     c2fb_temp_12 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((local0(Cast(c2fb_c_int, 4ULL)) = Cast(c2fb_c_int, 3ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"aRes[RBU_STAGE_CKPT]==SQLITE_RBU_STATE_CHECKPOINT"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4402ULL))
+        c2fbRbuAssert(StrPtr(!"aRes[RBU_STAGE_CKPT]==SQLITE_RBU_STATE_CHECKPOINT"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4402ULL))
         c2fb_temp_12 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_13 = (c2fb_temp_12)
     c2fb_temp_14 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((local0(Cast(c2fb_c_int, 5ULL)) = Cast(c2fb_c_int, 4ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"aRes[RBU_STAGE_DONE]==SQLITE_RBU_STATE_DONE"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4403ULL))
+        c2fbRbuAssert(StrPtr(!"aRes[RBU_STAGE_DONE]==SQLITE_RBU_STATE_DONE"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4403ULL))
         c2fb_temp_14 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_15 = (c2fb_temp_14)
@@ -5534,13 +5534,13 @@ Function sqlite3rbu_state CDecl Alias "sqlite3rbu_state" (ByVal arg0 As c2fb_sql
     Else
         c2fb_temp_16 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((arg0->rc <> Cast(c2fb_c_int, 101ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((arg0->eStage = Cast(c2fb_c_int, 5ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"p->rc!=SQLITE_DONE || p->eStage==RBU_STAGE_DONE"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4408ULL))
+            c2fbRbuAssert(StrPtr(!"p->rc!=SQLITE_DONE || p->eStage==RBU_STAGE_DONE"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4408ULL))
             c2fb_temp_16 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_17 = (c2fb_temp_16)
         c2fb_temp_18 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((arg0->eStage = Cast(c2fb_c_int, 1ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((arg0->eStage = Cast(c2fb_c_int, 2ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((arg0->eStage = Cast(c2fb_c_int, 4ULL))))) <> 0) OrElse ((-Cast(c2fb_c_int, ((arg0->eStage = Cast(c2fb_c_int, 5ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"p->eStage==RBU_STAGE_OAL || p->eStage==RBU_STAGE_MOVE || p->eStage==RBU_STAGE_CKPT || p->eStage==RBU_STAGE_DONE"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4409ULL))
+            c2fbRbuAssert(StrPtr(!"p->eStage==RBU_STAGE_OAL || p->eStage==RBU_STAGE_MOVE || p->eStage==RBU_STAGE_CKPT || p->eStage==RBU_STAGE_DONE"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4409ULL))
             c2fb_temp_18 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_19 = (c2fb_temp_18)
@@ -5548,7 +5548,7 @@ Function sqlite3rbu_state CDecl Alias "sqlite3rbu_state" (ByVal arg0 As c2fb_sql
     End If
 End Function
 Function sqlite3rbu_savestate CDecl Alias "sqlite3rbu_savestate" (ByVal arg0 As c2fb_sqlite3rbu Ptr) As c2fb_c_int Export
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4418
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -5576,14 +5576,14 @@ Function sqlite3rbu_savestate CDecl Alias "sqlite3rbu_savestate" (ByVal arg0 As 
     End If
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((arg0->eStage >= Cast(c2fb_c_int, 1ULL))))) <> 0) AndAlso ((-Cast(c2fb_c_int, ((arg0->eStage <= Cast(c2fb_c_int, 5ULL))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"p->eStage>=RBU_STAGE_OAL && p->eStage<=RBU_STAGE_DONE"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4422ULL))
+        c2fbRbuAssert(StrPtr(!"p->eStage>=RBU_STAGE_OAL && p->eStage<=RBU_STAGE_DONE"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4422ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
     If (-Cast(c2fb_c_int, ((arg0->eStage = Cast(c2fb_c_int, 1ULL))))) Then
         c2fb_temp_2 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((local0 <> Cast(c2fb_c_int, 101ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"rc!=SQLITE_DONE"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4424ULL))
+            c2fbRbuAssert(StrPtr(!"rc!=SQLITE_DONE"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4424ULL))
             c2fb_temp_2 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_3 = (c2fb_temp_2)
@@ -5607,7 +5607,7 @@ Function sqlite3rbu_savestate CDecl Alias "sqlite3rbu_savestate" (ByVal arg0 As 
     If (-Cast(c2fb_c_int, ((arg0->eStage = Cast(c2fb_c_int, 1ULL))))) Then
         c2fb_temp_9 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((local0 <> Cast(c2fb_c_int, 101ULL)))))) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"rc!=SQLITE_DONE"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4439ULL))
+            c2fbRbuAssert(StrPtr(!"rc!=SQLITE_DONE"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4439ULL))
             c2fb_temp_9 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_10 = (c2fb_temp_9)
@@ -5632,7 +5632,7 @@ Function sqlite3rbu_savestate CDecl Alias "sqlite3rbu_savestate" (ByVal arg0 As 
     Return local0
 End Function
 Private Function xDefaultRename CDecl (ByVal arg0 As Any Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As Const ZString Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4455
     Dim local0 As c2fb_c_int
     Dim c2fb_temp_0 As c2fb_c_int
@@ -5644,7 +5644,7 @@ Private Function xDefaultRename CDecl (ByVal arg0 As Any Ptr, ByVal arg1 As Cons
     Return local0
 End Function
 Sub sqlite3rbu_rename_handler CDecl Alias "sqlite3rbu_rename_handler" (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As Any Ptr, ByVal arg2 As c2fb_callback_98) Export
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4487
     Type c2fb_callback_storage_0 As Function CDecl(ByVal arg0 As Any Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As Const ZString Ptr) As Long
     Dim c2fb_temp_0 As c2fb_callback_storage_0 Ptr
@@ -5676,7 +5676,7 @@ Sub sqlite3rbu_rename_handler CDecl Alias "sqlite3rbu_rename_handler" (ByVal arg
     End If
 End Sub
 Private Sub rbuUnlockShm CDecl (ByVal arg0 As c2fb_rbu_file Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4560
     Dim c2fb_temp_0 As c2fb_c_int
     Dim c2fb_temp_1 As c2fb_c_int
@@ -5689,7 +5689,7 @@ Private Sub rbuUnlockShm CDecl (ByVal arg0 As c2fb_rbu_file Ptr)
 
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, (arg0->openFlags And Cast(c2fb_c_int, &H00000100ULL)))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"p->openFlags & SQLITE_OPEN_MAIN_DB"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4561ULL))
+        c2fbRbuAssert(StrPtr(!"p->openFlags & SQLITE_OPEN_MAIN_DB"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4561ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
@@ -5714,7 +5714,7 @@ Private Sub rbuUnlockShm CDecl (ByVal arg0 As c2fb_rbu_file Ptr)
     End If
 End Sub
 Private Function rbuUpdateTempSize CDecl (ByVal arg0 As c2fb_rbu_file Ptr, ByVal arg1 As c2fb_int64) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4576
     Dim local0 As c2fb_sqlite3rbu Ptr
     Dim local1 As c2fb_int64
@@ -5737,7 +5737,7 @@ Private Function rbuUpdateTempSize CDecl (ByVal arg0 As c2fb_rbu_file Ptr, ByVal
     c2fb_temp_3 = Cast(c2fb_int64, (*c2fb_temp_2))
     c2fb_temp_4 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((local0->szTemp >= Cast(c2fb_int64, Cast(c2fb_c_int, &O0ULL))))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"pRbu->szTemp>=0"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4581ULL))
+        c2fbRbuAssert(StrPtr(!"pRbu->szTemp>=0"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4581ULL))
         c2fb_temp_4 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_5 = (c2fb_temp_4)
@@ -5747,7 +5747,7 @@ Private Function rbuUpdateTempSize CDecl (ByVal arg0 As c2fb_rbu_file Ptr, ByVal
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Sub rbuMainlistAdd CDecl (ByVal arg0 As c2fb_rbu_file Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4594
     Dim local0 As c2fb_rbu_vfs Ptr
     Dim local1 As c2fb_rbu_file Ptr
@@ -5770,7 +5770,7 @@ Private Sub rbuMainlistAdd CDecl (ByVal arg0 As c2fb_rbu_file Ptr)
     ' C automatic storage declaration
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((Cast(c2fb_c_int, (arg0->openFlags And Cast(c2fb_c_int, &H00000100ULL))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"(p->openFlags & SQLITE_OPEN_MAIN_DB)"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4597ULL))
+        c2fbRbuAssert(StrPtr(!"(p->openFlags & SQLITE_OPEN_MAIN_DB)"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4597ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
@@ -5817,7 +5817,7 @@ Private Sub rbuMainlistAdd CDecl (ByVal arg0 As c2fb_rbu_file Ptr)
     c2fb_external_sqlite3_mutex_leave(CPtr(c2fb_sqlite3_mutex Ptr, local0->mutex))
 End Sub
 Private Sub rbuMainlistRemove CDecl (ByVal arg0 As c2fb_rbu_file Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4616
     Dim local0 As c2fb_rbu_file Ptr Ptr
     Dim c2fb_temp_0 As c2fb_rbu_file Ptr Ptr
@@ -5874,7 +5874,7 @@ Private Sub rbuMainlistRemove CDecl (ByVal arg0 As c2fb_rbu_file Ptr)
     c2fb_external_sqlite3_mutex_leave(CPtr(c2fb_sqlite3_mutex Ptr, CPtr(c2fb_rbu_vfs Ptr, arg0->pRbuVfs)->mutex))
 End Sub
 Private Function rbuFindMaindb CDecl (ByVal arg0 As c2fb_rbu_vfs Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As c2fb_c_int) As c2fb_rbu_file Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4637
     Dim local0 As c2fb_rbu_file Ptr
     Dim c2fb_temp_0 As c2fb_rbu_file Ptr
@@ -5909,7 +5909,7 @@ Private Function rbuFindMaindb CDecl (ByVal arg0 As c2fb_rbu_vfs Ptr, ByVal arg1
     Return local0
 End Function
 Private Function rbuVfsClose CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4652
     Dim local0 As c2fb_rbu_file Ptr
     Dim local1 As c2fb_c_int
@@ -5954,7 +5954,7 @@ Private Function rbuVfsClose CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr) As c2fb
     End If
     c2fb_temp_4 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, ((((-Cast(c2fb_c_int, ((CPtr(c2fb_rbu_file Ptr, local0->pMainNext) = Cast(c2fb_c_int, &O0ULL))))) <> 0) AndAlso ((-Cast(c2fb_c_int, ((CPtr(c2fb_rbu_file Ptr, CPtr(c2fb_rbu_vfs Ptr, local0->pRbuVfs)->pMain) <> local0)))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"p->pMainNext==0 && p->pRbuVfs->pMain!=p"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4676ULL))
+        c2fbRbuAssert(StrPtr(!"p->pMainNext==0 && p->pRbuVfs->pMain!=p"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4676ULL))
         c2fb_temp_4 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_5 = (c2fb_temp_4)
@@ -5963,12 +5963,12 @@ Private Function rbuVfsClose CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr) As c2fb
     Return local1
 End Function
 Private Function rbuGetU32 CDecl (ByVal arg0 As UByte Ptr) As c2fb_c_uint
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4688
     Return Cast(c2fb_c_uint, (Cast(c2fb_c_uint, (Cast(c2fb_c_uint, ((Cast(c2fb_c_uint, (Cast(c2fb_c_uint, arg0[Cast(c2fb_c_int, &O0ULL)]) Shl Cast(c2fb_c_int, 24ULL)))) + (Cast(c2fb_c_uint, (Cast(c2fb_c_uint, arg0[Cast(c2fb_c_int, 1ULL)]) Shl Cast(c2fb_c_int, 16ULL)))))) + (Cast(c2fb_c_uint, (Cast(c2fb_c_uint, arg0[Cast(c2fb_c_int, 2ULL)]) Shl Cast(c2fb_c_int, 8ULL)))))) + (Cast(c2fb_c_uint, arg0[Cast(c2fb_c_int, 3ULL)]))))
 End Function
 Private Sub rbuPutU32 CDecl (ByVal arg0 As UByte Ptr, ByVal arg1 As c2fb_c_uint)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4699
     Dim c2fb_temp_0 As UByte Ptr
     Dim c2fb_temp_1 As UByte
@@ -5993,7 +5993,7 @@ Private Sub rbuPutU32 CDecl (ByVal arg0 As UByte Ptr, ByVal arg1 As c2fb_c_uint)
     (*c2fb_temp_6) = c2fb_temp_7
 End Sub
 Private Sub rbuPutU16 CDecl (ByVal arg0 As UByte Ptr, ByVal arg1 As UShort)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4706
     Dim c2fb_temp_0 As UByte Ptr
     Dim c2fb_temp_1 As UByte
@@ -6008,7 +6008,7 @@ Private Sub rbuPutU16 CDecl (ByVal arg0 As UByte Ptr, ByVal arg1 As UShort)
     (*c2fb_temp_2) = c2fb_temp_3
 End Sub
 Private Function rbuVfsRead CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVal arg1 As Any Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_int64) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4714
     Dim local0 As c2fb_rbu_file Ptr
     Dim local1 As c2fb_sqlite3rbu Ptr
@@ -6038,7 +6038,7 @@ Private Function rbuVfsRead CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVal ar
     If (-Cast(c2fb_c_int, (((local1 <> 0) AndAlso ((-Cast(c2fb_c_int, ((local1->eStage = Cast(c2fb_c_int, 3ULL))))) <> 0))))) Then
         c2fb_temp_0 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, (local0->openFlags And Cast(c2fb_c_int, &H00080000ULL)))) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"p->openFlags & SQLITE_OPEN_WAL"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4725ULL))
+            c2fbRbuAssert(StrPtr(!"p->openFlags & SQLITE_OPEN_WAL"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4725ULL))
             c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_1 = (c2fb_temp_0)
@@ -6089,7 +6089,7 @@ Private Function rbuVfsRead CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVal ar
     Return local2
 End Function
 Private Function rbuVfsWrite CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVal arg1 As Const Any Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_int64) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4780
     Dim local0 As c2fb_rbu_file Ptr
     Dim local1 As c2fb_sqlite3rbu Ptr
@@ -6114,7 +6114,7 @@ Private Function rbuVfsWrite CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVal a
     If (-Cast(c2fb_c_int, (((local1 <> 0) AndAlso ((-Cast(c2fb_c_int, ((local1->eStage = Cast(c2fb_c_int, 3ULL))))) <> 0))))) Then
         c2fb_temp_0 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, (local0->openFlags And Cast(c2fb_c_int, &H00000100ULL)))) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"p->openFlags & SQLITE_OPEN_MAIN_DB"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4791ULL))
+            c2fbRbuAssert(StrPtr(!"p->openFlags & SQLITE_OPEN_MAIN_DB"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4791ULL))
             c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_1 = (c2fb_temp_0)
@@ -6157,7 +6157,7 @@ Private Function rbuVfsWrite CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVal a
     Return local2
 End Function
 Private Function rbuVfsTruncate CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVal arg1 As c2fb_int64) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4823
     Dim local0 As c2fb_rbu_file Ptr
     Dim local1 As c2fb_c_int
@@ -6172,7 +6172,7 @@ Private Function rbuVfsTruncate CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVa
     Return CPtr(c2fb_callback_9, CPtr(Const c2fb_sqlite3_io_methods Ptr, CPtr(c2fb_sqlite3_file Ptr, local0->pReal)->pMethods)->xTruncate)(CPtr(c2fb_sqlite3_file Ptr, local0->pReal), arg1)
 End Function
 Private Function rbuVfsSync CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4835
     Dim local0 As c2fb_rbu_file Ptr
 
@@ -6186,7 +6186,7 @@ Private Function rbuVfsSync CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVal ar
     Return CPtr(c2fb_callback_10, CPtr(Const c2fb_sqlite3_io_methods Ptr, CPtr(c2fb_sqlite3_file Ptr, local0->pReal)->pMethods)->xSync)(CPtr(c2fb_sqlite3_file Ptr, local0->pReal), arg1)
 End Function
 Private Function rbuVfsFileSize CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVal arg1 As c2fb_int64 Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4849
     Dim local0 As c2fb_rbu_file Ptr
     Dim local1 As c2fb_c_int
@@ -6206,7 +6206,7 @@ Private Function rbuVfsFileSize CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVa
     Return local1
 End Function
 Private Function rbuVfsLock CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4870
     Dim local0 As c2fb_rbu_file Ptr
     Dim local1 As c2fb_sqlite3rbu Ptr
@@ -6221,7 +6221,7 @@ Private Function rbuVfsLock CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVal ar
     local2 = Cast(c2fb_c_int, &O0ULL)
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, (local0->openFlags And (Cast(c2fb_c_int, (Cast(c2fb_c_int, &H00000100ULL) Or Cast(c2fb_c_int, &H00000200ULL))))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"p->openFlags & (SQLITE_OPEN_MAIN_DB|SQLITE_OPEN_TEMP_DB)"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4875ULL))
+        c2fbRbuAssert(StrPtr(!"p->openFlags & (SQLITE_OPEN_MAIN_DB|SQLITE_OPEN_TEMP_DB)"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4875ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
@@ -6235,7 +6235,7 @@ Private Function rbuVfsLock CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVal ar
     Return local2
 End Function
 Private Function rbuVfsUnlock CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4892
     Dim local0 As c2fb_rbu_file Ptr
 
@@ -6243,7 +6243,7 @@ Private Function rbuVfsUnlock CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVal 
     Return CPtr(c2fb_callback_10, CPtr(Const c2fb_sqlite3_io_methods Ptr, CPtr(c2fb_sqlite3_file Ptr, local0->pReal)->pMethods)->xUnlock)(CPtr(c2fb_sqlite3_file Ptr, local0->pReal), arg1)
 End Function
 Private Function rbuVfsCheckReservedLock CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVal arg1 As c2fb_c_int Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4900
     Dim local0 As c2fb_rbu_file Ptr
 
@@ -6251,7 +6251,7 @@ Private Function rbuVfsCheckReservedLock CDecl (ByVal arg0 As c2fb_sqlite3_file 
     Return CPtr(c2fb_callback_12, CPtr(Const c2fb_sqlite3_io_methods Ptr, CPtr(c2fb_sqlite3_file Ptr, local0->pReal)->pMethods)->xCheckReservedLock)(CPtr(c2fb_sqlite3_file Ptr, local0->pReal), arg1)
 End Function
 Private Function rbuVfsFileControl CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As Any Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4908
     Dim local0 As c2fb_rbu_file Ptr
     Dim local1 As c2fb_callback_13
@@ -6292,7 +6292,7 @@ Private Function rbuVfsFileControl CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, B
     ' C automatic storage declaration
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, (((-Cast(c2fb_c_int, (((Cast(c2fb_c_int, (local0->openFlags And (Cast(c2fb_c_int, (Cast(c2fb_c_int, &H00000100ULL) Or Cast(c2fb_c_int, &H00000200ULL)))))) <> 0) OrElse (Cast(c2fb_c_int, (local0->openFlags And (Cast(c2fb_c_int, (Cast(c2fb_c_int, &H00000400ULL) Or Cast(c2fb_c_int, &H00001000ULL)))))) <> 0)))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"p->openFlags & (SQLITE_OPEN_MAIN_DB|SQLITE_OPEN_TEMP_DB) || p->openFlags & (SQLITE_OPEN_TRANSIENT_DB|SQLITE_OPEN_TEMP_JOURNAL)"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4913ULL))
+        c2fbRbuAssert(StrPtr(!"p->openFlags & (SQLITE_OPEN_MAIN_DB|SQLITE_OPEN_TEMP_DB) || p->openFlags & (SQLITE_OPEN_TRANSIENT_DB|SQLITE_OPEN_TEMP_JOURNAL)"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4913ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
@@ -6366,7 +6366,7 @@ Private Function rbuVfsFileControl CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, B
     Return local2
 End Function
 Private Function rbuVfsSectorSize CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4964
     Dim local0 As c2fb_rbu_file Ptr
 
@@ -6374,7 +6374,7 @@ Private Function rbuVfsSectorSize CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr) As
     Return CPtr(c2fb_callback_6, CPtr(Const c2fb_sqlite3_io_methods Ptr, CPtr(c2fb_sqlite3_file Ptr, local0->pReal)->pMethods)->xSectorSize)(CPtr(c2fb_sqlite3_file Ptr, local0->pReal))
 End Function
 Private Function rbuVfsDeviceCharacteristics CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4972
     Dim local0 As c2fb_rbu_file Ptr
 
@@ -6382,7 +6382,7 @@ Private Function rbuVfsDeviceCharacteristics CDecl (ByVal arg0 As c2fb_sqlite3_f
     Return CPtr(c2fb_callback_6, CPtr(Const c2fb_sqlite3_io_methods Ptr, CPtr(c2fb_sqlite3_file Ptr, local0->pReal)->pMethods)->xDeviceCharacteristics)(CPtr(c2fb_sqlite3_file Ptr, local0->pReal))
 End Function
 Private Function rbuVfsShmLock CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 4980
     Dim local0 As c2fb_rbu_file Ptr
     Dim local1 As c2fb_sqlite3rbu Ptr
@@ -6401,7 +6401,7 @@ Private Function rbuVfsShmLock CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVal
     local2 = Cast(c2fb_c_int, &O0ULL)
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, (local0->openFlags And (Cast(c2fb_c_int, (Cast(c2fb_c_int, &H00000100ULL) Or Cast(c2fb_c_int, &H00000200ULL))))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"p->openFlags & (SQLITE_OPEN_MAIN_DB|SQLITE_OPEN_TEMP_DB)"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4989ULL))
+        c2fbRbuAssert(StrPtr(!"p->openFlags & (SQLITE_OPEN_MAIN_DB|SQLITE_OPEN_TEMP_DB)"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 4989ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
@@ -6432,7 +6432,7 @@ End Function
 ' c2fb skipped rbuVfsShmMap: outside the supported subset
 ' c2fb body diagnostic [volatile-semantics-not-preserved] line 5018: rbuVfsShmMap: volatile access semantics are not preserved by FreeBASIC
 Private Sub rbuVfsShmBarrier CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 5076
     Dim local0 As c2fb_rbu_file Ptr
 
@@ -6440,7 +6440,7 @@ Private Sub rbuVfsShmBarrier CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr)
     CPtr(c2fb_callback_16, CPtr(Const c2fb_sqlite3_io_methods Ptr, CPtr(c2fb_sqlite3_file Ptr, local0->pReal)->pMethods)->xShmBarrier)(CPtr(c2fb_sqlite3_file Ptr, local0->pReal))
 End Sub
 Private Function rbuVfsShmUnmap CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 5084
     Dim local0 As c2fb_rbu_file Ptr
     Dim local1 As c2fb_c_int
@@ -6454,7 +6454,7 @@ Private Function rbuVfsShmUnmap CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVa
     local2 = (IIf(CPtr(c2fb_sqlite3rbu Ptr, local0->pRbu), CPtr(c2fb_sqlite3rbu Ptr, local0->pRbu)->eStage, Cast(c2fb_c_int, &O0ULL)))
     c2fb_temp_0 = 1
     If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, (local0->openFlags And (Cast(c2fb_c_int, (Cast(c2fb_c_int, &H00000100ULL) Or Cast(c2fb_c_int, &H00000200ULL))))))) = 0))) = 0)))) <> 0) = 0) Then
-        c2fbRbuAssert(StrPtr(!"p->openFlags & (SQLITE_OPEN_MAIN_DB|SQLITE_OPEN_TEMP_DB)"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 5089ULL))
+        c2fbRbuAssert(StrPtr(!"p->openFlags & (SQLITE_OPEN_MAIN_DB|SQLITE_OPEN_TEMP_DB)"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 5089ULL))
         c2fb_temp_0 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
     End If
     c2fb_temp_1 = (c2fb_temp_0)
@@ -6468,7 +6468,7 @@ Private Function rbuVfsShmUnmap CDecl (ByVal arg0 As c2fb_sqlite3_file Ptr, ByVa
     Return local1
 End Function
 Private Function rbuVfsOpen CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As c2fb_sqlite3_file Ptr, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_c_int Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 5103
     Dim local2 As c2fb_rbu_vfs Ptr
     Dim local3 As c2fb_sqlite3_vfs Ptr
@@ -6573,7 +6573,7 @@ Private Function rbuVfsOpen CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal arg
     If (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, (local7 And Cast(c2fb_c_int, &H00000100ULL))) <> 0) AndAlso (c2fb_external_sqlite3_uri_boolean(arg1, StrPtr(!"rbu_memory"), Cast(c2fb_c_int, &O0ULL)) <> 0))))) Then
         c2fb_temp_20 = 1
         If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, ((Cast(c2fb_c_int, (local7 And Cast(c2fb_c_int, &H00000100ULL)))) = 0))) = 0)))) <> 0) = 0) Then
-            c2fbRbuAssert(StrPtr(!"oflags & SQLITE_OPEN_MAIN_DB"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 5193ULL))
+            c2fbRbuAssert(StrPtr(!"oflags & SQLITE_OPEN_MAIN_DB"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 5193ULL))
             c2fb_temp_20 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
         End If
         c2fb_temp_21 = (c2fb_temp_20)
@@ -6606,7 +6606,7 @@ Private Function rbuVfsOpen CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal arg
     Return local5
 End Function
 Private Function rbuVfsDelete CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 5225
     Dim local0 As c2fb_sqlite3_vfs Ptr
 
@@ -6614,7 +6614,7 @@ Private Function rbuVfsDelete CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal a
     Return CPtr(c2fb_callback_20, local0->xDelete)(local0, arg1, arg2)
 End Function
 Private Function rbuVfsAccess CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As c2fb_c_int Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 5234
     Dim local0 As c2fb_rbu_vfs Ptr
     Dim local1 As c2fb_sqlite3_vfs Ptr
@@ -6639,7 +6639,7 @@ Private Function rbuVfsAccess CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal a
         If (-Cast(c2fb_c_int, (((local3 <> 0) AndAlso ((-Cast(c2fb_c_int, ((CPtr(c2fb_sqlite3rbu Ptr, local3->pRbu)->eStage = Cast(c2fb_c_int, 1ULL))))) <> 0))))) Then
             c2fb_temp_1 = 1
             If ((((-Cast(c2fb_c_int, ((-Cast(c2fb_c_int, ((CPtr(c2fb_sqlite3rbu Ptr, local3->pRbu)) = 0))) = 0)))) <> 0) = 0) Then
-                c2fbRbuAssert(StrPtr(!"pDb->pRbu"), StrPtr(!"/home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 5263ULL))
+                c2fbRbuAssert(StrPtr(!"pDb->pRbu"), StrPtr(!"ext/rbu/sqlite3rbu.c"), Cast(c2fb_c_int, 5263ULL))
                 c2fb_temp_1 = (-Cast(c2fb_c_int, (((Cast(c2fb_c_int, &O0ULL)) <> 0))))
             End If
             c2fb_temp_2 = (c2fb_temp_1)
@@ -6659,7 +6659,7 @@ Private Function rbuVfsAccess CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal a
     Return local2
 End Function
 Private Function rbuVfsFullPathname CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal arg1 As Const ZString Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As ZString Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 5282
     Dim local0 As c2fb_sqlite3_vfs Ptr
 
@@ -6667,7 +6667,7 @@ Private Function rbuVfsFullPathname CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, B
     Return CPtr(c2fb_callback_22, local0->xFullPathname)(local0, arg1, arg2, arg3)
 End Function
 Private Function rbuVfsDlOpen CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal arg1 As Const ZString Ptr) As Any Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 5296
     Dim local0 As c2fb_sqlite3_vfs Ptr
 
@@ -6675,7 +6675,7 @@ Private Function rbuVfsDlOpen CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal a
     Return CPtr(Any Ptr, CPtr(c2fb_callback_23, local0->xDlOpen)(local0, arg1))
 End Function
 Private Sub rbuVfsDlError CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As ZString Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 5306
     Dim local0 As c2fb_sqlite3_vfs Ptr
 
@@ -6683,7 +6683,7 @@ Private Sub rbuVfsDlError CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal arg1 
     CPtr(c2fb_callback_24, local0->xDlError)(local0, arg1, arg2)
 End Sub
 Private Function rbuVfsDlSym CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal arg1 As Any Ptr, ByVal arg2 As Const ZString Ptr) As Sub CDecl()
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 5314
     Dim local0 As c2fb_sqlite3_vfs Ptr
 
@@ -6691,7 +6691,7 @@ Private Function rbuVfsDlSym CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal ar
     Return CPtr(c2fb_callback_25, local0->xDlSym)(local0, arg1, arg2)
 End Function
 Private Sub rbuVfsDlClose CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal arg1 As Any Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 5326
     Dim local0 As c2fb_sqlite3_vfs Ptr
 
@@ -6699,7 +6699,7 @@ Private Sub rbuVfsDlClose CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal arg1 
     CPtr(c2fb_callback_26, local0->xDlClose)(local0, arg1)
 End Sub
 Private Function rbuVfsRandomness CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As ZString Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 5336
     Dim local0 As c2fb_sqlite3_vfs Ptr
 
@@ -6707,7 +6707,7 @@ Private Function rbuVfsRandomness CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByV
     Return CPtr(c2fb_callback_27, local0->xRandomness)(local0, arg1, arg2)
 End Function
 Private Function rbuVfsSleep CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal arg1 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 5345
     Dim local0 As c2fb_sqlite3_vfs Ptr
 
@@ -6715,7 +6715,7 @@ Private Function rbuVfsSleep CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal ar
     Return CPtr(c2fb_callback_28, local0->xSleep)(local0, arg1)
 End Function
 Private Function rbuVfsCurrentTime CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal arg1 As Double Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 5353
     Dim local0 As c2fb_sqlite3_vfs Ptr
 
@@ -6723,7 +6723,7 @@ Private Function rbuVfsCurrentTime CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, By
     Return CPtr(c2fb_callback_29, local0->xCurrentTime)(local0, arg1)
 End Function
 Private Function rbuVfsGetLastError CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As ZString Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 5361
     ' C unused-parameter annotation
     ' C unused-parameter annotation
@@ -6731,7 +6731,7 @@ Private Function rbuVfsGetLastError CDecl (ByVal arg0 As c2fb_sqlite3_vfs Ptr, B
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Sub sqlite3rbu_destroy_vfs CDecl Alias "sqlite3rbu_destroy_vfs" (ByVal arg0 As Const ZString Ptr) Export
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 5372
     Dim local0 As c2fb_sqlite3_vfs Ptr
 
@@ -6745,7 +6745,7 @@ End Sub
 ' c2fb skipped sqlite3rbu_create_vfs: outside the supported subset
 ' c2fb body diagnostic [static-record-callback-type-mismatch] line 5386: sqlite3rbu_create_vfs: static record callback field types do not match sqlite3_vfs.xOpen
 Function sqlite3rbu_temp_size_limit CDecl Alias "sqlite3rbu_temp_size_limit" (ByVal arg0 As c2fb_sqlite3rbu Ptr, ByVal arg1 As c2fb_int64) As c2fb_int64 Export
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 5464
     Dim c2fb_temp_0 As c2fb_i64 Ptr
     Dim c2fb_temp_1 As c2fb_int64
@@ -6759,7 +6759,7 @@ Function sqlite3rbu_temp_size_limit CDecl Alias "sqlite3rbu_temp_size_limit" (By
     Return arg0->szTempLimit
 End Function
 Function sqlite3rbu_temp_size CDecl Alias "sqlite3rbu_temp_size" (ByVal arg0 As c2fb_sqlite3rbu Ptr) As c2fb_int64 Export
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rbu/sqlite3rbu.c
+' c2fb source-path: ext/rbu/sqlite3rbu.c
 ' c2fb source-line: 5471
     Return arg0->szTemp
 End Function

@@ -278,7 +278,7 @@ Private Function geopolyBindValue( _
 End Function
 
 Private Sub geopolySwab32 CDecl Alias "geopolySwab32" (ByVal arg0 As UByte Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 145
     Dim local0 As UByte
     Dim c2fb_temp_0 As UByte Ptr
@@ -308,7 +308,7 @@ Private Sub geopolySwab32 CDecl Alias "geopolySwab32" (ByVal arg0 As UByte Ptr)
     (*c2fb_temp_7) = c2fb_temp_8
 End Sub
 Private Function geopolySkipSpace CDecl Alias "geopolySkipSpace" (ByVal arg0 As c2fb_GeoParse Ptr) As Byte
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 155
     Dim c2fb_temp_0 As Const UByte Ptr Ptr
     Dim c2fb_temp_1 As Const UByte Ptr
@@ -397,7 +397,7 @@ Private Function geopolyParseNumber CDecl Alias "geopolyParseNumber" ( _
     Return 1
 End Function
 Private Function geopolyParseJson CDecl Alias "geopolyParseJson" (ByVal arg0 As Const UByte Ptr, ByVal arg1 As c2fb_c_int Ptr) As c2fb_GeoPoly Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 221
     Dim local0 As c2fb_GeoParse
     Dim local1 As c2fb_c_int
@@ -595,7 +595,7 @@ Private Function geopolyParseJson CDecl Alias "geopolyParseJson" (ByVal arg0 As 
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Function geopolyFuncParam CDecl Alias "geopolyFuncParam" (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_sqlite3_value Ptr, ByVal arg2 As c2fb_c_int Ptr) As c2fb_GeoPoly Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 298
     Dim local0 As c2fb_GeoPoly Ptr
     Dim local1 As c2fb_c_int
@@ -710,7 +710,7 @@ Private Function geopolyFuncParam CDecl Alias "geopolyFuncParam" (ByVal arg0 As 
     End If
 End Function
 Private Sub geopolyBlobFunc CDecl Alias "geopolyBlobFunc" (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 359
     Dim local0 As c2fb_GeoPoly Ptr
 
@@ -722,7 +722,7 @@ Private Sub geopolyBlobFunc CDecl Alias "geopolyBlobFunc" (ByVal arg0 As c2fb_sq
     End If
 End Sub
 Private Sub geopolyJsonFunc CDecl Alias "geopolyJsonFunc" (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 379
     Dim local0 As c2fb_GeoPoly Ptr
     Dim local1 As sqlite3 Ptr
@@ -753,7 +753,7 @@ Private Sub geopolyJsonFunc CDecl Alias "geopolyJsonFunc" (ByVal arg0 As c2fb_sq
     End If
 End Sub
 Private Sub geopolySvgFunc CDecl Alias "geopolySvgFunc" (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 406
     Dim local0 As c2fb_GeoPoly Ptr
     Dim c2fb_temp_0 As c2fb_GeoPoly Ptr
@@ -810,7 +810,7 @@ Private Sub geopolySvgFunc CDecl Alias "geopolySvgFunc" (ByVal arg0 As c2fb_sqli
     End If
 End Sub
 Private Sub geopolyXformFunc CDecl Alias "geopolyXformFunc" (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 453
     Dim local0 As c2fb_GeoPoly Ptr
     Dim local1 As Double
@@ -876,7 +876,7 @@ Private Sub geopolyXformFunc CDecl Alias "geopolyXformFunc" (ByVal arg0 As c2fb_
     End If
 End Sub
 Private Function geopolyArea CDecl Alias "geopolyArea" (ByVal arg0 As c2fb_GeoPoly Ptr) As Double
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 490
     Dim local0 As Double
     Dim local1 As c2fb_c_int
@@ -902,7 +902,7 @@ Private Function geopolyArea CDecl Alias "geopolyArea" (ByVal arg0 As c2fb_GeoPo
     Return local0
 End Function
 Private Sub geopolyAreaFunc CDecl Alias "geopolyAreaFunc" (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 512
     Dim local0 As c2fb_GeoPoly Ptr
 
@@ -914,7 +914,7 @@ Private Sub geopolyAreaFunc CDecl Alias "geopolyAreaFunc" (ByVal arg0 As c2fb_sq
     End If
 End Sub
 Private Sub geopolyCcwFunc CDecl Alias "geopolyCcwFunc" (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 538
     Dim local0 As c2fb_GeoPoly Ptr
     Dim local1 As c2fb_c_int
@@ -973,7 +973,7 @@ Private Sub geopolyCcwFunc CDecl Alias "geopolyCcwFunc" (ByVal arg0 As c2fb_sqli
     End If
 End Sub
 Private Function geopolySine CDecl Alias "geopolySine" (ByVal arg0 As Double) As Double
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 567
     Dim c2fb_temp_0 As Double
     Dim local0 As Double
@@ -995,7 +995,7 @@ Private Function geopolySine CDecl Alias "geopolySine" (ByVal arg0 As Double) As
     End If
 End Function
 Private Sub geopolyRegularFunc CDecl Alias "geopolyRegularFunc" (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 590
     Dim local0 As Double
     Dim local1 As Double
@@ -1075,7 +1075,7 @@ Private Sub geopolyRegularFunc CDecl Alias "geopolyRegularFunc" (ByVal arg0 As c
     sqlite3_free(CPtr(Any Ptr, local5))
 End Sub
 Private Function geopolyBBox CDecl Alias "geopolyBBox" (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_sqlite3_value Ptr, ByVal arg2 As c2fb_RtreeCoord Ptr, ByVal arg3 As c2fb_c_int Ptr) As c2fb_GeoPoly Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 634
     Dim local0 As c2fb_GeoPoly Ptr
     Dim local1 As c2fb_GeoPoly Ptr
@@ -1295,7 +1295,7 @@ Private Function geopolyBBox CDecl Alias "geopolyBBox" (ByVal arg0 As c2fb_sqlit
     Return local0
 End Function
 Private Sub geopolyBBoxFunc CDecl Alias "geopolyBBoxFunc" (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 705
     Dim local0 As c2fb_GeoPoly Ptr
 
@@ -1307,7 +1307,7 @@ Private Sub geopolyBBoxFunc CDecl Alias "geopolyBBoxFunc" (ByVal arg0 As c2fb_sq
     End If
 End Sub
 Private Sub geopolyBBoxStep CDecl Alias "geopolyBBoxStep" (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 732
     Dim local0(0 To 3) As c2fb_RtreeCoord
     Dim local1 As c2fb_c_int
@@ -1372,7 +1372,7 @@ Private Sub geopolyBBoxStep CDecl Alias "geopolyBBoxStep" (ByVal arg0 As c2fb_sq
     End If
 End Sub
 Private Sub geopolyBBoxFinal CDecl Alias "geopolyBBoxFinal" (ByVal arg0 As c2fb_sqlite3_context Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 756
     Dim local0 As c2fb_GeoPoly Ptr
     Dim local1 As c2fb_GeoBBox Ptr
@@ -1394,7 +1394,7 @@ Private Sub geopolyBBoxFinal CDecl Alias "geopolyBBoxFinal" (ByVal arg0 As c2fb_
     End If
 End Sub
 Private Function pointBeneathLine CDecl Alias "pointBeneathLine" (ByVal arg0 As Double, ByVal arg1 As Double, ByVal arg2 As Double, ByVal arg3 As Double, ByVal arg4 As Double, ByVal arg5 As Double) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 786
     Dim local0 As Double
     Dim c2fb_temp_0 As Double
@@ -1436,7 +1436,7 @@ Private Function pointBeneathLine CDecl Alias "pointBeneathLine" (ByVal arg0 As 
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Sub geopolyContainsPointFunc CDecl Alias "geopolyContainsPointFunc" (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 817
     Dim local0 As c2fb_GeoPoly Ptr
     Dim local1 As Double
@@ -1491,7 +1491,7 @@ Private Sub geopolyContainsPointFunc CDecl Alias "geopolyContainsPointFunc" (ByV
     sqlite3_free(CPtr(Any Ptr, local0))
 End Sub
 Private Sub geopolyWithinFunc CDecl Alias "geopolyWithinFunc" (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 862
     Dim local0 As c2fb_GeoPoly Ptr
     Dim local1 As c2fb_GeoPoly Ptr
@@ -1512,7 +1512,7 @@ Private Sub geopolyWithinFunc CDecl Alias "geopolyWithinFunc" (ByVal arg0 As c2f
     sqlite3_free(CPtr(Any Ptr, local1))
 End Sub
 Private Sub geopolyAddOneSegment CDecl Alias "geopolyAddOneSegment" (ByVal arg0 As c2fb_GeoOverlap Ptr, ByVal arg1 As Single, ByVal arg2 As Single, ByVal arg3 As Single, ByVal arg4 As Single, ByVal arg5 As UByte, ByVal arg6 As c2fb_c_uint)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 910
     Dim local0 As c2fb_GeoSegment Ptr
     Dim local1 As c2fb_GeoEvent Ptr
@@ -1627,7 +1627,7 @@ Private Sub geopolyAddOneSegment CDecl Alias "geopolyAddOneSegment" (ByVal arg0 
     c2fb_temp_35 = CPtr(c2fb_GeoSegment Ptr, (*c2fb_temp_34))
 End Sub
 Private Sub geopolyAddSegments CDecl Alias "geopolyAddSegments" (ByVal arg0 As c2fb_GeoOverlap Ptr, ByVal arg1 As c2fb_GeoPoly Ptr, ByVal arg2 As UByte)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 954
     Dim local0 As c2fb_c_uint
     Dim local1 As Single Ptr
@@ -1654,7 +1654,7 @@ Private Sub geopolyAddSegments CDecl Alias "geopolyAddSegments" (ByVal arg0 As c
     geopolyAddOneSegment(arg0, local1[Cast(c2fb_c_int, &O0ULL)], local1[Cast(c2fb_c_int, 1ULL)], arg1->a(Cast(c2fb_c_int, &O0ULL)), arg1->a(Cast(c2fb_c_int, 1ULL)), arg2, local0)
 End Sub
 Private Function geopolyEventMerge CDecl Alias "geopolyEventMerge" (ByVal arg0 As c2fb_GeoEvent Ptr, ByVal arg1 As c2fb_GeoEvent Ptr) As c2fb_GeoEvent Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 972
     Dim local0 As c2fb_GeoEvent
     Dim local1 As c2fb_GeoEvent Ptr
@@ -1710,7 +1710,7 @@ Private Function geopolyEventMerge CDecl Alias "geopolyEventMerge" (ByVal arg0 A
     Return CPtr(c2fb_GeoEvent Ptr, local0.pNext)
 End Function
 Private Function geopolySortEventsByX CDecl Alias "geopolySortEventsByX" (ByVal arg0 As c2fb_GeoEvent Ptr, ByVal arg1 As c2fb_c_int) As c2fb_GeoEvent Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 994
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -1789,7 +1789,7 @@ Private Function geopolySortEventsByX CDecl Alias "geopolySortEventsByX" (ByVal 
     Return local3
 End Function
 Private Function geopolySegmentMerge CDecl Alias "geopolySegmentMerge" (ByVal arg0 As c2fb_GeoSegment Ptr, ByVal arg1 As c2fb_GeoSegment Ptr) As c2fb_GeoSegment Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 1019
     Dim local0 As c2fb_GeoSegment
     Dim local1 As c2fb_GeoSegment Ptr
@@ -1852,7 +1852,7 @@ Private Function geopolySegmentMerge CDecl Alias "geopolySegmentMerge" (ByVal ar
     Return CPtr(c2fb_GeoSegment Ptr, local0.pNext)
 End Function
 Private Function geopolySortSegmentsByYAndC CDecl Alias "geopolySortSegmentsByYAndC" (ByVal arg0 As c2fb_GeoSegment Ptr) As c2fb_GeoSegment Ptr
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 1044
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -1926,7 +1926,7 @@ Private Function geopolySortSegmentsByYAndC CDecl Alias "geopolySortSegmentsByYA
     Return local2
 End Function
 Private Function geopolyOverlap CDecl Alias "geopolyOverlap" (ByVal arg0 As c2fb_GeoPoly Ptr, ByVal arg1 As c2fb_GeoPoly Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 1070
     Dim local0 As c2fb_int64
     Dim local1 As c2fb_GeoOverlap Ptr
@@ -2170,7 +2170,7 @@ Private Function geopolyOverlap CDecl Alias "geopolyOverlap" (ByVal arg0 As c2fb
     Return local5
 End Function
 Private Sub geopolyOverlapFunc CDecl Alias "geopolyOverlapFunc" (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 1193
     Dim local0 As c2fb_GeoPoly Ptr
     Dim local1 As c2fb_GeoPoly Ptr
@@ -2191,7 +2191,7 @@ Private Sub geopolyOverlapFunc CDecl Alias "geopolyOverlapFunc" (ByVal arg0 As c
     sqlite3_free(CPtr(Any Ptr, local1))
 End Sub
 Private Sub geopolyDebugFunc CDecl Alias "geopolyDebugFunc" (ByVal arg0 As c2fb_sqlite3_context Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 1216
     ' C unused-parameter annotation
     ' C unused-parameter annotation
@@ -2200,17 +2200,17 @@ End Sub
 ' c2fb skipped geopolyInit: outside the supported subset
 ' c2fb body diagnostic [unsupported-assignment-expression] line 1239: geopolyInit: assignment parser stopped at byte 36 (pRtree->base.pModule = &rtreeModule):
 Private Function geopolyCreate CDecl Alias "geopolyCreate" (ByVal arg0 As sqlite3 Ptr, ByVal arg1 As Any Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As Const ZString Ptr Ptr, ByVal arg4 As c2fb_source_record_4 Ptr Ptr, ByVal arg5 As ZString Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 1333
     Return geopolyInit(arg0, arg1, arg2, arg3, arg4, arg5, Cast(c2fb_c_int, 1ULL))
 End Function
 Private Function geopolyConnect CDecl Alias "geopolyConnect" (ByVal arg0 As sqlite3 Ptr, ByVal arg1 As Any Ptr, ByVal arg2 As c2fb_c_int, ByVal arg3 As Const ZString Ptr Ptr, ByVal arg4 As c2fb_source_record_4 Ptr Ptr, ByVal arg5 As ZString Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 1346
     Return geopolyInit(arg0, arg1, arg2, arg3, arg4, arg5, Cast(c2fb_c_int, &O0ULL))
 End Function
 Private Function geopolyFilter CDecl Alias "geopolyFilter" (ByVal arg0 As c2fb_source_record_5 Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As Const ZString Ptr, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_sqlite3_value Ptr Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 1369
     Dim local0 As c2fb_source_record_37 Ptr
     Dim local1 As c2fb_source_record_38 Ptr
@@ -2538,7 +2538,7 @@ Private Function geopolyFilter CDecl Alias "geopolyFilter" (ByVal arg0 As c2fb_s
     Return local3
 End Function
 Private Function geopolyBestIndex CDecl Alias "geopolyBestIndex" (ByVal arg0 As c2fb_source_record_4 Ptr, ByVal arg1 As c2fb_source_record_3 Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 1502
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -2673,7 +2673,7 @@ Private Function geopolyBestIndex CDecl Alias "geopolyBestIndex" (ByVal arg0 As 
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Function geopolyColumn CDecl Alias "geopolyColumn" (ByVal arg0 As c2fb_source_record_5 Ptr, ByVal arg1 As c2fb_sqlite3_context Ptr, ByVal arg2 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 1555
     Dim local0 As c2fb_source_record_37 Ptr
     Dim local1 As c2fb_source_record_38 Ptr
@@ -2730,7 +2730,7 @@ Private Function geopolyColumn CDecl Alias "geopolyColumn" (ByVal arg0 As c2fb_s
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Private Function geopolyUpdate CDecl Alias "geopolyUpdate" (ByVal arg0 As c2fb_source_record_4 Ptr, ByVal arg1 As c2fb_c_int, ByVal arg2 As c2fb_sqlite3_value Ptr Ptr, ByVal arg3 As c2fb_int64 Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/rtree/geopoly.c
+' c2fb source-path: ext/rtree/geopoly.c
 ' c2fb source-line: 1610
     Dim local0 As c2fb_source_record_37 Ptr
     Dim local1 As c2fb_c_int

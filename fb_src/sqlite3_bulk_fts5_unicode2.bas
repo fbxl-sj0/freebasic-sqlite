@@ -123,7 +123,7 @@ Private Function fts5_remove_diacritic(ByVal arg0 As c2fb_c_int, ByVal arg1 As c
 End Function
 
 Function sqlite3Fts5UnicodeIsdiacritic CDecl Alias "sqlite3Fts5UnicodeIsdiacritic" (ByVal arg0 As c2fb_c_int) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_unicode2.c
+' c2fb source-path: ext/fts5/fts5_unicode2.c
 ' c2fb source-line: 98
     Dim local0 As c2fb_c_uint
     Dim local1 As c2fb_c_uint
@@ -200,7 +200,7 @@ Function sqlite3Fts5UnicodeFold CDecl Alias "sqlite3Fts5UnicodeFold" (ByVal arg0
 End Function
 
 Function sqlite3Fts5UnicodeCatParse CDecl Alias "sqlite3Fts5UnicodeCatParse" (ByVal arg0 As Const ZString Ptr, ByVal arg1 As UByte Ptr) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_unicode2.c
+' c2fb source-path: ext/fts5/fts5_unicode2.c
 ' c2fb source-line: 253
     Dim c2fb_temp_0 As UByte Ptr
     Dim c2fb_temp_1 As UByte
@@ -606,7 +606,7 @@ Function sqlite3Fts5UnicodeCatParse CDecl Alias "sqlite3Fts5UnicodeCatParse" (By
     Return Cast(c2fb_c_int, &O0ULL)
 End Function
 Function sqlite3Fts5UnicodeCategory CDecl Alias "sqlite3Fts5UnicodeCategory" (ByVal arg0 As c2fb_c_uint) As c2fb_c_int
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_unicode2.c
+' c2fb source-path: ext/fts5/fts5_unicode2.c
 ' c2fb source-line: 737
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int
@@ -669,7 +669,7 @@ Function sqlite3Fts5UnicodeCategory CDecl Alias "sqlite3Fts5UnicodeCategory" (By
     Return IIf((Cast(c2fb_c_int, ((Cast(c2fb_c_int, (Cast(c2fb_c_int, local4) - Cast(c2fb_c_int, c2fb_aFts5UnicodeMap(local0))))) And Cast(c2fb_c_int, &H01ULL)))), Cast(c2fb_c_int, 5ULL), Cast(c2fb_c_int, 9ULL))
 End Function
 Sub sqlite3Fts5UnicodeAscii CDecl Alias "sqlite3Fts5UnicodeAscii" (ByVal arg0 As UByte Ptr, ByVal arg1 As UByte Ptr)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_unicode2.c
+' c2fb source-path: ext/fts5/fts5_unicode2.c
 ' c2fb source-line: 768
     Dim local0 As c2fb_c_int
     Dim local1 As c2fb_c_int

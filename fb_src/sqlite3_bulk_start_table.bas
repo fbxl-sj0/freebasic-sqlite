@@ -1025,7 +1025,7 @@ Private Sub sqlite3ForceNotReadOnly CDecl Alias "sqlite3ForceNotReadOnly" (ByVal
 End Sub
 
 Sub sqlite3StartTable CDecl Alias "sqlite3StartTable" (ByVal arg0 As SqliteParseContext Ptr, ByVal arg1 As sqlite3ParserToken Ptr, ByVal arg2 As sqlite3ParserToken Ptr, ByVal arg3 As c2fb_c_int, ByVal arg4 As c2fb_c_int, ByVal arg5 As c2fb_c_int, ByVal arg6 As c2fb_c_int)
-' c2fb source-path: /home/jkfirth/port_corpus/sqlite/src/build.c
+' c2fb source-path: src/build.c
     Dim local0 As SqliteTable Ptr
     Dim local1 As ZString Ptr
     Dim local2 As sqlite3 Ptr

@@ -181,7 +181,7 @@ Type c2fb_Fts5Table As _c2fb_record_c2fb_Fts5Table
 Type c2fb_Fts5Table_ As c2fb_Fts5Table
 
 ' c2fb source patterns:
-' c2fb emit source matched: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_varint.c
+' c2fb emit source matched: ext/fts5/fts5_varint.c
 ' c2fb forward declaration requests:
 ' c2fb add-forward-decl matched: *
 

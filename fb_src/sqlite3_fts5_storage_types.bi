@@ -891,7 +891,7 @@ Type _c2fb_record_c2fb_Fts5IntegrityCtx
 End Type
 
 ' c2fb source patterns:
-' c2fb emit source matched: /home/jkfirth/port_corpus/sqlite/ext/fts5/fts5_storage.c
+' c2fb emit source matched: ext/fts5/fts5_storage.c
 ' c2fb emit source matched: *
 ' c2fb forward declaration requests:
 ' c2fb add-forward-decl matched: *
